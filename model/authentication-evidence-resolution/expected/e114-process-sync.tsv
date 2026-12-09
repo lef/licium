@@ -1,0 +1,4 @@
+flatfile-to-sqlite	complete	accepted:alice:aal2:2
+flatfile-to-sqlite	partial	EVIDENCE_CLOSURE_INCOMPLETE
+sqlite-to-flatfile	complete	accepted:alice:aal2:2
+sqlite-to-flatfile	pre-transfer	EVIDENCE_REF_UNAVAILABLE

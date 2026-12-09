@@ -1,0 +1,10 @@
+--- model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-consumed/before.sha256	2026-09-13 02:52:52.859085339 +0900
++++ model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-consumed/after.sha256	2026-09-13 02:52:53.047085700 +0900
+@@ -28,7 +28,6 @@
+ d6a369e33ba29866b81f55d3a703ca4ebaa9a0ef06f30e62c7b542cb63941ce7  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-consumed/input/trace/checked.heads.tsv
+ 45f48fa1efde1a8928bd7e139da454e479e23cda7475afbeb2033673211bfc68  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-consumed/input/trace/checked.input.tsv
+ ca3f664ec5aad0e982195467861b37347cf1babd7cc585238740f1d19590df1b  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-consumed/input/trace/checked.local.tsv
+-45f48fa1efde1a8928bd7e139da454e479e23cda7475afbeb2033673211bfc68  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-consumed/input/trace/consumed.input.tsv
+ 3b9173572589689e087fc1284d3c5d47b0d5501dbc88c250413621b4aee73516  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-consumed/input/trace/provenance.tsv
+ f39cb850eead0b9d2e6d6ff5ff76b1c1a0b137b4b38aa302c3901f224e04a0bc  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-consumed/input/trace/selected.tsv
+ d6a369e33ba29866b81f55d3a703ca4ebaa9a0ef06f30e62c7b542cb63941ce7  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-consumed/input/trace/used.heads.tsv

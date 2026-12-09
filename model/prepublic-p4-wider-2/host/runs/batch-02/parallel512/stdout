@@ -1,0 +1,45 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 0 and seed 1 with 1 worker on 1 cores with 455MB heap and 64MB offheap memory [pid: 3] (Linux 6.18.58.1-microsoft-standard-WSL2 aarch64, Eclipse Adoptium 17.0.20.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /model/P4Judge.tla
+Parsing file /model/P4Candidate.tla
+Parsing file /model/P4Expected.tla
+Parsing file /model/P4Inputs.tla
+Parsing file /work/Naturals.tla
+Parsing file /work/Sequences.tla
+Parsing file /work/FiniteSets.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module P4Inputs
+Semantic processing of module P4Candidate
+Semantic processing of module P4Expected
+Semantic processing of module P4Judge
+Starting... (2026-12-05 05:43:52)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-05 05:43:54.
+Progress(6) at 2026-12-05 05:43:57: 942 states generated (942 s/min), 410 distinct states found (410 ds/min), 256 states left on queue.
+Progress(13) at 2026-12-05 05:44:57: 88,005 states generated (87,063 s/min), 31,380 distinct states found (30,970 ds/min), 12,743 states left on queue.
+Progress(14) at 2026-12-05 05:45:58: 156,063 states generated (68,058 s/min), 54,802 distinct states found (23,422 ds/min), 20,501 states left on queue.
+Progress(14) at 2026-12-05 05:46:58: 204,477 states generated (48,414 s/min), 70,774 distinct states found (15,972 ds/min), 24,297 states left on queue.
+Progress(15) at 2026-12-05 05:48:00: 268,555 states generated (64,078 s/min), 92,029 distinct states found (21,255 ds/min), 29,562 states left on queue.
+Progress(16) at 2026-12-05 05:49:00: 325,068 states generated (56,513 s/min), 110,888 distinct states found (18,859 ds/min), 33,583 states left on queue.
+Progress(16) at 2026-12-05 05:50:00: 402,397 states generated (77,329 s/min), 136,129 distinct states found (25,241 ds/min), 37,713 states left on queue.
+Progress(17) at 2026-12-05 05:51:00: 472,424 states generated (70,027 s/min), 158,985 distinct states found (22,856 ds/min), 40,933 states left on queue.
+Progress(17) at 2026-12-05 05:52:00: 536,904 states generated (64,480 s/min), 179,871 distinct states found (20,886 ds/min), 42,615 states left on queue.
+Progress(18) at 2026-12-05 05:53:01: 603,561 states generated (66,657 s/min), 201,221 distinct states found (21,350 ds/min), 43,719 states left on queue.
+Progress(18) at 2026-12-05 05:54:01: 669,014 states generated (65,453 s/min), 222,256 distinct states found (21,035 ds/min), 44,098 states left on queue.
+Progress(19) at 2026-12-05 05:55:01: 733,880 states generated (64,866 s/min), 242,546 distinct states found (20,290 ds/min), 42,398 states left on queue.
+Progress(19) at 2026-12-05 05:56:01: 793,871 states generated (59,991 s/min), 261,374 distinct states found (18,828 ds/min), 40,683 states left on queue.
+Progress(20) at 2026-12-05 05:57:01: 848,210 states generated (54,339 s/min), 278,117 distinct states found (16,743 ds/min), 36,613 states left on queue.
+Progress(20) at 2026-12-05 05:58:01: 906,222 states generated (58,012 s/min), 295,982 distinct states found (17,865 ds/min), 32,155 states left on queue.
+Progress(21) at 2026-12-05 05:59:01: 955,048 states generated (48,826 s/min), 310,681 distinct states found (14,699 ds/min), 24,852 states left on queue.
+Progress(22) at 2026-12-05 06:00:01: 1,004,019 states generated (48,971 s/min), 324,949 distinct states found (14,268 ds/min), 14,959 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 1.3E-8
+  based on the actual fingerprints:  val = 7.6E-9
+1043359 states generated, 335037 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 25.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 8 and the 95th percentile is 3).
+Finished in 17min 07s at (2026-12-05 06:00:54)

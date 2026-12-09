@@ -1,0 +1,2 @@
+root-merge	root	authority	-	-	-	-	root-a,root-b	def-role,va,vb	-
+pub-merge	publication	authority	-	-	-	root-merge	-	-	-

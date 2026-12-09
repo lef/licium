@@ -1,0 +1,9 @@
+object_id	kind	owner	payload
+r0	root	A	parents=;definitions=def-known,def-future,def-unsupported,def-negative,def-large
+r-left	root	B	parents=r0;definition=def-left
+r-right	root	E	parents=r0;definition=def-right
+r-merge	root	B	parents=r-left,r-right;definition=def-merge
+pub-left	publication	B	root=r-left
+pub-right	publication	E	root=r-right
+pub-merge	publication	B	root=r-merge
+

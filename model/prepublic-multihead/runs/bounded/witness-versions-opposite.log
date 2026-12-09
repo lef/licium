@@ -1,0 +1,179 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Warning: Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 0 and seed -8819680418789471866 with 1 worker on 2 cores with 371MB heap and 64MB offheap memory [pid: 2] (Linux 6.18.58.1-microsoft-standard-WSL2 aarch64, Eclipse Adoptium 17.0.20.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file model/prepublic-multihead/MultiHead.tla
+Parsing file standard-modules/Naturals.tla
+Parsing file standard-modules/FiniteSets.tla
+Parsing file standard-modules/Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module MultiHead
+Starting... (2026-12-05 03:33:46)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-05 03:33:47.
+Progress(8) at 2026-12-05 03:33:50: 18,806 states generated (18,806 s/min), 2,567 distinct states found (2,567 ds/min), 686 states left on queue.
+Error: Invariant NoOppositeOrderWitness is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ result = << [ basis |-> {0},
+     heads |-> {0},
+     rows |-> {<<0, 0>>},
+     strict |-> "complete",
+     compatible |-> "complete",
+     conflictWitness |-> {} ],
+   [ basis |-> {0},
+     heads |-> {0},
+     rows |-> {<<0, 0>>},
+     strict |-> "complete",
+     compatible |-> "complete",
+     conflictWitness |-> {} ] >>
+/\ replay = FALSE
+/\ firstBranch = <<0, 0>>
+/\ inbox = <<{}, {}>>
+
+State 2: <New line 100, col 3 to line 107, col 26 of module MultiHead>
+/\ result = << [ basis |-> {1},
+     heads |-> {1},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ],
+   [ basis |-> {0},
+     heads |-> {0},
+     rows |-> {<<0, 0>>},
+     strict |-> "complete",
+     compatible |-> "complete",
+     conflictWitness |-> {} ] >>
+/\ replay = FALSE
+/\ firstBranch = <<1, 0>>
+/\ inbox = <<{<<"root", 1>>}, {}>>
+
+State 3: <New line 100, col 3 to line 107, col 26 of module MultiHead>
+/\ result = << [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ],
+   [ basis |-> {0},
+     heads |-> {0},
+     rows |-> {<<0, 0>>},
+     strict |-> "complete",
+     compatible |-> "complete",
+     conflictWitness |-> {} ] >>
+/\ replay = FALSE
+/\ firstBranch = <<1, 0>>
+/\ inbox = <<{<<"root", 1>>, <<"root", 2>>}, {}>>
+
+State 4: <New line 100, col 3 to line 107, col 26 of module MultiHead>
+/\ result = << [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ],
+   [ basis |-> {2},
+     heads |-> {2},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ] >>
+/\ replay = FALSE
+/\ firstBranch = <<1, 2>>
+/\ inbox = <<{<<"root", 1>>, <<"root", 2>>}, {<<"root", 2>>}>>
+
+State 5: <New line 100, col 3 to line 107, col 26 of module MultiHead>
+/\ result = << [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ],
+   [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ] >>
+/\ replay = FALSE
+/\ firstBranch = <<1, 2>>
+/\ inbox = <<{<<"root", 1>>, <<"root", 2>>}, {<<"root", 1>>, <<"root", 2>>}>>
+
+State 6: <New line 100, col 3 to line 107, col 26 of module MultiHead>
+/\ result = << [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ],
+   [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ] >>
+/\ replay = FALSE
+/\ firstBranch = <<1, 2>>
+/\ inbox = << {<<"root", 1>>, <<"root", 2>>, <<"fact", 1>>},
+   {<<"root", 1>>, <<"root", 2>>} >>
+
+State 7: <New line 100, col 3 to line 107, col 26 of module MultiHead>
+/\ result = << [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ],
+   [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ] >>
+/\ replay = FALSE
+/\ firstBranch = <<1, 2>>
+/\ inbox = << {<<"root", 1>>, <<"root", 2>>, <<"fact", 1>>},
+   {<<"root", 1>>, <<"root", 2>>, <<"fact", 1>>} >>
+
+State 8: <New line 100, col 3 to line 107, col 26 of module MultiHead>
+/\ result = << [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {<<1, 1>>, <<2, 2>>},
+     strict |-> "conflict",
+     compatible |-> "complete",
+     conflictWitness |-> {<<1, 2>>} ],
+   [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ] >>
+/\ replay = FALSE
+/\ firstBranch = <<1, 2>>
+/\ inbox = << {<<"root", 1>>, <<"root", 2>>, <<"fact", 1>>, <<"fact", 2>>},
+   {<<"root", 1>>, <<"root", 2>>, <<"fact", 1>>} >>
+
+State 9: <New line 100, col 3 to line 107, col 26 of module MultiHead>
+/\ result = << [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {<<1, 1>>, <<2, 2>>},
+     strict |-> "conflict",
+     compatible |-> "complete",
+     conflictWitness |-> {<<1, 2>>} ],
+   [ basis |-> {1, 2},
+     heads |-> {1, 2},
+     rows |-> {<<1, 1>>, <<2, 2>>},
+     strict |-> "conflict",
+     compatible |-> "complete",
+     conflictWitness |-> {<<1, 2>>} ] >>
+/\ replay = FALSE
+/\ firstBranch = <<1, 2>>
+/\ inbox = << {<<"root", 1>>, <<"root", 2>>, <<"fact", 1>>, <<"fact", 2>>},
+   {<<"root", 1>>, <<"root", 2>>, <<"fact", 1>>, <<"fact", 2>>} >>
+
+21791 states generated, 2759 distinct states found, 579 states left on queue.
+The depth of the complete state graph search is 9.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 10 and the 95th percentile is 4).
+Finished in 06s at (2026-12-05 03:33:50)

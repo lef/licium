@@ -1,0 +1,17 @@
+mutation_id	frozen_marker	artifact_observation
+MX01	E169_MX01_DIFF_HIDDEN	actual-artifact-observed
+MX02	E169_MX02_AUTO_FREEZE	actual-artifact-observed
+MX03	E169_MX03_UNAUTHORIZED_PAIR	actual-artifact-observed
+MX04	E169_MX04_AMBIENT_LATEST	actual-artifact-observed
+MX05	E169_MX05_CROSS_SEMANTICS_RECEIPT	actual-artifact-observed
+MX06	E169_MX06_SIBLING_DROPPED	actual-artifact-observed
+MX07	E169_MX07_VALIDATION_BYPASS	actual-artifact-observed
+MX08	E169_MX08_PRIVILEGED_META	actual-artifact-observed
+MX09	E169_MX09_STALE_DEFINITION_RECEIPT	actual-artifact-observed
+MX10	E169_MX10_CONTEXT_LEAK	actual-artifact-observed
+MX11	E169_MX11_RETRACTION_PROPAGATED	actual-artifact-observed
+MX12	E169_MX12_PARENT_REWRITTEN	actual-artifact-observed
+MX13	E169_MX13_CURRENT_SUBSTITUTED	actual-artifact-observed
+MX14	E169_MX14_SEMANTICS_PIN_OMITTED	actual-artifact-observed
+MX15	E169_MX15_RECEIPT_CLOSURE_OMITTED	actual-artifact-observed
+MX16	E169_MX16_CONTEXT_AUDIENCE_OMITTED	actual-artifact-observed

@@ -1,0 +1,7 @@
+1b0ff58c56d99c2d3ae67a5b7296e5bc480eaf89a082bc833bc0a377387e4cd5  $HOME/repos/licium-private/model/core-modeling-s3/CheckUse.tla
+1c195466eb5942e1e69021e217c269a4ef8ce956798f74e41703c33e6fa3a223  $HOME/repos/licium-private/model/core-modeling-s3/mutant-checked.cfg
+a1ee24b798016c16d3abaaa9e54ad8732c327a603083665e5839bcd39a19f95c  $HOME/repos/licium-private/model/core-modeling-s3/run.sh
+c1efc512f3d85e447af51aea8c4f7983e2e1222eb88d3b5659a2cca3872102c7  $HOME/repos/licium-private/model/core-modeling-s3/tlc-command.sh
+8655c3f11ec6d289d9505090f67b71202a3300b24b5dc4a880bcedd8d1e5ba04  $HOME/repos/licium-private/model/core-modeling-s3/bounded-java.sh
+a2a08f3fd2c9f82f9467adb36e8249242a5dfbe84a83229b5426a87780b46876  $HOME/repos/licium-private/model/core-modeling-s3/observe.awk
+40218eac3f55f203ae64c59c272579e099857109edfba598681694b3f2e7ceba  $HOME/repos/licium-private/model/core-modeling-s3/../receipt-six-peer-convergence/resource-guard.sh

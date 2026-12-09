@@ -1,0 +1,14 @@
+event	phase	peer	definition	validator	run_id	receipt_id	result	finding	accepted
+V01	pre	A	def-known	validator-v1	run-known-a	receipt-known-a	accepted	ACCEPTED	1
+V02	pre	D	def-known	validator-v1	run-known-d	receipt-known-d	accepted	ACCEPTED	1
+V03	partition	A	def-future	validator-v1	run-future-a-v1	receipt-future-a-v1	retained	UNKNOWN_SCHEMA	0
+V04	partition	D	def-future	validator-v1	run-future-d-v1	receipt-future-d-v1	retained	UNKNOWN_SCHEMA	0
+V05	partition	B	def-future	validator-v2	run-future-b-v2	receipt-future-b-v2	accepted	ACCEPTED	1
+V06	partition	E	def-future	validator-v2	run-future-e-v2	receipt-future-e-v2	accepted	ACCEPTED	1
+V07	partition	B	def-negative	validator-v2	run-negative-b-v2	receipt-negative-b-v2	rejected	NEGATIVE_CYCLE	0
+V08	partition	E	def-large	validator-v2	run-large-e-v2	receipt-large-e-v2	rejected	RESOURCE_LIMIT	0
+V09	partition	B	def-unsupported	validator-v2	run-unsupported-b-v2	receipt-unsupported-b-v2	rejected	UNSUPPORTED_SEMANTICS	0
+V10	partition	B	def-left	validator-v2	run-left-b-v2	receipt-left-b-v2	accepted	ACCEPTED	1
+V11	partition	E	def-right	validator-v2	run-right-e-v2	receipt-right-e-v2	accepted	ACCEPTED	1
+V12	post-merge	B	def-merge	validator-v2	run-merge-b-v2	receipt-merge-b-v2	accepted	ACCEPTED	1
+

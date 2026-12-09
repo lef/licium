@@ -1,0 +1,3 @@
+event	utc	wall_s	generated	distinct	queue	depth	source
+start	2026-12-05T05:18:52+00:00	0	NA	NA	NA	NA	unreported
+exit	2026-12-05T05:43:46+00:00	1493	1043359	335037	0	25	final

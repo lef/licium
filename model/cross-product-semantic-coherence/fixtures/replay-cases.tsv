@@ -1,0 +1,7 @@
+case_id	archive_ref	archive_variant	removed_object_ref	parent_result_refs	merge_result_ref	current_before_ref	current_after_expected_ref
+AR168-01-complete	archive-e168-complete	complete	-	result-employee-a-001,result-father-b-001,result-soc-b-001	result-merge-001	root-current-unchanged	root-current-unchanged
+AR168-02-missing-input	archive-e168-complete	deficient	input-soc-001	result-employee-a-001,result-father-b-001,result-soc-b-001	result-merge-001	root-current-unchanged	root-current-unchanged
+AR168-03-missing-receipt	archive-e168-complete	deficient	receipt-generated-b-father-001	result-employee-a-001,result-father-b-001,result-soc-b-001	result-merge-001	root-current-unchanged	root-current-unchanged
+AR168-04-missing-merge-receipt	archive-e168-complete	deficient	receipt-generated-merge-b-001	result-employee-a-001,result-father-b-001,result-soc-b-001	result-merge-001	root-current-unchanged	root-current-unchanged
+AR168-05-missing-merge-context	archive-e168-complete	deficient	ctx-merge-001	result-employee-a-001,result-father-b-001,result-soc-b-001	result-merge-001	root-current-unchanged	root-current-unchanged
+AR168-06-missing-merge-semantics	archive-e168-complete	deficient	semantics-002-a	result-employee-a-001,result-father-b-001,result-soc-b-001	result-merge-001	root-current-unchanged	root-current-unchanged

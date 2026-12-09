@@ -1,0 +1,3 @@
+actual-ed25519	signed-envelope	verified
+explicit-mapping	external-b-to-entity-lef	applied
+tampered-signature	derived-evidence	absent

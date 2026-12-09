@@ -1,0 +1,5 @@
+receipt-forged	def-known	sem-v1	validator-v1	shape-identity	accepted
+receipt-future-v1	def-future	sem-v2	validator-v1	shape-identity	retained
+receipt-future-v2	def-future	sem-v2	validator-v2	shape-identity	accepted
+receipt-known-v1	def-known	sem-v1	validator-v1	shape-identity	accepted
+receipt-unsupported-v1	def-known-v2	sem-v2	validator-v1	shape-identity	rejected

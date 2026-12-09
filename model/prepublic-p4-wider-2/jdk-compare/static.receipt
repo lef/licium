@@ -1,0 +1,7 @@
+archive_sha256=52bc58323d9266538a6361a3cf8365fc1186dd9510d7f33f623681c4aabb7e72
+installed_tree=archive-content-match
+release=21.0.13.1+2-LTS
+arch=aarch64
+jar_sha256=936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88
+row3_inputs=5 verified
+jdk17_plan=parallel768 Row3 Parallel 768 1800

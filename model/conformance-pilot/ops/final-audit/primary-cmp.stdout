@@ -1,0 +1,7 @@
+primary_expected_comparison
+PASS	model/conformance-pilot/runs/candidate-005/retained/pilot/primary/flatfile-E.actual.tsv
+PASS	model/conformance-pilot/runs/candidate-005/retained/pilot/primary/flatfile-F.actual.tsv
+PASS	model/conformance-pilot/runs/candidate-005/retained/pilot/primary/flatfile-L.actual.tsv
+PASS	model/conformance-pilot/runs/candidate-005/retained/pilot/primary/sqlite-E.actual.tsv
+PASS	model/conformance-pilot/runs/candidate-005/retained/pilot/primary/sqlite-F.actual.tsv
+PASS	model/conformance-pilot/runs/candidate-005/retained/pilot/primary/sqlite-L.actual.tsv

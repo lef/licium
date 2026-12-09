@@ -1,0 +1,10 @@
+{
+  "issuer": "http://127.0.0.1:56200",
+  "subject": "upstream-alice",
+  "assurance": "aal1",
+  "root": "root-auth-v1",
+  "definition": "definition-auth-v1",
+  "profile": "profile-login-v1",
+  "trust_revision": "tf-v1",
+  "provenance": "oidc-code-pkce-v1"
+}

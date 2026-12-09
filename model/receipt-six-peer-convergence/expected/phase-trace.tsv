@@ -1,0 +1,33 @@
+placement	step	phase	event	delivery_allowed	deliveries	left_parent	right_parent
+local-only	01	pre	V01	1	0	-	-
+local-only	02	pre	V02	1	0	-	-
+local-only	03	partition-open	-	0	0	-	-
+local-only	04	partition	V03	0	0	-	-
+local-only	05	partition	V04	0	0	-	-
+local-only	06	partition	V05	0	0	-	-
+local-only	07	partition	V06	0	0	-	-
+local-only	08	partition	V07	0	0	-	-
+local-only	09	partition	V08	0	0	-	-
+local-only	10	partition	V09	0	0	-	-
+local-only	11	partition	V10	0	0	r0	-
+local-only	12	partition	V11	0	0	-	r0
+local-only	13	rejoin	-	1	0	r0	r0
+local-only	14	post-merge	V12	1	0	r0	r0
+local-only	15	replay	V13	1	0	r0	r0
+synchronized	01	pre	V01	1	0	-	-
+synchronized	02	pre	V02	1	0	-	-
+synchronized	03	partition-open	-	0	0	-	-
+synchronized	04	partition	V03	0	0	-	-
+synchronized	05	partition	V04	0	0	-	-
+synchronized	06	partition	V05	0	0	-	-
+synchronized	07	partition	V06	0	0	-	-
+synchronized	08	partition	V07	0	0	-	-
+synchronized	09	partition	V08	0	0	-	-
+synchronized	10	partition	V09	0	0	-	-
+synchronized	11	partition	V10	0	0	r0	-
+synchronized	12	partition	V11	0	0	-	r0
+synchronized	13	rejoin	-	1	0	r0	r0
+synchronized	14	post-merge	V12	1	0	r0	r0
+synchronized	15	replay	V13	1	0	r0	r0
+
+

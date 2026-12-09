@@ -1,0 +1,4 @@
+semantics_object_ref	relation_ref	evaluation_action	input_selector	output_predicate	output_value
+semantics-001-a	relation-selection-001	select-context-source	head-and-context-exact	-	-
+semantics-002-a	relation-selection-001	select-context-source	head-and-context-exact	-	-
+semantics-002-a	relation-selection-witness-002	emit-semantic-witness	constant	semantics-witness	value-soc-witness

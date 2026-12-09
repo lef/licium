@@ -1,0 +1,13 @@
+mutation_id	fault
+CM01	lww
+CM02	drop-candidate
+CM03	collapse-occurrence
+CM04	partial-apply
+CM05	id-only-root
+CM06	automatic-head-reduction
+CM07	untrusted-injection
+CM08	unchecked-same-domain-result
+CM09	foreign-result-copy
+CM10	omit-context-pin
+CM11	recursive-observation
+CM12	delete-history

@@ -1,0 +1,7 @@
+delegation_id	principal_id	actor_id	actor_kind	scope	audience	acting_role	valid_from	valid_until	retracted	provenance_id	authority_domain	parent_delegation
+d-agent	lef	agent-soc-1	llm-agent	triage	soc-console	assistant	2026-08-01T00:00:00Z	2026-08-31T23:59:59Z	0	prov-agent	corp	-
+d-chain-two-hop	lef	tool-run-1	workload	read-alert	soc-console	tool	2026-08-01T00:00:00Z	2026-08-31T23:59:59Z	0	prov-tool	corp	d-agent
+d-expired	lef	agent-old	llm-agent	triage	soc-console	assistant	2026-07-01T00:00:00Z	2026-07-31T23:59:59Z	0	prov-expired	corp	-
+d-human	lef	aya	human	tax-file	tax-office	tax-agent	2026-08-01T00:00:00Z	2026-08-31T23:59:59Z	0	prov-human	personal	-
+d-retracted	lef	agent-retracted	llm-agent	triage	soc-console	assistant	2026-08-01T00:00:00Z	2026-08-31T23:59:59Z	1	prov-retracted	corp	-
+d-workload	svc-pay	pod-pay-7	workload	sign-internal	payments	worker	2026-08-01T00:00:00Z	2026-08-31T23:59:59Z	0	prov-workload	payments	-

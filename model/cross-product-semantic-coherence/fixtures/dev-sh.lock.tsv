@@ -1,0 +1,6 @@
+key	value
+contextus_conformance	cs-md-only
+profile	dev-sh-consumer-v1
+repository	https://github.com/lef/contextus-dev-sh.git
+revision	a49228aa3c5691299c5597eeeed1024f6c5994c8
+shellspec_revision	f2d13f991885ef44e6b54e571e0842222251b111

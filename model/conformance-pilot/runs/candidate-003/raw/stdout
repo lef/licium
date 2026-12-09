@@ -1,0 +1,43 @@
+Running: /usr/bin/sh [sh]
+
+language-neutral retained-observation construction boundary
+  maps and checks one complete normal E observation
+
+model-based conformance retained S5 pilot
+  checks both backends and all declared controls (FAILED - 1)
+
+strict pilot record shape controls
+  rejects a missing required root scalar
+  rejects a duplicate scalar with a different value
+  rejects an unknown channel marker
+  rejects superseded expected input
+  rejects a missing final LF
+  rejects an empty record
+
+Examples:
+  1) model-based conformance retained S5 pilot checks both backends and all declared controls
+     When call run_all
+
+     1.1) The status should be success
+
+            expected: success (zero)
+                 got: failure (non-zero) [status: 1]
+
+          # model/conformance-pilot/tests/shellspec/pilot_spec.sh:157
+
+     1.2) The output should equal MATCH
+
+            expected: "MATCH"
+                 got: ""
+
+          # model/conformance-pilot/tests/shellspec/pilot_spec.sh:158
+
+Finished in 1.19 seconds (user: 0.63s, sys: 1.13s) [time: external-time]
+8 examples, 1 failure
+
+
+Failure examples / Errors: (Listed here affect your suite's status)
+
+shellspec model/conformance-pilot/tests/shellspec/pilot_spec.sh:155 # 1) model-based conformance retained S5 pilot checks both backends and all declared controls FAILED
+
+E140_RESOURCE_GUARD_VALID	sid=766125	remaining=0

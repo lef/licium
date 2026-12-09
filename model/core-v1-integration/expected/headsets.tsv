@@ -1,0 +1,6 @@
+phase	head_count	heads	conflict
+base	1	root-base	none
+offline-merged-inventory	2	root-left,root-right	PREFERRED_LANGUAGE_CONFLICT
+stored-merge-unpublished	2	root-left,root-right	PREFERRED_LANGUAGE_CONFLICT
+rejected-merge-publication	2	root-left,root-right	PREFERRED_LANGUAGE_CONFLICT
+explicit-merge	1	root-merge	none

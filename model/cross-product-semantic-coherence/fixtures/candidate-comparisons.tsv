@@ -1,0 +1,5 @@
+difference_id	left_candidate_id	right_candidate_id	classifier_observation_ref	obligation_id
+DIF01	CAND-A	CAND-A	OBS01	OBL01
+DIF02	CAND-A	CAND-B	OBS02	OBL02
+DIF03	CAND-B	CAND-A	OBS03	OBL03
+DIF04	CAND-A	CAND-A-MUTATED	OBS04	OBL04

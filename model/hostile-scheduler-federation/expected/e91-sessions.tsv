@@ -1,0 +1,4 @@
+duplicate-delivery	object-count	unchanged
+interleaved-sessions	fair-drain	converged
+reverse-prefix	resume	complete
+stale-cut	new-object	next-session

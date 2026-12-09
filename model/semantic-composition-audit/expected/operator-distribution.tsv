@@ -1,0 +1,7 @@
+operation	pair_cases	pair_mismatches	triple_cases	triple_mismatches	disposition
+composition	4096	2360	262144	185436	not-distributive
+fixed_point	4096	1128	262144	62364	not-distributive
+projection	4096	0	262144	0	bounded-compatible
+selection	4096	0	262144	0	bounded-compatible
+set_union	4096	0	262144	0	bounded-compatible
+

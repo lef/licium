@@ -1,0 +1,10 @@
+diff -ru model/conformance-pilot/runs/candidate-005/retained/pilot/controls/id-only-content/original/trace/consumed.input.tsv model/conformance-pilot/runs/candidate-005/retained/pilot/controls/id-only-content/input/trace/consumed.input.tsv
+--- model/conformance-pilot/runs/candidate-005/retained/pilot/controls/id-only-content/original/trace/consumed.input.tsv	2026-09-13 02:52:54.608030098 +0900
++++ model/conformance-pilot/runs/candidate-005/retained/pilot/controls/id-only-content/input/trace/consumed.input.tsv	2026-09-13 02:52:54.767089004 +0900
+@@ -1,5 +1,5 @@
+ def-main	definition	identity-definition	requires	select,typed-compare	-	sem-v1	-	-	select-public
+-s5-a0	association	entity-lef	display-name	Alice	s5-e1	-	-	-	-
++s5-a0	association	entity-lef	display-name	Mallory	s5-e1	-	-	-	-
+ s5-e1	source_occurrence	producer-1	supports	subject-x	-	-	-	-	-
+ s5-r0	root	state	complete	complete	-	-	-	s5-e1,s5-a0,s5-secret,def-main,sem-v1	-
+ s5-secret	association	entity-lef	recovery-secret	SECRET-S5	s5-e1	-	-	-	-

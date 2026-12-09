@@ -1,0 +1,15 @@
+case_id	branch	fact_kind	left_value	right_value
+CX01	A	edge	a	b
+CX01	B	edge	b	c
+CX02	A	edge	a	b
+CX02	B	edge	b	c
+CX03	A	grant	admin	-
+CX03	B	retract	admin	-
+CX04	A	color	red	-
+CX04	B	color	blue	-
+CX05	A	role	admin	-
+CX05	B	relationship	guardian	-
+CX06	A	value	left	-
+CX06	B	value	right	-
+CX07	A	value	left	-
+CX07	B	value	right	-

@@ -1,0 +1,55 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Warning: Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 0 and seed 1 with 1 worker on 1 cores with 494MB heap and 64MB offheap memory [pid: 3] (Linux 6.18.58.1-microsoft-standard-WSL2 aarch64, Eclipse Adoptium 17.0.20.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /model/P4Judge.tla
+Parsing file /model/P4Candidate.tla
+Parsing file /model/P4Expected.tla
+Parsing file /model/P4Inputs.tla
+Parsing file /work/Naturals.tla
+Parsing file /work/Sequences.tla
+Parsing file /work/FiniteSets.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module P4Inputs
+Semantic processing of module P4Candidate
+Semantic processing of module P4Expected
+Semantic processing of module P4Judge
+Starting... (2026-12-05 03:50:42)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-05 03:50:42.
+Progress(8) at 2026-12-05 03:50:45: 5,932 states generated (5,932 s/min), 2,226 distinct states found (2,226 ds/min), 1,124 states left on queue.
+Progress(12) at 2026-12-05 03:51:45: 77,778 states generated (71,846 s/min), 27,766 distinct states found (25,540 ds/min), 11,390 states left on queue.
+Progress(14) at 2026-12-05 03:52:45: 159,489 states generated (81,711 s/min), 55,923 distinct states found (28,157 ds/min), 20,809 states left on queue.
+Progress(15) at 2026-12-05 03:53:45: 234,064 states generated (74,575 s/min), 80,844 distinct states found (24,921 ds/min), 27,306 states left on queue.
+Progress(16) at 2026-12-05 03:54:45: 303,865 states generated (69,801 s/min), 103,897 distinct states found (23,053 ds/min), 31,843 states left on queue.
+Progress(16) at 2026-12-05 03:55:45: 367,361 states generated (63,496 s/min), 124,797 distinct states found (20,900 ds/min), 36,085 states left on queue.
+Progress(17) at 2026-12-05 03:56:45: 426,175 states generated (58,814 s/min), 144,325 distinct states found (19,528 ds/min), 39,008 states left on queue.
+Progress(17) at 2026-12-05 03:57:45: 483,268 states generated (57,093 s/min), 162,697 distinct states found (18,372 ds/min), 41,565 states left on queue.
+Progress(17) at 2026-12-05 03:58:45: 534,090 states generated (50,822 s/min), 178,866 distinct states found (16,169 ds/min), 42,550 states left on queue.
+Progress(18) at 2026-12-05 03:59:45: 586,784 states generated (52,694 s/min), 195,922 distinct states found (17,056 ds/min), 43,513 states left on queue.
+Progress(18) at 2026-12-05 04:00:46: 624,564 states generated (37,780 s/min), 207,912 distinct states found (11,990 ds/min), 43,832 states left on queue.
+Progress(18) at 2026-12-05 04:01:46: 666,377 states generated (41,813 s/min), 221,424 distinct states found (13,512 ds/min), 44,192 states left on queue.
+Progress(19) at 2026-12-05 04:02:46: 720,870 states generated (54,493 s/min), 238,553 distinct states found (17,129 ds/min), 42,848 states left on queue.
+Progress(19) at 2026-12-05 04:03:46: 776,137 states generated (55,267 s/min), 255,791 distinct states found (17,238 ds/min), 41,172 states left on queue.
+Progress(20) at 2026-12-05 04:04:46: 831,460 states generated (55,323 s/min), 273,074 distinct states found (17,283 ds/min), 38,157 states left on queue.
+Progress(20) at 2026-12-05 04:05:46: 874,899 states generated (43,439 s/min), 286,319 distinct states found (13,245 ds/min), 34,477 states left on queue.
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  SIGSEGV (0xb) at pc=0x0000fa86bfaaa3dc, pid=3, tid=5
+#
+# JRE version: OpenJDK Runtime Environment Temurin-17.0.20.1+1 (17.0.20.1+1) (build 17.0.20.1+1)
+# Java VM: OpenJDK 64-Bit Server VM Temurin-17.0.20.1+1 (17.0.20.1+1, mixed mode, tiered, serial gc, linux-aarch64)
+# Problematic frame:
+# V  [libjvm.so+0xaba3dc]  markWord::displaced_mark_helper() const+0x1c
+#
+# No core dump will be written. Core dumps have been disabled. To enable core dumping, try "ulimit -c unlimited" before starting Java again
+#
+# An error report file with more information is saved as:
+# /tmp/hs_err_pid3.log
+#
+# If you would like to submit a bug report, please visit:
+#   https://github.com/adoptium/adoptium-support/issues
+#

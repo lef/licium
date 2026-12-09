@@ -1,0 +1,3 @@
+evidence_id	occurrence_id	binding_ref	producer_identity	source_entity_id	source_predicate	source_value_type	source_value	target_entity_id	target_predicate	target_value
+evidence-a	occurrence-a	binding-a	adapter-a	entity-lef	display-name	text	lef	lef	authenticated-as	lef
+evidence-b	occurrence-b	binding-b	adapter-b	entity-lef	display-name	text	lef	lef	authenticated-as	lef

@@ -1,0 +1,10 @@
+case_id	delegation_id	scope	audience	acting_role	evaluation_instant	authority_domain
+agent-audience-mismatch	d-agent	triage	payments	assistant	2026-08-11T12:00:00Z	corp
+agent-expired	d-expired	triage	soc-console	assistant	2026-08-11T12:00:00Z	corp
+agent-retracted	d-retracted	triage	soc-console	assistant	2026-08-11T12:00:00Z	corp
+agent-role-mismatch	d-agent	triage	soc-console	operator	2026-08-11T12:00:00Z	corp
+agent-scope-mismatch	d-agent	admin	soc-console	assistant	2026-08-11T12:00:00Z	corp
+agent-valid	d-agent	triage	soc-console	assistant	2026-08-11T12:00:00Z	corp
+human-valid	d-human	tax-file	tax-office	tax-agent	2026-08-11T12:00:00Z	personal
+two-hop-valid	d-chain-two-hop	read-alert	soc-console	tool	2026-08-11T12:00:00Z	corp
+workload-valid	d-workload	sign-internal	payments	worker	2026-08-11T12:00:00Z	payments

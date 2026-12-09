@@ -1,0 +1,3 @@
+transaction_id	status	before_count	incoming_count	after_count	collision_id
+TX-compatible	APPLIED	1	1	2	-
+TX-collision	OBJECT_IDENTITY_COLLISION	2	2	2	object-a

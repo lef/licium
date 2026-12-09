@@ -1,0 +1,4 @@
+def-role	definition	-	-	-	-	-	-	-	unique-role
+va	fact	alice	role	admin	line-a	-	-	-	-
+root-a	root	authority	-	-	-	-	r0	def-role,va	-
+pub-a	publication	authority	-	-	-	root-a	-	-	-

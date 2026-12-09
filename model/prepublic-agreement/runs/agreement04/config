@@ -1,0 +1,45 @@
+-------------------- tlapm configuration --------------------
+version == "99030da"
+built_with == "OCaml 5.5.2"
+tlapm_executable == "$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/bin/tlapm"
+max_threads == 8
+library_path == "$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/stdlib"
+search_path == << "$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/stdlib" >>
+Isabelle == "PATH='$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin'; export ISABELLE_HOME='$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/Isabelle-install'; export ML_HOME='$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/Isabelle-install/poly'; '$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/Isabelle-install/poly/poly' --eval 'PolyML.SaveState.loadHierarchy [\"$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/Isabelle-install/heaps/Pure\", \"$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/Isabelle-install/heaps/TLA+\", \"$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/Isabelle-install/heaps/Options\"]' --eval \"(use_thy $file_ml; writeln \\\"((TLAPS SUCCESS))\\\")\" </dev/null"
+Isabelle version == "Isabelle2025"
+zenon == "PATH='$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin'; zenon -p0 -x tla -oisar -max-time 1d \"$file\""
+zenon version == "zenon version 0.8.4 [a268] 2017-11-14"
+Executable "cvc4" not found in this PATH:
+$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin
+
+Executable "yices" not found in this PATH:
+$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin
+
+Z3 == "PATH='$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin'; z3 -smt2 -v:0 AUTO_CONFIG=false smt.MBQI=true \"$file\""
+Z3 version == "Z3 version 5.4.1 - 64 bit - build hashcode 145c0c51570a357cc558ce898ce77573ba9d4fbf"
+Executable "veriT" not found in this PATH:
+$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin
+
+SMT == "PATH='$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin'; z3 -smt2 -v:0 AUTO_CONFIG=false smt.MBQI=true \"$file\""
+SMT version == "Z3 version 5.4.1 - 64 bit - build hashcode 145c0c51570a357cc558ce898ce77573ba9d4fbf"
+Executable "SPASS" not found in this PATH:
+$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin
+
+Executable "zipperposition" not found in this PATH:
+$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin
+
+LS4 == "PATH='$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin'; ptl_to_trp -i $file | ls4"
+LS4 version == "unknown"
+flatten_obligations == TRUE
+normalize == TRUE
+=============================================================
+Executable "cvc4" not found in this PATH:
+$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin
+Executable "yices" not found in this PATH:
+$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin
+Executable "veriT" not found in this PATH:
+$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin
+Executable "SPASS" not found in this PATH:
+$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin
+Executable "zipperposition" not found in this PATH:
+$HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/lib/tlapm/backends/bin:/usr/bin:/bin

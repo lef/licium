@@ -1,0 +1,6 @@
+law	cases	violations	status
+associativity	262144	0	compatible
+commutativity	4096	0	compatible
+idempotency	64	0	compatible
+identity	64	0	compatible
+same-id-different-bytes	1	1	OBJECT_IDENTITY_COLLISION

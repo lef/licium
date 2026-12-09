@@ -1,0 +1,4 @@
+semantics_object_ref	semantics_family	exact_version	object_bytes_ref	registry_status
+semantics-001-a	licium-evaluation-semantics	0.0.1	semantics-bytes-001-a	bound
+semantics-001-b	licium-evaluation-semantics	0.0.1	semantics-bytes-001-b	collision-candidate
+semantics-002-a	licium-evaluation-semantics	0.0.2	semantics-bytes-002-a	bound

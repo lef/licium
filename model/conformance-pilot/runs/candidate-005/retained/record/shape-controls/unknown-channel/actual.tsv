@@ -1,0 +1,67 @@
+binding.binding	binding-v1
+binding.definition	def-main
+binding.receipt	receipt-s5
+binding.semantics	sem-v1
+binding.shape	identity
+capability.checked	present
+capability.use	present
+channel	input.attempted	present
+channel	input.checked	present
+channel	input.consumed	present
+channel	repository.after	present
+channel	repository.before	present
+channel	result.provenance	present
+channel	result.selected	present
+channel	unknown	present
+head.checked	R1
+head.use	R1
+hook	after-check	R0
+input.attempted	D
+input.attempted	N0
+input.attempted	O1
+input.attempted	Q0
+input.attempted	S
+input.attempted	X
+input.checked	D
+input.checked	N0
+input.checked	O1
+input.checked	Q0
+input.checked	S
+input.checked	X
+input.consumed	D
+input.consumed	N0
+input.consumed	O1
+input.consumed	Q0
+input.consumed	S
+input.consumed	X
+local.delta	unchanged
+raw.status	0
+raw.stderr	empty
+repository.after	D
+repository.after	N0
+repository.after	N1
+repository.after	O1
+repository.after	O2
+repository.after	P0
+repository.after	P1
+repository.after	Q0
+repository.after	Q1
+repository.after	S
+repository.after	X
+repository.before	D
+repository.before	N0
+repository.before	N1
+repository.before	O1
+repository.before	O2
+repository.before	P0
+repository.before	Q0
+repository.before	Q1
+repository.before	S
+repository.before	X
+result.provenance	entity-lef	display-name	Alice	s5-e1	producer-1
+result.selected	entity-lef	display-name	Alice
+result.status	success
+result.summary	Alice	-	1	0
+root.attempted	R0
+root.checked	R0
+root.requested	R0

@@ -1,0 +1,9 @@
+malformed	Stored	rejected	DECODE_FAILED	0
+missing-ref	Decoded	rejected	MISSING_REQUIRED_REF	0
+missing-ref-after-structure	Decoded	rejected	MISSING_REQUIRED_REF	0
+negative-cycle	WellFormed	rejected	NEGATIVE_CYCLE	0
+resource-excess	WellFormed	rejected	RESOURCE_LIMIT	0
+unknown-schema	Stored	retained	UNKNOWN_SCHEMA	0
+unknown-semantics	WellFormed	rejected	UNSUPPORTED_SEMANTICS	0
+unsupported-capability	Validated	rejected	UNSUPPORTED_CAPABILITY	0
+valid	Validated	accepted	ACCEPTED	1

@@ -1,0 +1,7 @@
+id	backend	schedule	mutation	expected_key	source_case
+L-flatfile	flatfile	late-head	none	L	model/core-modeling-s5/runs/final-002/cases/dash/flatfile-late-head
+E-flatfile	flatfile	early-head	none	E	model/core-modeling-s5/runs/final-002/cases/dash/flatfile-early-head
+F-flatfile	flatfile	early-head	latest	F	model/core-modeling-s5/runs/final-002/cases/dash/flatfile-early-head-latest
+L-sqlite	sqlite	late-head	none	L	model/core-modeling-s5/runs/final-002/cases/dash/sqlite-late-head
+E-sqlite	sqlite	early-head	none	E	model/core-modeling-s5/runs/final-002/cases/dash/sqlite-early-head
+F-sqlite	sqlite	early-head	latest	F	model/core-modeling-s5/runs/final-002/cases/dash/sqlite-early-head-latest

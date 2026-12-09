@@ -1,0 +1,2 @@
+comparison_id	before_request_id	after_request_id	before_result_bytes_ref	after_result_bytes_ref	byte_observation
+CRS01	CER01	CER02	result-bytes-candidate-a-001	result-bytes-candidate-a-001	byte-identical

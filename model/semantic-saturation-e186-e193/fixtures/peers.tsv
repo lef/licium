@@ -1,0 +1,7 @@
+peer_id	backend	authority_domain
+peer-1	flat-file	domain-a
+peer-2	flat-file	domain-a
+peer-3	flat-file	domain-a
+peer-4	sqlite	domain-a
+peer-5	sqlite	domain-a
+peer-6	sqlite	domain-a

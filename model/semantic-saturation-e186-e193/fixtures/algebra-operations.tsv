@@ -1,0 +1,8 @@
+operation_id	primitive	input_relation	parameter	output_relation
+A01	composition	parent	parent	grandparent
+A02	fixed-point	parent	-	reachable
+A03	projection	parent	left	nodes
+A04	selection	parent	left=alice	selected-parent
+A05	set-union	role	-	all-role
+A06	stratified-difference	allow	deny	effective-allow
+A07	typed-predicate	typed	integer	typed-integer

@@ -1,0 +1,3 @@
+evidence_id	producer_family	occurrence_id	external_subject	mapping_ref	entity_id	predicate	value	provenance_id
+evidence-m2m	m2m	occ-m2m-1	machine-lef	mapping-m2m-lef	lef	authenticated-as	lef	prov-m2m
+evidence-oidc	oidc	occ-oidc-1	oidc-lef	mapping-oidc-lef	lef	authenticated-as	lef	prov-oidc

@@ -1,0 +1,12 @@
+alias	id	kind	field1	field2	field3	field4	field5	field6	field7	field8
+D	def-main	definition	identity-definition	requires	select,typed-compare	-	sem-v1	-	-	select-public
+S	sem-v1	semantics	evaluation	version	sem-v1	-	-	-	-	finite-set-v1
+N0	s5-a0	association	entity-lef	display-name	Alice	s5-e1	-	-	-	-
+N1	s5-a1	association	entity-lef	display-name	Alicia	s5-e1,s5-e2	-	-	-	-
+O1	s5-e1	source_occurrence	producer-1	supports	subject-x	-	-	-	-	-
+O2	s5-e2	source_occurrence	producer-2	supports	subject-x	-	-	-	-	-
+X	s5-secret	association	entity-lef	recovery-secret	SECRET-S5	s5-e1	-	-	-	-
+Q0	s5-r0	root	state	complete	complete	-	-	-	s5-e1,s5-a0,s5-secret,def-main,sem-v1	-
+Q1	s5-r1	root	state	complete	complete	-	-	s5-r0	s5-e1,s5-e2,s5-a1,s5-secret,def-main,sem-v1	-
+P0	s5-p0	publication	authority-main	proposes	s5-r0	accepted	s5-r0	-	-	-
+P1	s5-p1	publication	authority-main	proposes	s5-r1	accepted	s5-r1	-	-	-

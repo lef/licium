@@ -1,0 +1,5 @@
+PATH=/usr/bin:/bin
+LC_ALL=C
+LANG=C
+TZ=UTC
+MALLOC_ARENA_MAX=2

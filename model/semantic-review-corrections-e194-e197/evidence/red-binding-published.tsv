@@ -1,0 +1,2 @@
+evidence_id	target_record_id	value	occurrence_id	binding_ref	provenance_ref	local_evaluation	copied_foreign_result	protocol_vocabulary
+evidence-a	observation-collision	lef	occurrence-a	binding-a	provenance-a	1	0	0

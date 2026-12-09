@@ -1,0 +1,2 @@
+transaction_id	status	receiver_before	receiver_after	partial_applied
+TX00	OBJECT_IDENTITY_COLLISION	object-x=bytes-a	object-x=bytes-a	0

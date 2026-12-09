@@ -1,0 +1,16 @@
+record_kind	suite_id	source_manifest	source_suite_id	entrypoint	claims	positive_witness	negative_witness	target_decision	failure_postcondition	tier	metadata_status
+reference	core-v0	model/core-v1-integration/fixtures/living-tests.tsv	core-v0	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	reference-slice	model/core-v1-integration/fixtures/living-tests.tsv	reference-slice	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	legacy-e1-e73	model/core-v1-integration/fixtures/living-tests.tsv	legacy-e1-e73	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	backend-conformance	model/core-v1-integration/fixtures/living-tests.tsv	backend-conformance	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	six-peer	model/core-v1-integration/fixtures/living-tests.tsv	six-peer	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	filesystem-sync	model/core-v1-integration/fixtures/living-tests.tsv	filesystem-sync	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	hostile-scheduler	model/core-v1-integration/fixtures/living-tests.tsv	hostile-scheduler	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	evaluation-algebra	model/core-v1-integration/fixtures/living-tests.tsv	evaluation-algebra	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	evaluation-validator	model/core-v1-integration/fixtures/living-tests.tsv	evaluation-validator	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	receipt-six-peer	model/core-v1-integration/fixtures/living-tests.tsv	receipt-six-peer	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	protocol-proof	model/core-v1-integration/fixtures/living-tests.tsv	protocol-proof	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	oidc-topologies	model/core-v1-integration/fixtures/living-tests.tsv	oidc-topologies	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	authentication-evidence	model/core-v1-integration/fixtures/living-tests.tsv	authentication-evidence	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+reference	protocol-neutral	model/core-v1-integration/fixtures/living-tests.tsv	protocol-neutral	@source	@source	@source	@source	@source	@source	@source	inherited-by-reference
+addition	public-candidate-semantics	-	-	model/public-candidate-semantics/verify-all.sh	E156-E164	model/public-candidate-semantics/fixtures/impact-roots.tsv	model/public-candidate-semantics/expected/impact-disposition.tsv	public-candidate-semantic-closure	nonzero-on-unclosed-acceptance-or-pending-impact	integration	expected-first

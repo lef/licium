@@ -1,0 +1,6 @@
+case_id	receipt_definition	request_definition	receipt_semantics	request_semantics	receipt_validator	binding_validator	receipt_shape	request_shape	expected
+matching	def-main	def-main	sem-v1	sem-v1	validator-v1	validator-v1	identity	identity	eligible
+definition-mismatch	def-main	def-other	sem-v1	sem-v1	validator-v1	validator-v1	identity	identity	RECEIPT_DEFINITION_MISMATCH
+semantics-mismatch	def-main	def-main	sem-v1	sem-v9	validator-v1	validator-v1	identity	identity	RECEIPT_SEMANTICS_MISMATCH
+validator-mismatch	def-main	def-main	sem-v1	sem-v1	validator-v1	validator-v9	identity	identity	VALIDATOR_BINDING_MISMATCH
+shape-mismatch	def-main	def-main	sem-v1	sem-v1	validator-v1	validator-v1	identity	other	OUTPUT_SHAPE_MISMATCH

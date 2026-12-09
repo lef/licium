@@ -1,0 +1,2 @@
+cut_ref	definition_ref	profile_ref	context_ref	semantics_ref	authority_ref	receipt_ref	evaluator_ref	peer_count	result_variants	logical_result	status
+cut-resolution	def-1	profile-1	context-1	semantics-1	authority-1	receipt-1	evaluator-1	2	1	identity-view-lef	EQUAL_LOGICAL_RESULT

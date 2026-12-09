@@ -1,0 +1,8 @@
+delivery_id	occurrence_id	object_id	representation	root_id	authority_domain	accepted_publication	trusted
+delivery-a	occ-a	object-x	bytes-a	root-a	domain-main	1	1
+delivery-a	occ-a	object-x	bytes-a	root-a	domain-main	1	1
+delivery-a2	occ-a2	object-x	bytes-a	root-a	domain-main	1	1
+delivery-b	occ-b	object-x	bytes-b	root-b	domain-main	1	1
+delivery-c	-	object-c	bytes-c	root-c	domain-main	0	1
+delivery-d	occ-d	object-d	bytes-d	root-d	domain-main	0	1
+delivery-evil	occ-evil	object-x	bytes-evil	root-evil	domain-foreign	0	0

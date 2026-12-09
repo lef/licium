@@ -1,0 +1,7 @@
+planned_action	closure_state	expected_disposition	expected_marker	required_evidence
+inherit	PENDING_EXPECTED_FIRST	FAIL	E164_IMPACT_HASH_PENDING	prior-and-current-independently-recomputed-exact-closure-hashes
+inherit	VERIFIED_CHANGED	FAIL	E164_CHANGED_CLOSURE_CANNOT_INHERIT	changed-path-reachability-requires-leaf-run
+inherit	VERIFIED_UNCHANGED	INHERIT	E164_EVIDENCE_INHERITED	matching-prior-and-current-closure-hashes-plus-prior-evidence-binding
+run	PENDING_EXPECTED_FIRST	FAIL	E164_IMPACT_HASH_PENDING	current-independently-recomputed-exact-closure-hash-and-existing-leaf-entrypoint
+run	VERIFIED_CHANGED	RUN	E164_AFFECTED_LEAF_RUN_REQUIRED	current-closure-hash-and-guarded-leaf-result
+run	VERIFIED_NEW	RUN	E164_NEW_CAPSTONE_RUN_REQUIRED	current-closure-hash-and-guarded-capstone-result

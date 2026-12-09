@@ -1,0 +1,4 @@
+case_id	status	identity_view	delegation_relations	diagnostics	provenance	current_after	headset_after
+complete-detached-restore	replayed	byte-identical	byte-identical	byte-identical	byte-identical	root-current	root-current
+missing-historical-input	rejected	HISTORICAL_INPUT_MISSING	-	-	-	root-current	root-current
+wrong-archive	rejected	ARCHIVE_CLOSURE_MISMATCH	-	-	-	root-current	root-current

@@ -1,0 +1,5 @@
+complete	all-required-refs	accepted
+missing-binding	closure	EVIDENCE_CLOSURE_INCOMPLETE
+missing-member	closure	EVIDENCE_CLOSURE_INCOMPLETE
+missing-root	resolution	EVIDENCE_REF_UNAVAILABLE
+pin-mismatch	closure	EVIDENCE_PIN_MISMATCH

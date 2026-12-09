@@ -1,0 +1,5 @@
+difference_id	left_candidate_id	right_candidate_id	left_semantics_object_ref	right_semantics_object_ref	left_object_bytes_ref	right_object_bytes_ref	added_relation_refs	removed_relation_refs	changed_relation_refs	candidate_a_before_b_result_ref	candidate_a_after_b_result_ref	candidate_a_before_b_result_bytes_ref	candidate_a_after_b_result_bytes_ref	representation_observation	classifier_observation_ref	obligation_id
+DIF01	CAND-A	CAND-A	semantics-001-a	semantics-001-a	semantics-bytes-001-a	semantics-bytes-001-a	-	-	-	-	-	-	-	representation-stable	OBS01	OBL01
+DIF02	CAND-A	CAND-B	semantics-001-a	semantics-002-a	semantics-bytes-001-a	semantics-bytes-002-a	relation-selection-witness-002	-	-	result-candidate-a-001	result-candidate-a-001	result-bytes-candidate-a-001	result-bytes-candidate-a-001	representation-stable	OBS02	OBL02
+DIF03	CAND-B	CAND-A	semantics-002-a	semantics-001-a	semantics-bytes-002-a	semantics-bytes-001-a	-	relation-selection-witness-002	-	-	-	-	-	representation-stable	OBS03	OBL03
+DIF04	CAND-A	CAND-A-MUTATED	semantics-001-a	semantics-001-a	semantics-bytes-001-a	semantics-bytes-001-a-mutated	-	-	-	-	-	-	-	OBJECT_REPRESENTATION_CHANGED	OBS04	OBL04

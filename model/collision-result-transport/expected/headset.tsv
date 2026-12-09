@@ -1,0 +1,6 @@
+stage	head_count	heads	view_status	untrusted_visible
+branch-plus-untrusted	2	root-a;root-b	OBJECT_IDENTITY_COLLISION	0
+branch-published	2	root-a;root-b	OBJECT_IDENTITY_COLLISION	0
+resolution-published	1	root-resolution	RESOLVED	0
+resolution-stored	2	root-a;root-b	OBJECT_IDENTITY_COLLISION	0
+stored-only	0	-	NO_ACCEPTED_HEAD	0

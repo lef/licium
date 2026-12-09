@@ -1,0 +1,7 @@
+case_id	status	reason	result_relations	secret_occurrences
+ctx-audience-substitution	rejected	CONTEXT_BINDING_MISMATCH	0	0
+ctx-employee-valid	accepted	-	2	0
+ctx-father-valid	accepted	-	1	0
+ctx-missing	rejected	CONTEXT_NOT_AVAILABLE	0	0
+ctx-purpose-near-miss	rejected	CONTEXT_BINDING_MISMATCH	0	0
+ctx-soc-valid	accepted	-	1	0

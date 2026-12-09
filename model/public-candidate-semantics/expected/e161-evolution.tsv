@@ -1,0 +1,5 @@
+case_id	stored	validated	prepared	result	receipt_ref	prior_receipt_preserved
+unknown-later-validator	1	1	1	1	receipt-unknown-later	1
+unknown-old-validator	1	0	0	0	receipt-unknown-old	1
+v1-historical-after-v2	1	1	1	1	receipt-v1	1
+v2-current	1	1	1	1	receipt-v2	1

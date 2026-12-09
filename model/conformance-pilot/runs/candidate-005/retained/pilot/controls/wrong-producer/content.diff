@@ -1,0 +1,6 @@
+diff -ru model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/original/trace/provenance.tsv model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/provenance.tsv
+--- model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/original/trace/provenance.tsv	2026-09-13 02:52:53.785215618 +0900
++++ model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/provenance.tsv	2026-09-13 02:52:53.975087482 +0900
+@@ -1 +1 @@
+-entity-lef	display-name	Alice	s5-e1	producer-1
++entity-lef	display-name	Alice	s5-e1	producer-other

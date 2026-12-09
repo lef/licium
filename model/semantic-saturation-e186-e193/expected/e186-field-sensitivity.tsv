@@ -1,0 +1,2 @@
+causal_field_count	posix_changed_count	sqlite_changed_count	mutated_parity_count	status
+62	62	62	62	FIELD_LEVEL_CAUSALITY_OBSERVED

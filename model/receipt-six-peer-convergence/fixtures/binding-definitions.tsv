@@ -1,0 +1,7 @@
+binding_id	validator_revision	semantics
+binding-v1-sem1	validator-v1	sem-v1
+binding-v1-sem2	validator-v1	sem-v2
+binding-v2-sem2	validator-v2	sem-v2
+binding-missing	validator-v2	sem-v2
+binding-wrong	validator-v2	sem-v1
+

@@ -1,0 +1,9 @@
+case	before_result	before_view	cache_after_restart	after_result	after_view
+prepared-merge	eligible	view:def-merge	empty	miss-rebuild:eligible	view:def-merge
+old-future-v1	RECEIPT_NOT_ACCEPTED	none	empty	RECEIPT_NOT_ACCEPTED	none
+new-future-v2	eligible	view:def-future	empty	eligible	view:def-future
+left	eligible	view:def-left	empty	eligible	view:def-left
+right	eligible	view:def-right	empty	eligible	view:def-right
+merge	eligible	view:def-merge	empty	eligible	view:def-merge
+
+

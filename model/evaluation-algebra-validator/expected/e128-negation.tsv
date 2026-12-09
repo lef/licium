@@ -1,0 +1,7 @@
+absent-complete	truth	FalseByAbsence	COMPLETE_ABSENCE
+absent-incomplete	truth	Unavailable	INCOMPLETE_INPUT
+explicit-false	truth	FalseExplicit	EXPLICIT_FALSE
+mixed-negative-cycle	definition	rejected	NEGATIVE_CYCLE
+mutual-negative	definition	rejected	NEGATIVE_CYCLE
+positive-recursion	definition	accepted	ACCEPTED
+stratified	definition	accepted	ACCEPTED

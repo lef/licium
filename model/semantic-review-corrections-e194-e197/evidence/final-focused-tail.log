@@ -1,0 +1,124 @@
+case_id	status
+base-posix-exact	PASS
+base-posix-no-duplicates	PASS
+base-sqlite-exact	PASS
+base-sqlite-no-duplicates	PASS
+base-parity	PASS
+base-source-retained	PASS
+overlap-posix-set	PASS
+overlap-posix-no-duplicates	PASS
+overlap-sqlite-set	PASS
+overlap-sqlite-no-duplicates	PASS
+overlap-parity	PASS
+overlap-source-retained	PASS
+replay-posix-exact	PASS
+replay-posix-no-duplicates	PASS
+replay-sqlite-exact	PASS
+replay-sqlite-no-duplicates	PASS
+replay-parity	PASS
+replay-source-retained	PASS
+permutation-posix-exact	PASS
+permutation-posix-no-duplicates	PASS
+permutation-sqlite-exact	PASS
+permutation-sqlite-no-duplicates	PASS
+permutation-parity	PASS
+permutation-source-retained	PASS
+diamond-posix-set	PASS
+diamond-posix-no-duplicates	PASS
+diamond-sqlite-set	PASS
+diamond-sqlite-no-duplicates	PASS
+diamond-parity	PASS
+diamond-source-retained	PASS
+E194_E197_ORACLE group=algebra failures=0
+case_id	status
+base-posix-counts	PASS
+base-posix-relations	PASS
+base-sqlite-counts	PASS
+base-sqlite-relations	PASS
+base-parity	PASS
+order-posix-counts	PASS
+order-posix-relations	PASS
+order-sqlite-counts	PASS
+order-sqlite-relations	PASS
+order-parity	PASS
+provenance-posix-counts	PASS
+provenance-posix-relations	PASS
+provenance-sqlite-counts	PASS
+provenance-sqlite-relations	PASS
+provenance-parity	PASS
+permutation-posix-counts	PASS
+permutation-posix-relations	PASS
+permutation-sqlite-counts	PASS
+permutation-sqlite-relations	PASS
+permutation-parity	PASS
+E194_E197_ORACLE group=sequence failures=0
+case_id	status
+relations-posix-error	PASS
+relations-posix-atomic	PASS
+relations-posix-cleanup	PASS
+relations-sqlite-error	PASS
+relations-sqlite-atomic	PASS
+relations-sqlite-cleanup	PASS
+algebra-operations-posix-error	PASS
+algebra-operations-posix-atomic	PASS
+algebra-operations-posix-cleanup	PASS
+algebra-operations-sqlite-error	PASS
+algebra-operations-sqlite-atomic	PASS
+algebra-operations-sqlite-cleanup	PASS
+sequence-elements-posix-error	PASS
+sequence-elements-posix-atomic	PASS
+sequence-elements-posix-cleanup	PASS
+sequence-elements-sqlite-error	PASS
+sequence-elements-sqlite-atomic	PASS
+sequence-elements-sqlite-cleanup	PASS
+E194_E197_ORACLE group=errors failures=0
+mutation_id	ordinary_oracle_exit	specific_illegal_artifact	status
+ST27	1	1	KILLED
+ST40	1	1	KILLED
+ST43	1	1	KILLED
+ST47	1	1	KILLED
+ST48	1	1	KILLED
+ST49	1	1	KILLED
+E197_MUTATIONS_VALID mutations=6 normal_groups=3
+DEV_SH_TOOLS_VALID
+DEV_SH_PROJECT_VALID
+DEV_SH_TESTS_PRESENT 1
+DEV_SH_PROJECT_VALID
+DEV_SH_TESTS_PRESENT 1
+Running: /usr/bin/yash [yash 2.55]
+
+E194-E197 real-path correction oracles
+  rejects malformed mapping without publishing partial artifacts
+  preserves set laws, source facts and independent exact relations
+  observes sequence order and provenance associations beyond counts
+  fails complete evaluation when an input is unavailable
+
+Finished in 5.11 seconds (user: 1.87s, sys: 3.56s) [time: external-time]
+4 examples, 0 failures
+
+Running: /usr/bin/dash [sh]
+
+E194-E197 real-path correction oracles
+  rejects malformed mapping without publishing partial artifacts
+  preserves set laws, source facts and independent exact relations
+  observes sequence order and provenance associations beyond counts
+  fails complete evaluation when an input is unavailable
+
+Finished in 3.75 seconds (user: 1.53s, sys: 2.43s) [time: external-time]
+4 examples, 0 failures
+
+Running: /usr/bin/busybox sh [sh]
+
+E194-E197 real-path correction oracles
+  rejects malformed mapping without publishing partial artifacts
+  preserves set laws, source facts and independent exact relations
+  observes sequence order and provenance associations beyond counts
+  fails complete evaluation when an input is unavailable
+
+Finished in 4.18 seconds (user: 1.60s, sys: 2.84s) [time: external-time]
+4 examples, 0 failures
+
+E186_AUTHORITY_VALID revision=2fce83f552450b07aff99d1542258c25a19fe80f paths=54
+E186_E193_MANIFEST_VALID files=81
+E194_E197_STATIC_VALID shells=3 examples_per_shell=4
+E194_E197_FOCUSED_VALID ordinary_assertions=107 mutants=6

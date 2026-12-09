@@ -1,0 +1,6 @@
+event_id	event_kind	root_ref	parents	accepted
+EV01	store-root	root-left	root-base	yes
+EV02	store-root	root-right	root-base	yes
+EV03	store-root	root-merge	root-left,root-right	yes
+EV04	publication	root-merge	-	no
+EV05	publication	root-merge	-	yes

@@ -1,0 +1,15 @@
+peer	binding_id
+A	binding-v1-sem1
+A	binding-v1-sem2
+A	binding-v2-sem2
+A	binding-wrong
+B	binding-v1-sem1
+B	binding-v2-sem2
+C	binding-v1-sem1
+C	binding-v2-sem2
+D	binding-v1-sem1
+D	binding-v1-sem2
+D	binding-v2-sem2
+E	binding-v1-sem1
+E	binding-v2-sem2
+F	binding-v1-sem1

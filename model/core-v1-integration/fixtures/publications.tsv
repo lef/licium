@@ -1,0 +1,6 @@
+publication_id	root	disposition
+publication-base	root-base	accepted
+publication-left	root-left	accepted
+publication-right	root-right	accepted
+publication-merge-rejected	root-merge	rejected
+publication-merge	root-merge	accepted

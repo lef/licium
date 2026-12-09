@@ -1,0 +1,10 @@
+definition	schema	semantics	class	shape	capabilities
+def-known	schema-v1	sem-v1	valid	shape-identity	select
+def-future	schema-v2	sem-v2	valid	shape-identity	select
+def-unsupported	schema-v1	sem-v3	unsupported	shape-identity	select
+def-negative	schema-v2	sem-v2	negative-cycle	shape-identity	select
+def-large	schema-v2	sem-v2	size9	shape-identity	select
+def-left	schema-v2	sem-v2	valid	shape-identity	select
+def-right	schema-v2	sem-v2	valid	shape-identity	select
+def-merge	schema-v2	sem-v2	valid	shape-identity	project,select
+

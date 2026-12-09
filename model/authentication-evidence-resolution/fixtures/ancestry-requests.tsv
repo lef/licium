@@ -1,0 +1,5 @@
+chain	root-chain	def-single	profile-auth	context-login	trust-v1	time-t1	req-aal1
+cycle	root-cycle	def-single	profile-auth	context-login	trust-v1	time-t1	req-aal1
+diamond	root-diamond	def-single	profile-auth	context-login	trust-v1	time-t1	req-aal1
+limit	root-limit	def-single	profile-auth	context-login	trust-v1	time-t1	req-aal1
+missing-parent	root-missing	def-single	profile-auth	context-login	trust-v1	time-t1	req-aal1

@@ -1,0 +1,7 @@
+case_id	root	definition	definition_kind	semantics	expected_stage	expected_status	receipt_rows	result_rows
+valid	root-base	def-main	definition	sem-v1	Validated	ACCEPTED	5	0
+missing-root	root-missing	def-main	definition	sem-v1	Stored	ROOT_MISSING	0	0
+incomplete-root	root-incomplete	def-main	definition	sem-v1	Stored	ROOT_INCOMPLETE	0	0
+missing-definition	root-base	def-missing	-	sem-v1	Decoded	DEFINITION_MISSING	0	0
+wrong-kind	root-base	assoc-display	association	sem-v1	Decoded	DEFINITION_INVALID	0	0
+unsupported-semantics	root-base	def-unsupported	definition	sem-v9	WellFormed	UNSUPPORTED_SEMANTICS	0	0

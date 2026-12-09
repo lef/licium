@@ -1,0 +1,7 @@
+case_id	archive_ref	replay_status	parent_result_bytes	merge_result_bytes	missing_object_ref	current_after	headset_after	actual_version_authority_after
+AR168-01-complete	archive-e168-complete	byte-identical	result-bytes-employee-a-001,result-bytes-father-b-001,result-bytes-soc-b-001	result-bytes-merge-001	-	unchanged	TOPOLOGY01	unchanged
+AR168-02-missing-input	archive-e168-complete	HISTORICAL_INPUT_MISSING	-	-	input-soc-001	unchanged	TOPOLOGY01	unchanged
+AR168-03-missing-receipt	archive-e168-complete	ARCHIVE_CLOSURE_MISMATCH	-	-	receipt-generated-b-father-001	unchanged	TOPOLOGY01	unchanged
+AR168-04-missing-merge-receipt	archive-e168-complete	ARCHIVE_CLOSURE_MISMATCH	-	-	receipt-generated-merge-b-001	unchanged	TOPOLOGY01	unchanged
+AR168-05-missing-merge-context	archive-e168-complete	ARCHIVE_CLOSURE_MISMATCH	-	-	ctx-merge-001	unchanged	TOPOLOGY01	unchanged
+AR168-06-missing-merge-semantics	archive-e168-complete	ARCHIVE_CLOSURE_MISMATCH	-	-	semantics-002-a	unchanged	TOPOLOGY01	unchanged

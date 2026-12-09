@@ -1,0 +1,5 @@
+broker-library	openid-client	pinned
+downstream	OP-B	issuer-b
+relying-party	RP-C	client-c
+trust-framework	tf-v1	external-fixture
+upstream	OP-A	issuer-a

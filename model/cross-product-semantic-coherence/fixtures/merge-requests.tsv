@@ -1,0 +1,2 @@
+merge_request_id	topology_id	merge_mode	target_authority_decision_ref	target_semantics_family	target_semantics_object_ref	target_definition_object_ref	target_context_ref	parent_head_ids	parent_result_refs
+MRG01	TOPOLOGY01	explicit	AUTH02	licium-evaluation-semantics	semantics-002-a	definition-v1	ctx-merge-001	HEAD01,HEAD02,HEAD03	result-employee-a-001,result-father-b-001,result-soc-b-001

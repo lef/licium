@@ -1,0 +1,7 @@
+request	peer	receipt	definition	semantics	shape	capabilities
+A01	A	receipt-future-a-v1	def-future	sem-v2	shape-identity	select
+A02	D	receipt-future-d-v1	def-future	sem-v2	shape-identity	select
+A03	B	receipt-negative-b-v2	def-negative	sem-v2	shape-identity	select
+A04	E	receipt-large-e-v2	def-large	sem-v2	shape-identity	select
+A05	B	receipt-unsupported-b-v2	def-unsupported	sem-v3	shape-identity	select
+

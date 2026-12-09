@@ -1,0 +1,5 @@
+6f2f036065cf5e4c88dc247f21f7066c569bb212308f4ee0fff72e0486e1442d  docs/DESIGN.md
+27729dc630bf04e70eac6d338a148e6d6feb261930e5b5b4e1cb40a95fec898c  model/experiment-contract/PLAN.md
+7d7b999b4e033cf818695ed5dc52280e1df205d6bf846984f5ce9fc4d420f2f6  model/experiment-contract/RESUME.md
+797df65c8937d1bfbc9cd3f3bc7feaf58d757638e245963c2c5db24e10b3beff  model/experiment-contract/ops/WORK-LOG.md
+445171415427aac6ed5b84015735527f1fe551de66bc1c3f45a173647c206de2  model/experiment-contract/ops/preparation-check-001/README.md

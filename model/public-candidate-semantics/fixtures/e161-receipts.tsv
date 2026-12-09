@@ -1,0 +1,5 @@
+receipt_ref	definition_ref	semantics_ref	validator_revision	output_shape	finding_set
+receipt-unknown-later	definition-unknown	semantics-001-a	validator-v3	identity-v3	accepted
+receipt-unknown-old	definition-unknown	semantics-001-a	validator-v1	identity-v1	unsupported-schema-v3
+receipt-v1	definition-v1	semantics-001-a	validator-v1	identity-v1	accepted
+receipt-v2	definition-v2	semantics-001-a	validator-v2	identity-v2	accepted

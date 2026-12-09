@@ -1,0 +1,5 @@
+source_input_ref	head_id	context_ref	entity_id	predicate	value	provenance_ref
+input-employee-001	HEAD01	ctx-employee	lef	employment-role	security-analyst	prov-employee-001
+input-father-001	HEAD02	ctx-father	lef	family-role	father	prov-father-001
+input-merge-001	MRG01	ctx-merge-001	lef	merge-request	HEAD01,HEAD02,HEAD03	prov-merge-001
+input-soc-001	HEAD03	ctx-soc	lef	soc-role	incident-commander	prov-agent

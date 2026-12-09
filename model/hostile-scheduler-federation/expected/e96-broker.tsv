@@ -1,0 +1,3 @@
+authorization-code	S256-PKCE	complete
+no-pkce	authorization	rejected
+rp-c-op-b-op-a	browser-flow	complete

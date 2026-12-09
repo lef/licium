@@ -1,0 +1,10 @@
+chain	chain	E	or	D	distinct	accepted
+star-a1	star	J	or	A1	distinct	accepted
+star-a2	star	J	or	A2	distinct	accepted
+star-a3	star	J	or	A3	distinct	accepted
+star-a4	star	J	or	A4	distinct	accepted
+three-or	three	J	or	B1	distinct	accepted
+three-and	three	J	and	B1,B2	distinct	accepted
+three-shared	three	J	and	B1,B2	shared	rejected
+asymmetric-short	asymmetric	J	or	A1	distinct	accepted
+asymmetric-long	asymmetric	J	or	C2	distinct	accepted

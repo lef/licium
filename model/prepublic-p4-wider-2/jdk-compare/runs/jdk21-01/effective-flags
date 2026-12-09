@@ -1,0 +1,11 @@
+ActiveProcessorCount 1
+ExitOnOutOfMemoryError true
+InitialHeapSize 33554432
+MaxHeapSize 805306368
+MaxMetaspaceSize 134217728
+ReservedCodeCacheSize 67108864
+ThreadStackSize 4096
+UseCompressedClassPointers false
+UseCompressedOops false
+UseParallelGC true
+UseSerialGC false

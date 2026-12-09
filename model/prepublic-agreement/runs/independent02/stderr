@@ -1,0 +1,198 @@
+File "./P4IndependentHistories.tla", line 35, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME RowIds(rows) == {row[1] : row \in rows},
+                  RowsForIds(rows, ids) == {row \in rows : row[1] \in ids},
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  ParseMembers(rootRow) == CommaTokens(rootRow[9], ""),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  LocalRow(rows, id) ==
+                    IF id \in RowIds(rows)
+                      THEN CHOOSE row \in rows : row[1] = id
+                      ELSE NoRecord,
+                  CheckedRoot(rows, id) ==
+                    LET row == LocalRow(rows, id)
+                    IN  IF row = NoRecord
+                          THEN NoRecord
+                          ELSE IF row[2] = "root" THEN row ELSE NoRecord,
+                  ScanLocal(rows, order) ==
+                    LET rd == CheckedRoot(rows, order[1])
+                        re ==
+                          IF rd = NoRecord
+                            THEN NoRecord
+                            ELSE CheckedRoot(rows, order[2])
+                        md ==
+                          IF rd = NoRecord
+                            THEN NoRecord
+                            ELSE ParseMembers(rd)
+                        me ==
+                          IF re = NoRecord
+                            THEN NoRecord
+                            ELSE ParseMembers(re)
+                        absentRoot ==
+                          IF rd = NoRecord
+                            THEN order[1]
+                            ELSE IF re = NoRecord THEN order[2] ELSE NoRecord
+                    IN  [rootOrder |-> IF rd = NoRecord
+                                   THEN <<>>
+                                   ELSE 
+                                   IF re = NoRecord
+                                   THEN <<order[1]>>
+                                   ELSE order,
+                         rootRows |-> [rootD |-> rd, rootE |-> re],
+                         rootMembers |-> [rootD |-> md, rootE |-> me],
+                         missingRoot |-> absentRoot,
+                         resolvedRootRows |-> IF absentRoot = NoRecord
+                                   THEN {rd, re}
+                                   ELSE NoRecord,
+                         resolvedMembers |-> IF absentRoot = NoRecord
+                                   THEN [rootD |-> md, rootE |-> me]
+                                   ELSE NoRecord,
+                         memberIds |-> IF absentRoot = NoRecord
+                                   THEN md \cup me
+                                   ELSE NoRecord],
+                  CompleteLocalConsumption
+                    (a) ==
+                    IF a.localAtResolveRows = NoRecord
+                      THEN FALSE
+                      ELSE LET scan ==
+                                 ScanLocal
+                                   (a.localAtResolveRows,
+                                   a.request.rootOrder)
+                           IN  IF scan.missingRoot # NoRecord
+                                 THEN FALSE
+                                 ELSE 
+                                   /\ scan.memberIds
+                                   \subseteq 
+                                   RowIds(a.localAtResolveRows)
+                                   /\ a.localMissingMembers = {}
+                                   /\ a.consumedRootRows
+                                   = scan.resolvedRootRows
+                                   /\ a.consumedMemberRows
+                                   = RowsForIds
+                                   (a.localAtResolveRows, 
+                                   scan.memberIds)
+                                   /\ a.consumedMemberIds
+                                   = RowIds(a.consumedMemberRows),
+                  NEW CONSTANT RightCase,
+                  NEW CONSTANT RightFault,
+                  NEW CONSTANT RightTarget,
+                  NEW CONSTANT RightDup,
+                  NEW VARIABLE rRowsD,
+                  NEW VARIABLE rRowsE,
+                  NEW VARIABLE rClaim,
+                  NEW VARIABLE rTrace,
+                  NEW VARIABLE rD1,
+                  NEW VARIABLE rD2,
+                  NEW VARIABLE rE1,
+                  NEW VARIABLE rE2,
+                  NEW VARIABLE rSD1,
+                  NEW VARIABLE rSD2,
+                  NEW VARIABLE rSE1,
+                  NEW VARIABLE rSE2,
+                  NEW VARIABLE rDuD,
+                  NEW VARIABLE rDuE,
+                  NEW VARIABLE rArrival,
+                  Right!RowIds(rows) == {row[1] : row \in rows},
+                  Right!RowsForIds(rows, ids) ==
+                    {row \in rows : row[1] \in ids},
+                  Right!ParseMembers(rootRow) == CommaTokens(rootRow[9], ""),
+                  Right!LocalRow(rows, id) ==
+                    IF id \in Right!RowIds(rows)
+                      THEN CHOOSE row \in rows : row[1] = id
+                      ELSE NoRecord,
+                  Right!CheckedRoot(rows, id) ==
+                    LET row == Right!LocalRow(rows, id)
+                    IN  IF row = NoRecord
+                          THEN NoRecord
+                          ELSE IF row[2] = "root" THEN row ELSE NoRecord,
+                  Right!ScanLocal(rows, order) ==
+                    LET rd == Right!CheckedRoot(rows, order[1])
+                        re ==
+                          IF rd = NoRecord
+                            THEN NoRecord
+                            ELSE Right!CheckedRoot(rows, order[2])
+                        md ==
+                          IF rd = NoRecord
+                            THEN NoRecord
+                            ELSE Right!ParseMembers(rd)
+                        me ==
+                          IF re = NoRecord
+                            THEN NoRecord
+                            ELSE Right!ParseMembers(re)
+                        absentRoot ==
+                          IF rd = NoRecord
+                            THEN order[1]
+                            ELSE IF re = NoRecord THEN order[2] ELSE NoRecord
+                    IN  [rootOrder |-> IF rd = NoRecord
+                                   THEN <<>>
+                                   ELSE 
+                                   IF re = NoRecord
+                                   THEN <<order[1]>>
+                                   ELSE order,
+                         rootRows |-> [rootD |-> rd, rootE |-> re],
+                         rootMembers |-> [rootD |-> md, rootE |-> me],
+                         missingRoot |-> absentRoot,
+                         resolvedRootRows |-> IF absentRoot = NoRecord
+                                   THEN {rd, re}
+                                   ELSE NoRecord,
+                         resolvedMembers |-> IF absentRoot = NoRecord
+                                   THEN [rootD |-> md, rootE |-> me]
+                                   ELSE NoRecord,
+                         memberIds |-> IF absentRoot = NoRecord
+                                   THEN md \cup me
+                                   ELSE NoRecord],
+                  Right!CompleteLocalConsumption
+                    (a) ==
+                    IF a.localAtResolveRows = NoRecord
+                      THEN FALSE
+                      ELSE LET scan ==
+                                 Right!ScanLocal
+                                   (a.localAtResolveRows,
+                                   a.request.rootOrder)
+                           IN  IF scan.missingRoot # NoRecord
+                                 THEN FALSE
+                                 ELSE 
+                                   /\ scan.memberIds
+                                   \subseteq 
+                                   Right!RowIds
+                                   (a.localAtResolveRows)
+                                   /\ a.localMissingMembers = {}
+                                   /\ a.consumedRootRows
+                                   = scan.resolvedRootRows
+                                   /\ a.consumedMemberRows
+                                   = Right!RowsForIds
+                                   (a.localAtResolveRows, 
+                                   scan.memberIds)
+                                   /\ a.consumedMemberIds
+                                   = Right!RowIds(a.consumedMemberRows)
+           PROVE  \A x :
+                     Right!CompleteLocalConsumption(x)
+                     = CompleteLocalConsumption(x)
+File "./P4IndependentHistories.tla", line 1, character 1 to line 50, character 79:
+[ERROR]: 1/26 obligations failed.
+There were backend errors processing module `"P4IndependentHistories"`.

@@ -1,0 +1,13 @@
+order	ab	o1	1	a	p1	w1
+order	ab	o2	2	b	p2	w1
+order	ba	o3	1	b	p3	w1
+order	ba	o4	2	a	p4	w1
+duplicate	one	o5	1	a	p5	w1
+duplicate	two	o6	1	a	p6	w1
+duplicate	two	o7	2	a	p7	w1
+provenance	left	o8	1	a	p-left	w1
+provenance	right	o9	1	a	p-right	w2
+concurrent	left	o10	1	base	p10	w0
+concurrent	left	o11	2	x	p11	w1
+concurrent	right	o12	1	base	p12	w0
+concurrent	right	o13	2	y	p13	w2

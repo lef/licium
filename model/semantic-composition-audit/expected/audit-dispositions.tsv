@@ -1,0 +1,14 @@
+claim_id	disposition	closure
+SA01	MODEL_CORRECTION_REQUIRED	E172-distribution-counterexample
+SA02	BOUNDED	E174-conflict-evaluation
+SA03	SUPPORTED	E2-literal-ref-and-E28-object-collision
+SA04	SUPPORTED	E165-third-review-shared-decision-path
+SA05	SUPPORTED	E140-local-binding-and-capability-controls
+SA06	SUPPORTED	E163-E168-detached-replay-controls
+SA07	SUPPORTED	E118-E124-occurrence-provenance-preservation
+SA08	CLAIM_DOWNGRADE_REQUIRED	E171-head-reduction-vs-E174-conflict
+SA09	SUPPORTED	E168-complete-merge-closure
+SA10	BOUNDED	E162-explicit-producer-binding-only-no-trust-claim
+SA11	BOUNDED	finite-enumerated-surfaces-only
+SA12	SUPPORTED	E175-semantic-vs-historical-identity
+

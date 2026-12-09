@@ -1,0 +1,4 @@
+effect	merge_choice	result	association	transition	observation	root	publication
+effect-left	-	result-left	assoc-language-ja	transition-left	observation-left	root-left	publication-left
+effect-merge	assoc-language-ja	result-merge	assoc-language-merge	transition-merge	observation-merge	root-merge	publication-merge
+effect-right	-	result-right	assoc-language-en	transition-right	observation-right	root-right	publication-right

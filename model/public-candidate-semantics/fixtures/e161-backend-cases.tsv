@@ -1,0 +1,3 @@
+case_id	origin_backend	receiver_backend	root_ref	definition_ref	context_ref	semantics_ref
+flat-to-sqlite	flat-file	sqlite	root-merge	definition-v1	ctx-soc	semantics-001-a
+sqlite-to-flat	sqlite	flat-file	root-merge	definition-v1	ctx-soc	semantics-001-a

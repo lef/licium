@@ -1,0 +1,11 @@
+case_id	sender	receiver	order	first_limit	resume_limit	expected_first	expected_final
+base-a-b	A	B	normal	all	-	complete	complete
+base-b-c	B	C	reverse	all	-	complete	complete
+receipt-a-b	A	B	normal	all	-	complete	complete
+receipt-b-c	B	C	reverse	all	-	complete	complete
+fork-left	B	A	normal	all	-	complete	complete
+fork-right	C	A	reverse	all	-	complete	complete
+merge-a-b	A	B	normal	all	-	complete	complete
+merge-prefix	A	C	normal	1	all	incomplete	complete
+merge-replay	A	C	reverse	all	-	complete	complete
+collision	A	C	normal	all	-	failed	failed

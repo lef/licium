@@ -1,0 +1,5 @@
+placement	old_rows_before	old_rows_after	old_bytes_unchanged	occurrences_before_replay	occurrences_after_replay	replay_created_effects
+local-only	4	4	1	2	2	0
+synchronized	4	4	1	2	2	0
+
+

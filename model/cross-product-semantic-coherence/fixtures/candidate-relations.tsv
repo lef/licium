@@ -1,0 +1,4 @@
+relation_id	candidate_id	relation_ref	predicate_ref	subject_ref	object_ref	observable_behavior	relation_bytes_ref
+REL01	CAND-A	relation-selection-001	selection	identity-lef	value-employee	selected	relation-bytes-selection-001
+REL02	CAND-B	relation-selection-001	selection	identity-lef	value-employee	selected	relation-bytes-selection-001
+REL03	CAND-B	relation-selection-witness-002	selection-witness	identity-lef	value-soc-witness	selected	relation-bytes-selection-witness-002

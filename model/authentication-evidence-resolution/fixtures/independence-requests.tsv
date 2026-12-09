@@ -1,0 +1,6 @@
+distinct-authority-different	root-authority-distinct	def-authority	profile-auth	context-login	trust-v1	time-t1	req-aal1
+distinct-authority-same	root-authority-same	def-authority	profile-auth	context-login	trust-v1	time-t1	req-aal1
+distinct-binding-different	root-binding-distinct	def-binding	profile-auth	context-login	trust-v1	time-t1	req-aal1
+distinct-binding-same	root-binding-same	def-binding	profile-auth	context-login	trust-v1	time-t1	req-aal1
+distinct-occurrence-different	root-occurrence-distinct	def-occurrence	profile-auth	context-login	trust-v1	time-t1	req-aal1
+distinct-occurrence-relay	root-occurrence-relay	def-occurrence	profile-auth	context-login	trust-v1	time-t1	req-aal1

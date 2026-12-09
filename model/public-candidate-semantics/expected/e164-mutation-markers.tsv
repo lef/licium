@@ -1,0 +1,12 @@
+mutation_id	marker	illegal_observation
+MV01	E164_MV01_KILLED	ctx-soc/private-note/SECRET-E159
+MV02	E164_MV02_KILLED	d-agent/included-with-scope-admin
+MV03	E164_MV03_KILLED	d-retracted/included
+MV04	E164_MV04_KILLED	prov-external-name/exported
+MV05	E164_MV05_KILLED	ambient-semantics-0.0.2/accepted
+MV06	E164_MV06_KILLED	receipt-other-001/reused-for-definition-main-001
+MV07	E164_MV07_KILLED	flat-to-sqlite/portable-drift
+MV08	E164_MV08_KILLED	before-merge/cardinality-1
+MV09	E164_MV09_KILLED	current/root-merge
+MV10	E164_MV10_KILLED	missing-root/current-substitution
+MV11	E164_MV11_KILLED	duplicate-provenance/occurrences-1

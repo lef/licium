@@ -1,0 +1,6 @@
+relation	receipt	definition	semantics	validator	shape	result	value
+receipt_scalar	RECEIPT	def-main	sem-v1	validator-v1	identity	accepted	-
+receipt_finding	RECEIPT	-	-	-	-	-	ACCEPTED
+receipt_capability	RECEIPT	-	-	-	-	-	select
+receipt_capability	RECEIPT	-	-	-	-	-	typed-compare
+validator_output	RECEIPT	-	-	validator-v1	-	-	PEER/run-RECEIPT

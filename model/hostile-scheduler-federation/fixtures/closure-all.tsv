@@ -1,0 +1,5 @@
+definition-auth-v1	definition	-	-	-	-	-	-	-	selected-login
+profile-login-v1	profile	-	-	-	-	-	-	-	definition-auth-v1
+login-public-v1	fact	entity-alice	login	alice	line-login	-	-	-	-
+root-auth-v1	root	authority-a	-	-	-	-	r0	definition-auth-v1,profile-login-v1,login-public-v1	-
+secret-private-v1	fact	entity-alice	password	forbidden-secret-v1	line-secret	-	-	-	-

@@ -1,0 +1,7 @@
+distinct-authority	different-authorities	accepted
+distinct-authority	same-authority	EVIDENCE_INDEPENDENCE_UNSATISFIED
+distinct-binding	different-bindings	accepted
+distinct-binding	same-binding	EVIDENCE_INDEPENDENCE_UNSATISFIED
+distinct-occurrence	different-occurrences	accepted
+distinct-occurrence	relayed-same-event	EVIDENCE_INDEPENDENCE_UNSATISFIED
+distinct-root-only	relayed-same-event	mutant-rejected

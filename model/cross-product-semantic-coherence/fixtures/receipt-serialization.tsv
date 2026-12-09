@@ -1,0 +1,2 @@
+serialization_id	field_order	separator	wrapper
+RECEIPT-SERIALIZATION-001	semantics_family,synthetic_decision_ref,exact_version,semantics_object_ref,definition_object_ref,definition_bytes,validator_object_ref,validator_revision,output_shape,capabilities,closure_ref	pipe	receipt-v1

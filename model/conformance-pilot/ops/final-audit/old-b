@@ -1,0 +1,11 @@
+channel	input.attempted	present
+channel	input.checked	present
+channel	input.consumed	present
+channel	repository.after	present
+channel	repository.before	present
+channel	result.provenance	present
+channel	result.selected	present
+hook	after-check	R0
+raw.status	0
+raw.stderr	empty
+result.summary	Alicia	-	2	0

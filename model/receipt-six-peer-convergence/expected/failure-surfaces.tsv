@@ -1,0 +1,8 @@
+placement	failure
+local-only	LOCAL_REVALIDATION_REQUIRED
+local-only	RECEIPT_NOT_AVAILABLE
+synchronized	INPUT_CLOSURE_INCOMPLETE
+synchronized	RECEIPT_CLOSURE_INCOMPLETE
+synchronized	RECEIPT_NOT_VALIDATED
+
+

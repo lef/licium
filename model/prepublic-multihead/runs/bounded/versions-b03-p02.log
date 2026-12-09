@@ -1,0 +1,25 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Warning: Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 0 and seed -8356851214265414341 with 1 worker on 2 cores with 371MB heap and 64MB offheap memory [pid: 2] (Linux 6.18.58.1-microsoft-standard-WSL2 aarch64, Eclipse Adoptium 17.0.20.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file model/prepublic-multihead/MultiHead.tla
+Parsing file standard-modules/Naturals.tla
+Parsing file standard-modules/FiniteSets.tla
+Parsing file standard-modules/Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module MultiHead
+Starting... (2026-12-05 03:35:00)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-05 03:35:01.
+Progress(7) at 2026-12-05 03:35:04: 24,110 states generated (24,110 s/min), 4,767 distinct states found (4,767 ds/min), 2,757 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 2.8E-10
+  based on the actual fingerprints:  val = 5.0E-10
+259573 states generated, 21631 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 14.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 12 and the 95th percentile is 4).
+Finished in 18s at (2026-12-05 03:35:17)

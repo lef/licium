@@ -1,0 +1,7 @@
+path	git_blob
+model/semantic-composition-audit/expected/audit-dispositions.tsv	8b6f20c4f856fad1a3d932b7f98e07a0bf450528
+model/semantic-composition-audit/expected/composition-counterexamples.tsv	4c27aa62288db287a02a4227b5346315f459175b
+model/semantic-composition-audit/expected/mutation-markers.tsv	2a4e474fb2d070af09e66734cdc908c6dad41c5a
+model/semantic-composition-audit/expected/operator-distribution.tsv	d859dda0ea717b5aa743bad29e56057ec2c29518
+model/semantic-composition-audit/fixtures/counterexamples.tsv	e3592dabf9f135ea10f134ee541be827e3dbec15
+model/semantic-composition-audit/fixtures/mutations.tsv	9d0bb5e67a4f7b238c088b4f0fe1a4f053bc6e93

@@ -1,0 +1,5 @@
+67e62a5497cc0c120ff4d36fe733aee1b15113071f79817e056320184143fd56  model/conformance-pilot/bin/map-observation.sh
+67e62a5497cc0c120ff4d36fe733aee1b15113071f79817e056320184143fd56  model/conformance-pilot/bin/check-observation.sh
+67e62a5497cc0c120ff4d36fe733aee1b15113071f79817e056320184143fd56  model/conformance-pilot/bin/check-continuity.sh
+54c9714f66bea7228b5f092f90d2eb8cd16d7b62117c48786d94fe8f94437109  model/conformance-pilot/tests/shellspec/construction_spec.sh
+70ee9222c34fed493d0319b07d3ff97c2a4eee5f1c9e097d525e8708234a8497  model/conformance-pilot/ops/CONSTRUCTION-RED.md

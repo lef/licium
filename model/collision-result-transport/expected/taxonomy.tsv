@@ -1,0 +1,5 @@
+case_id	delivery_count	candidate_count	occurrence_count	status
+same-delivery-replay	1	1	1	IDEMPOTENT_REPLAY
+same-bytes-distinct-occurrence	2	1	2	OCCURRENCES_PRESERVED
+representation-identity	2	2	2	OBJECT_IDENTITY_COLLISION
+semantic-constraint	2	2	2	SEMANTIC_CONSTRAINT_CONFLICT

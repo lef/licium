@@ -1,0 +1,10 @@
+definition_object_ref	definition_bytes	graph_subject	graph_predicate	graph_object	graph_kind
+definition-invalid-missing-ref-v1	definition=invalid-missing-ref;select=missing-input;shape=identity-view-v1	definition-invalid-missing-ref-v1	select	input:missing-input	ordinary
+definition-invalid-negative-cycle-v1	definition=invalid-negative-cycle;not-ref=self;shape=identity-view-v1	definition-invalid-negative-cycle-v1	not-ref	definition-invalid-negative-cycle-v1	ordinary
+definition-invalid-unknown-predicate-v1	definition=invalid-unknown-predicate;unknown-predicate=x;shape=identity-view-v1	definition-invalid-unknown-predicate-v1	unknown-predicate	x	ordinary
+definition-invalid-unsupported-capability-v1	definition=invalid-unsupported-capability;requires=recursion;shape=identity-view-v1	definition-invalid-unsupported-capability-v1	requires-capability	recursion	ordinary
+definition-v1	definition=identity;select=contextual-role;shape=identity-view-v1	definition-v1	output-shape	identity-view-v1	ordinary
+definition-v1	definition=identity;select=contextual-role;shape=identity-view-v1	definition-v1	select	input:contextual-role	ordinary
+definition-validator-v1	definition=validator;allows=select,output-shape;shape=validation-receipt-v1	definition-validator-v1	allows	output-shape	ordinary
+definition-validator-v1	definition=validator;allows=select,output-shape;shape=validation-receipt-v1	definition-validator-v1	allows	select	ordinary
+definition-validator-v1	definition=validator;allows=select,output-shape;shape=validation-receipt-v1	definition-validator-v1	output-shape	validation-receipt-v1	ordinary

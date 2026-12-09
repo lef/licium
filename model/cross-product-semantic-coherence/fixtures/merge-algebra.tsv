@@ -1,0 +1,2 @@
+merge_mode	input_relation_scope	operation	ordering	duplicate_policy	output_context_source
+explicit	three-parent-identity-and-semantic-relations	set-union	predicate-value-c-order	deduplicate-exact-pairs	merge-request-target-context

@@ -1,0 +1,6 @@
+result_bytes_ref	result_bytes
+result-bytes-candidate-a-001	context=ctx-employee;employment-role=security-analyst
+result-bytes-employee-a-001	context=ctx-employee;employment-role=security-analyst
+result-bytes-father-b-001	context=ctx-father;family-role=father;semantics-witness=value-soc-witness
+result-bytes-merge-001	context=ctx-merge-001;employment-role=security-analyst;family-role=father;semantics-witness=value-soc-witness;soc-role=incident-commander
+result-bytes-soc-b-001	context=ctx-soc;semantics-witness=value-soc-witness;soc-role=incident-commander

@@ -1,0 +1,5 @@
+asymmetric-directed	fair-drain	converged
+line	fair-drain	converged
+partial-mesh	fair-drain	converged
+star	fair-drain	converged
+tree	fair-drain	converged

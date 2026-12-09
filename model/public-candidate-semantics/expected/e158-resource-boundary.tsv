@@ -1,0 +1,3 @@
+case_id	status	semantic_relations	prepared_artifacts	receipts_published	partial_publication
+resource-complete	complete	8	1	1	0
+resource-overflow	RESOURCE_LIMIT	0	0	0	0

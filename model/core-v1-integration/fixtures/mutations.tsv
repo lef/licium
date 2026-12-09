@@ -1,0 +1,17 @@
+mutant	decision_site	exposing_case	illegal_observation	marker
+IV01	repository-ingest	exact-replay	raw-inventory-count-increases	IV01_DUPLICATE_APPEND
+IV02	object-id-collision	variant-transfer	canonical-bytes-replaced	IV02_COLLISION_OVERWRITE
+IV03	root-completeness	missing-member	complete-root-returned	IV03_INCOMPLETE_ROOT_ACCEPTED
+IV04	definition-stage	unsupported-semantics	result-present	IV04_INVALID_DEFINITION_EVALUATED
+IV05	receipt-closure	forged-scalar	eligible	IV05_FORGED_RECEIPT_ELIGIBLE
+IV06	local-capability	synchronized-C	eligible-before-capability	IV06_RECEIPT_GRANTS_LOCAL_AUTHORITY
+IV07	repository-export	peer-local-relations	local-row-exported	IV07_LOCAL_STATE_EXPORTED
+IV08	selected-closure	base-evaluation	SECRET-E148-output	IV08_SECRET_LEAKED
+IV09	ordinary-evaluation	read-twice	persistent-diff	IV09_EVALUATION_WROTE
+IV10	result-persistence	record-result	transition-present	IV10_RESULT_APPLIED_EFFECT
+IV11	effect-atomicity	injected-failpoint	partial-effect-object	IV11_PARTIAL_EFFECT_COMMITTED
+IV12	publication-separation	stored-root-merge	headset-root-merge	IV12_STORED_ROOT_PUBLISHED
+IV13	headset-reduction	two-offline-heads	cardinality-one	IV13_MULTI_HEAD_LWW
+IV14	historical-pin	replay-root-left	language-ja-from-current	IV14_HISTORICAL_PIN_SUBSTITUTED
+IV15	oidc-adapter	valid-login	oidc-field-in-core-relation	IV15_OIDC_VOCABULARY_LEAKED
+IV16	oidc-projector	valid-login	oidc-projection-differs-from-oracle	IV16_OIDC_PROJECTION_DRIFT

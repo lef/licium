@@ -1,0 +1,10 @@
+sequence_id	branch_ref	occurrence_id	position	value	provenance_ref
+sequence-concurrent	branch-left	occurrence-4	1	left	provenance-d
+sequence-concurrent	branch-right	occurrence-5	1	right	provenance-e
+sequence-linear	branch-main	occurrence-1	1	alpha	provenance-a
+sequence-linear	branch-main	occurrence-2	2	alpha	provenance-b
+sequence-linear	branch-main	occurrence-3	3	beta	provenance-c
+sequence-reorder	branch-left	occurrence-6	1	alpha	provenance-f
+sequence-reorder	branch-left	occurrence-7	2	beta	provenance-g
+sequence-reorder	branch-right	occurrence-6	2	alpha	provenance-f
+sequence-reorder	branch-right	occurrence-7	1	beta	provenance-g

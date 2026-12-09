@@ -1,0 +1,10 @@
+--- model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-stderr/before.sha256	2026-09-13 02:52:53.327086238 +0900
++++ model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-stderr/after.sha256	2026-09-13 02:52:53.527086622 +0900
+@@ -20,7 +20,6 @@
+ 181976826144d817c4b0eab72d2e9ae49c30ce297593a02b70e7968346646acb  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-stderr/input/repository.after.tsv
+ 0aa2d281c27fb3ace2fd313fa5fe6521a8dbfe008cb2ac1a63a5812d7664e0cc  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-stderr/input/repository.before.tsv
+ 14dd13de13240a1d3fc40a3eb748861ac36583530c6cbf747fb693c24ad0b07a  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-stderr/input/request.tsv
+-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-stderr/input/stderr
+ 117eb400de26f14153d0f2187438332eed5d15793395bda94e1ae3e37722ee11  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-stderr/input/stdout
+ 45f48fa1efde1a8928bd7e139da454e479e23cda7475afbeb2033673211bfc68  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-stderr/input/trace/attempted.input.tsv
+ a55aafde38de93301e191f1afd5722653ae7ded32944e08eb48f72ff49e60df1  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-stderr/input/trace/bindings.tsv

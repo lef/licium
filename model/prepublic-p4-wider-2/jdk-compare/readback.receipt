@@ -1,0 +1,7 @@
+counts 203441 68041 0 24 final
+counts 874899 286319 34477 20 last-progress
+SIGSEGV 1
+known-markWord-frame 1
+missing-effective-flags rejected
+synthetic-effective-flags accepted
+sh -n and shellcheck -s sh passed

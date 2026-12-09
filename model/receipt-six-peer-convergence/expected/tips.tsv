@@ -1,0 +1,4 @@
+phase	tips
+pre-merge	r-left,r-right
+post-merge	r-merge
+

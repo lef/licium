@@ -1,0 +1,9 @@
+root_id	parent_root	object_id	representation	authority_domain
+root-0	-	object-base	bytes-base	domain-main
+root-a	root-0	object-x	bytes-a	domain-main
+root-b	root-0	object-x	bytes-b	domain-main
+root-c	root-0	object-c	bytes-c	domain-main
+root-d	root-0	object-d	bytes-d	domain-main
+root-evil	root-0	object-x	bytes-evil	domain-foreign
+root-resolution	root-a	object-x	bytes-resolved	domain-main
+root-resolution	root-b	object-x	bytes-resolved	domain-main

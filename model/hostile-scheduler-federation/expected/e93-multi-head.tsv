@@ -1,0 +1,4 @@
+arbitrary-winner	implicit	forbidden
+concurrent-heads	rejoin	preserved
+definition-evaluation	multi-head	typed-conflict
+explicit-merge	ancestry	single-head

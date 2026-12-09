@@ -1,0 +1,27 @@
+------------------------- MODULE P4IndependentHistories -------------------------
+EXTENDS P4Agreement
+
+\* Two independent, unchanged instances (30 variables). Only the three overlay
+\* operators, NoRecord and ordinary fixture vocabulary are shared. RHS scheduling,
+\* requests, role assignments and case controls are not coupled to the left.
+CONSTANTS RightCase, RightFault, RightTarget, RightDup
+VARIABLES rRowsD,rRowsE,rClaim,rTrace,rD1,rD2,rE1,rE2,rSD1,rSD2,rSE1,rSE2,rDuD,rDuE,rArrival
+Right == INSTANCE P4Agreement WITH
+  Case <- RightCase, FaultPeer <- RightFault, TargetSlot <- RightTarget, DuplicatePeer <- RightDup,
+  availableRowsD <- rRowsD, availableRowsE <- rRowsE, claim <- rClaim, validationTrace <- rTrace,
+  dFirstAttempt <- rD1, dSecondAttempt <- rD2, eFirstAttempt <- rE1, eSecondAttempt <- rE2,
+  dFirstSeal <- rSD1, dSecondSeal <- rSD2, eFirstSeal <- rSE1, eSecondSeal <- rSE2,
+  duplicateRootSeenD <- rDuD, duplicateRootSeenE <- rDuE, arrivalWindowSeen <- rArrival
+
+THEOREM IndependentTwoPeerAgreement ==
+  ASSUME NEW ds \in {SlotD1,SlotD2}, NEW es \in {SlotE1,SlotE2}, NEW a, NEW b,
+         Mode = "N", SentinelSeparated, a.phase = "done", b.phase = "done", EqualInputs(a,b)
+  PROVE Spec /\ Right!Spec /\ <>(Attempt(ds) = a) /\ <>(Right!Attempt(es) = b)
+           => Agree(a,b)
+<1>1. ds \in Slots /\ es \in Slots BY SMT DEF Slots
+<1>2. SeenRule(ds,a) BY <1>1, ObservedDone, SMT
+<1>3. Right!SeenRule(es,b) BY <1>1, Right!ObservedDone, SMT
+<1>4. CompleteLocalConsumption(a) /\ Output(a) /\ CompleteLocalConsumption(b) /\ Output(b)
+        => Agree(a,b) BY SnapshotComparison, SMT
+<1>5. QED BY <1>2, <1>3, <1>4, PTL DEF SeenRule, Right!SeenRule
+===============================================================================

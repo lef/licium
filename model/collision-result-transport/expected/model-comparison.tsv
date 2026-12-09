@@ -1,0 +1,3 @@
+model	candidate_count	eligible_count	collision_count	arrival_variants	remote_replay	information_loss	mandatory_entry_id
+functional-object	1	1	1	2	ROOT_INCOMPLETE	1	0
+multivalue-substrate	2	0	1	1	REPLAYABLE	0	0

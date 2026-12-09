@@ -1,0 +1,9 @@
+case_id	class	branch_a	branch_b	target_context	target_definition
+CX01	cross-branch-composition	a>b	b>c	ctx-merged	def-compose
+CX02	cross-branch-fixed-point	a>b	b>c	ctx-merged	def-closure
+CX03	cross-branch-retraction	grant:admin	retract:admin	ctx-employee	def-active-grant
+CX04	cross-branch-uniqueness	color:red	color:blue	ctx-profile	def-unique-color
+CX05	context-reselection	role:admin	relationship:guardian	ctx-soc	def-context-select
+CX06	semantics-mismatch	value:left	value:right	ctx-merged	def-merge
+CX07	receipt-closure-mismatch	value:left	value:right	ctx-merged	def-merge
+

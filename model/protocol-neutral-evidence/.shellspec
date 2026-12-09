@@ -1,0 +1,3 @@
+--default-path tests/shellspec
+--format documentation
+--pattern "**/*_spec.sh"

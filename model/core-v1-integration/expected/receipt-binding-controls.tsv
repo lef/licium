@@ -1,0 +1,6 @@
+case_id	result
+definition-mismatch	RECEIPT_DEFINITION_MISMATCH
+matching	eligible
+semantics-mismatch	RECEIPT_SEMANTICS_MISMATCH
+shape-mismatch	OUTPUT_SHAPE_MISMATCH
+validator-mismatch	VALIDATOR_BINDING_MISMATCH

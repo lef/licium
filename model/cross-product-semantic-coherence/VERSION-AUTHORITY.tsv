@@ -1,0 +1,4 @@
+candidate_ref	semantics_family	current_or_proposed_version	immutable_object_ref	machine_classification	human_countersign_state	version_binding_state	public_preparation_state	push_state	tag_state	release_state
+CAND-A	licium-evaluation-semantics	0.0.1	semantics-001-a	baseline-observed	NOT_STARTED	not-enacted-by-e165-e169	NOT_STARTED	NOT_AUTHORIZED	NOT_AUTHORIZED	NOT_AUTHORIZED
+CAND-A-MUTATED	licium-evaluation-semantics	0.0.1	semantics-001-a	ambiguous-object-representation-change	NOT_STARTED	rejected-by-synthetic-experiment-only	NOT_STARTED	NOT_AUTHORIZED	NOT_AUTHORIZED	NOT_AUTHORIZED
+CAND-B	licium-evaluation-semantics	unassigned-proposal-0.0.2	semantics-002-a	additive	NOT_STARTED	unassigned	NOT_STARTED	NOT_AUTHORIZED	NOT_AUTHORIZED	NOT_AUTHORIZED

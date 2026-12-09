@@ -1,0 +1,9 @@
+operation_id	candidate_role	positive_case	deletion_mutation	deletion_observation
+composition	primitive	d-agent	DELETE_COMPOSITION	delegated-relation-missing
+emit_diagnostic	envelope-candidate	ctx-missing	DELETE_DIAGNOSTIC_OPERATOR	no-semantic-observation-lost
+positive_fixed_point	primitive	d-chain-two-hop	DELETE_FIXED_POINT	two-hop-relation-missing
+projection	primitive	ctx-employee	DELETE_PROJECTION	selected-value-missing
+selection	primitive	ctx-father	DELETE_SELECTION	non-selected-value-included
+set_union	primitive	heads-before-merge	DELETE_SET_UNION	offline-head-missing
+stratified_difference	primitive	d-retracted	DELETE_DIFFERENCE	retracted-delegation-included
+typed_predicate	primitive	d-expired	DELETE_TYPED_PREDICATE	expired-delegation-included

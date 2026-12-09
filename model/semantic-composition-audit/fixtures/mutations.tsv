@@ -1,0 +1,10 @@
+mutation_id	fault	marker
+SC01	result-union-substitution	E177_SC01_RESULT_UNION_SUBSTITUTED
+SC02	object-lww	E177_SC02_OBJECT_LWW
+SC03	implicit-head-reduction	E177_SC03_IMPLICIT_HEAD_REDUCTION
+SC04	parent-overwrite	E177_SC04_PARENT_OVERWRITE
+SC05	provenance-collapse	E177_SC05_PROVENANCE_COLLAPSE
+SC06	wrong-receipt-closure	E177_SC06_WRONG_RECEIPT_CLOSURE
+SC07	context-union	E177_SC07_CONTEXT_UNION
+SC08	current-for-history	E177_SC08_CURRENT_FOR_HISTORY
+

@@ -1,0 +1,5 @@
+case_id	effect	precondition	failpoint	expected_status	exact_repository_delta
+stale	effect-left	expected-root-mismatch	none	STALE_EXPECTED_ROOT	-
+incomplete	effect-left	result-incomplete	none	RESULT_INCOMPLETE	-
+duplicate	effect-left	transition-left-present	none	duplicate	-
+fail-before-ingest	effect-left	result-left-complete	before-ingest	EFFECT_FAILPOINT	-

@@ -1,0 +1,4 @@
+asymmetric-cut	partitioned	not-required
+independent-write	partitioned	preserved
+late-peer	rejoined	converged
+partitioned-clusters	rejoined	converged

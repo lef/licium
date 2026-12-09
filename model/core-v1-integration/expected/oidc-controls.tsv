@@ -1,0 +1,7 @@
+case_id	positive_precondition	marker	postcondition
+invalid-proof	account-and-client-resolved	OIDC_PROOF_REJECTED	no-token-issued
+subject-substitution	valid-token-before-substitution	OIDC_SUBJECT_REJECTED	no-accepted-mapping-no-userinfo-no-core-projection
+valid	account-and-client-resolved	OIDC_CORE_V1_ACCEPTED	token-and-claims-present
+wrong-audience	same-token-valid-before-audience-mutation	OIDC_AUDIENCE_REJECTED	token-response-unaccepted-no-userinfo-no-core-projection
+wrong-nonce	same-token-valid-before-nonce-mutation	OIDC_NONCE_REJECTED	token-response-unaccepted-no-userinfo-no-core-projection
+wrong-state	authorization-response-received	OIDC_STATE_REJECTED	no-token-exchange-no-projection

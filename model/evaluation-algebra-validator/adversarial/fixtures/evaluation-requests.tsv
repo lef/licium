@@ -1,0 +1,11 @@
+q01	def-known	sem-v1	receipt-known-v1	binding-v1	executor-full	shape-identity
+q02	def-known-v2	sem-v2	receipt-unsupported-v1	binding-v2	executor-full	shape-identity
+q03	def-future	sem-v2	receipt-future-v1	binding-v2	executor-full	shape-identity
+q04	def-future	sem-v2	receipt-future-v2	binding-v2	executor-full	shape-identity
+q05	def-other	sem-v1	receipt-known-v1	binding-v1	executor-full	shape-identity
+q06	def-known	sem-v2	receipt-known-v1	binding-v1	executor-full	shape-identity
+q07	def-known	sem-v1	receipt-known-v1	binding-wrong	executor-full	shape-identity
+q08	def-known	sem-v1	receipt-known-v1	binding-v1	executor-empty	shape-identity
+q09	def-known	sem-v1	receipt-known-v1	binding-v1	executor-full	shape-other
+q10	def-known	sem-v1	receipt-known-v1	binding-missing	executor-full	shape-identity
+q11	def-known	sem-v1	receipt-forged	binding-v1	executor-full	shape-identity

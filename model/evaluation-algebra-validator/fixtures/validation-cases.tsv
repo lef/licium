@@ -1,0 +1,9 @@
+valid	ok	ok	sem-v1	select	no	2	yes
+malformed	malformed	unknown	unknown	unknown	no	0	no
+missing-ref	ok	invalid	sem-v1	select	no	2	no
+missing-ref-after-structure	ok	ok	sem-v1	select	no	2	no
+unknown-schema	unknown	unknown	unknown	unknown	no	0	no
+unknown-semantics	ok	ok	sem-v2	select	no	2	yes
+unsupported-capability	ok	ok	sem-v1	trusted-clock	no	2	yes
+negative-cycle	ok	ok	sem-v1	select	yes	2	yes
+resource-excess	ok	ok	sem-v1	select	no	99	yes

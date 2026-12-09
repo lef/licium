@@ -1,0 +1,11 @@
+chain	B	root-chain-b	definition-chain-b	profile-b	tf-v1	sub-b-	aal1	1	forbidden-secret
+chain	C	root-chain-c	definition-chain-c	profile-c	tf-v1	sub-c-	aal1	1	forbidden-secret
+chain	D	root-chain-d	definition-chain-d	profile-d	tf-v1	sub-d-	aal1	1	forbidden-secret
+chain	E	root-chain-e	definition-chain-e	profile-e	tf-v1	sub-e-	aal1	1	forbidden-secret
+star	J	root-star-j	definition-star-j	profile-j	tf-v1	sub-j-	aal1	1	forbidden-secret
+three	B1	root-three-b1	definition-three-b1	profile-b1	tf-v1	sub-b1-	aal1	1	forbidden-secret
+three	B2	root-three-b2	definition-three-b2	profile-b2	tf-v1	sub-b2-	aal1	1	forbidden-secret
+three	J	root-three-j	definition-three-j	profile-j	tf-v1	sub-j-	aal1	2	forbidden-secret
+asymmetric	B2	root-asymmetric-b2	definition-asymmetric-b2	profile-b2	tf-v1	sub-b2-	aal1	1	forbidden-secret
+asymmetric	C2	root-asymmetric-c2	definition-asymmetric-c2	profile-c2	tf-v1	sub-c2-	aal1	1	forbidden-secret
+asymmetric	J	root-asymmetric-j	definition-asymmetric-j	profile-j	tf-v1	sub-j-	aal1	1	forbidden-secret

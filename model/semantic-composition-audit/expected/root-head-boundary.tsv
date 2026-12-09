@@ -1,0 +1,5 @@
+observation	root_count	head_count	heads
+branches-stored	2	2	root-left,root-right
+merge-root-stored	3	2	root-left,root-right
+merge-publication-rejected	3	2	root-left,root-right
+merge-publication-accepted	3	1	root-merge

@@ -1,0 +1,5 @@
+executor	rows	accepted	retained	rejected
+sqlite	12	7	2	3
+posix	12	7	2	3
+
+

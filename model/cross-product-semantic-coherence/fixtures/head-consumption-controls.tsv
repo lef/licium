@@ -1,0 +1,4 @@
+control_id	base_head_id	mutation_kind	mutation_value
+HC01-unpinned	HEAD01	clear-semantics-pin	-
+HC02-receipt-closure	HEAD01	replace-receipt-closure	closure-father-e167
+HC03-context-audience	HEAD01	replace-context-audience	wrong-audience

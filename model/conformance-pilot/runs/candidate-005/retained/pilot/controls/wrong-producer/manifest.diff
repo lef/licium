@@ -1,0 +1,11 @@
+--- model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/before.sha256	2026-09-13 02:52:53.971087475 +0900
++++ model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/after.sha256	2026-09-13 02:52:54.171087859 +0900
+@@ -29,7 +29,7 @@
+ 45f48fa1efde1a8928bd7e139da454e479e23cda7475afbeb2033673211bfc68  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/checked.input.tsv
+ ca3f664ec5aad0e982195467861b37347cf1babd7cc585238740f1d19590df1b  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/checked.local.tsv
+ 45f48fa1efde1a8928bd7e139da454e479e23cda7475afbeb2033673211bfc68  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/consumed.input.tsv
+-3b9173572589689e087fc1284d3c5d47b0d5501dbc88c250413621b4aee73516  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/provenance.tsv
++58991bc6cea4876de10a5b1c46c23f166139e8a9a045c0bd24a8e391454b58cb  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/provenance.tsv
+ f39cb850eead0b9d2e6d6ff5ff76b1c1a0b137b4b38aa302c3901f224e04a0bc  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/selected.tsv
+ d6a369e33ba29866b81f55d3a703ca4ebaa9a0ef06f30e62c7b542cb63941ce7  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/used.heads.tsv
+ ca3f664ec5aad0e982195467861b37347cf1babd7cc585238740f1d19590df1b  model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/used.local.tsv

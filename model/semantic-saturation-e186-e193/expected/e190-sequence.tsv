@@ -1,0 +1,4 @@
+sequence_id	element_count	distinct_value_count	occurrence_count	provenance_count	ordered_positions	branch_count	implicit_total_order	status
+sequence-concurrent	2	2	2	2	1	2	0	MERGE_OBLIGATION
+sequence-linear	3	2	3	3	3	1	1	SEQUENCE_GRAPH_AVAILABLE
+sequence-reorder	4	2	2	2	2	2	0	REORDER_MERGE_OBLIGATION

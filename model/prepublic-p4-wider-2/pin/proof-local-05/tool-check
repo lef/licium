@@ -1,0 +1,14 @@
+bin/tlapm: OK
+lib/tlapm/backends/bin/z3: OK
+lib/tlapm/backends/bin/ls4: OK
+lib/tlapm/backends/bin/ptl_to_trp: OK
+lib/tlapm/backends/bin/zenon: OK
+lib/tlapm/backends/bin/tla2tools.jar: OK
+lib/tlapm/stdlib/FiniteSets.tla: OK
+lib/tlapm/stdlib/TLAPS.tla: OK
+lib/tlapm/backends/Isabelle-install/etc/ISABELLE_IDENTIFIER: OK
+lib/tlapm/backends/Isabelle-install/heaps/Pure: OK
+lib/tlapm/backends/Isabelle-install/heaps/TLA+: OK
+lib/tlapm/backends/Isabelle-install/heaps/Options: OK
+lib/tlapm/backends/Isabelle-install/poly/poly: OK
+lib/tlapm/backends/Isabelle-install/poly/libgmp.so.10: OK

@@ -1,0 +1,5 @@
+obligation_id	added_relation_count	removed_relation_count	changed_relation_count	representation_observation	compatibility_disposition
+OBL01	0	0	0	representation-stable	no-observable-difference
+OBL02	1	0	0	representation-stable	compatibility-preserving-addition
+OBL03	0	1	0	representation-stable	compatibility-violating-removal
+OBL04	0	0	0	OBJECT_REPRESENTATION_CHANGED	compatibility-undetermined

@@ -1,0 +1,5 @@
+result_id	request_id	roots	definition	merge_choice	display	language	status
+result-left	request-left	root-base	def-main	-	lef	ja	complete
+result-right	request-right	root-base	def-main	-	lef	en	complete
+result-merge	merge-request-1	root-left,root-right	def-merge	assoc-language-ja	lef	ja	complete
+result-incomplete	request-incomplete	root-base	def-main	-	-	-	incomplete

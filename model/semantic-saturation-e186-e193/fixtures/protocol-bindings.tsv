@@ -1,0 +1,3 @@
+producer_entrypoint	evidence_id	occurrence_id	binding_ref	source_provenance_ref	target_record_id	target_provenance_ref
+model/protocol-neutral-evidence/bin/run.sh	evidence-a	occurrence-a	binding-a	provenance-a	observation-collision	provenance-a
+model/protocol-neutral-evidence/bin/run.sh	evidence-b	occurrence-b	binding-b	provenance-b	observation-collision	provenance-b

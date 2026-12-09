@@ -1,0 +1,9 @@
+metric	local-only	synchronized
+common_repository_objects_per_peer	15	15
+receipt_repository_objects_per_peer	0	49
+peer_local_receipt_rows_total	49	0
+validation_executions	12	12
+replay_created_effects	0	0
+portable_eligible_requests	6	14
+capable_local_accepted_receipt_executions_absent_from_ledger	4	0
+

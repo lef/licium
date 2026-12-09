@@ -1,0 +1,3 @@
+control_id	producer_identity_count	binding_ref_count	occurrence_count	provenance_count	semantic_associations	protocol_vocabulary_in_core	illegal_observation
+collapse-binding	2	1	2	2	1	0	binding-ref-count-1
+collapse-producer	1	2	2	2	1	0	producer-identity-count-1

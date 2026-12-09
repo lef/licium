@@ -1,0 +1,27 @@
+Alternate stream replay command record (2026-09-13T06:36:12+09:00 JST)
+
+Source extraction (read-only JSONL):
+jq -r 'select(.type=="response_item" and (.payload|type)=="object" and .payload.type=="custom_tool_call" and .payload.call_id==ID) | .payload.input | capture("^const patch = (?<q>\"(?:\\\\.|[^\"])*\")").q | fromjson' SESSION
+
+For each row, a fresh /tmp/luna-alt-* directory contained the named Git
+snapshot's pilot_spec.sh; the extracted absolute repository path was replaced
+only with that isolated directory. The apply_patch result was retained as the
+status below. No repository path was targeted.
+
+call 01: empty tree = 0 (source created; SHA-256 `9c60f91ec3f88a9b7e8da79e3a730aa442aa57e8f7c2a24be9db2f4f14b7f82f` retained separately)
+call 02: empty tree after call 01 = 0 (source updated)
+call 03: independent known-base attempts = 1; sequential after call 02 on ceaa2f7 = 0
+call 04: independent known-base attempts = 1; sequential after call 03 = 0
+call 05: independent known-base attempts = 1; sequential after call 04 = 0
+call 06: ceaa2f7, 3ee3ec0, fcd76ab, 122d5f3, 4e1dd94 = 1 context not found
+call 07: ceaa2f7=1, 3ee3ec0=1, fcd76ab=0, 122d5f3=1, 4e1dd94=1
+call 08: ceaa2f7=1, 3ee3ec0=1, fcd76ab=1, 122d5f3=0, 4e1dd94=1
+
+The status 1 rows are apply_patch refusals, not behavioral results. The
+successful rows' resulting files and hashes are retained beside this record.
+
+Important provenance distinction: the original JSONL custom_tool_call outputs
+for calls 03–08 each say `Script completed` and `{}`. The statuses above are
+fresh isolated replay statuses. Thus call 06 is not classified as an original
+tool failure; its exact required intermediate source context was not
+recoverable from the known bases tested here.

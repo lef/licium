@@ -1,0 +1,4 @@
+different-occurrence	same-payload	retained-two
+role-separation	evidence-token-result	distinct
+same-occurrence	same-bytes	idempotent
+same-ref	different-bytes	EVIDENCE_OBJECT_COLLISION

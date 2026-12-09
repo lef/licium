@@ -1,0 +1,5 @@
+hop-limit	runtime	ROUTING_HOP_LIMIT	rejected
+repeated-issuer	runtime	ROUTING_REPEATED_ISSUER	rejected
+self-loop	static	ROUTING_STATIC_CYCLE	rejected
+three-node-cycle	static	ROUTING_STATIC_CYCLE	rejected
+two-node-cycle	static	ROUTING_STATIC_CYCLE	rejected

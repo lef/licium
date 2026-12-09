@@ -1,0 +1,4 @@
+comparison	semantic_equal	ancestry_equal	provenance_occurrences_left	provenance_occurrences_right
+direct-vs-left-nested	1	0	3	4
+direct-vs-right-nested	1	0	3	4
+left-vs-right-nested	1	0	4	4

@@ -1,0 +1,10 @@
+head_id	context_ref	view_kind	relation_ref	relation_value	delegation_ref	delegation_status	provenance_ref
+HEAD01	ctx-employee	delegation	acting-for	lef	delegation-employee-001	active	prov-employee-001
+HEAD01	ctx-employee	identity	employment-role	security-analyst	-	-	prov-employee-001
+HEAD02	ctx-father	delegation-status	retraction	retracted	delegation-father-001	retracted	prov-father-001
+HEAD02	ctx-father	identity	family-role	father	-	-	prov-father-001
+HEAD02	ctx-father	semantics	semantics-witness	value-soc-witness	-	-	prov-father-001
+HEAD03	ctx-soc	delegation	acting-for	lef	delegation-soc-agent-001	active	prov-agent
+HEAD03	ctx-soc	identity	soc-role	incident-commander	-	-	prov-agent
+HEAD03	ctx-soc	semantics	semantics-witness	value-soc-witness	-	-	prov-agent
+HEAD04	ctx-unknown-001	status	semantics	unsupported	-	UNSUPPORTED_SEMANTICS	prov-unknown-001

@@ -1,0 +1,5 @@
+check_group	checks	failures	status
+authority	2	0	NOT_AUTHORIZED
+isolation	3	0	CLEAN
+navigation	6	0	AVAILABLE
+runtime	2	0	REPRODUCIBLE

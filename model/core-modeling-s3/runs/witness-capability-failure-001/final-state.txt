@@ -1,0 +1,96 @@
+State 5: <Use line 104, col 8 to line 115, col 60 of module CheckUse>
+/\ inventory = [ A |->
+      { <<"shape", "sh0">>,
+        <<"profile", "P0">>,
+        <<"context", "C0">>,
+        <<"binding", "B0">>,
+        <<"R0", "root-record">>,
+        <<"R1", "root-record">>,
+        <<"subject-x", "Alice">>,
+        <<"subject-x", "Alicia">>,
+        <<"subject-y", "SECRET-S3">>,
+        <<"e1", "subject-x">>,
+        <<"e1", "producer-1">>,
+        <<"e1", "occurrence">>,
+        <<"e2", "subject-x">>,
+        <<"e2", "producer-2">>,
+        <<"e2", "occurrence">>,
+        <<"D0", "definition-bytes">>,
+        <<"c0", "receipt-for-d0-s0-v0-sh0">>,
+        <<"S0", "family/exact-version/object">>,
+        <<"v0", "validator">>,
+        <<"R1-parent", "R0">>,
+        <<"publication-0", "R0">> },
+  B |->
+      { <<"shape", "sh0">>,
+        <<"profile", "P0">>,
+        <<"context", "C0">>,
+        <<"binding", "B0">>,
+        <<"R0", "root-record">>,
+        <<"R1", "root-record">>,
+        <<"subject-x", "Alice">>,
+        <<"subject-y", "SECRET-S3">>,
+        <<"e1", "subject-x">>,
+        <<"e1", "producer-1">>,
+        <<"e1", "occurrence">>,
+        <<"e2", "subject-x">>,
+        <<"e2", "producer-2">>,
+        <<"e2", "occurrence">>,
+        <<"D0", "definition-bytes">>,
+        <<"c0", "receipt-for-d0-s0-v0-sh0">>,
+        <<"S0", "family/exact-version/object">>,
+        <<"v0", "validator">>,
+        <<"R1-parent", "R0">>,
+        <<"publication-0", "R0">> } ]
+/\ provenance = {}
+/\ useCap = FALSE
+/\ view = {}
+/\ resultPins = [ root |-> "none",
+  definition |-> "D0",
+  receipt |-> "c0",
+  semantics |-> <<"family", "exact-version", "S0">>,
+  validator |-> "v0",
+  shape |-> "sh0",
+  profile |-> "P0",
+  context |-> "C0",
+  binding |-> "B0",
+  required |-> {"select"} ]
+/\ caps = [A |-> FALSE, B |-> TRUE]
+/\ executor = "A"
+/\ checkHead = "R0"
+/\ useHead = "R0"
+/\ checkedRoot = "R0"
+/\ phase = "failed"
+/\ checkPassed = TRUE
+/\ reqRoot = "R0"
+/\ usedInput = { <<"shape", "sh0">>,
+  <<"profile", "P0">>,
+  <<"context", "C0">>,
+  <<"binding", "B0">>,
+  <<"R0", "root-record">>,
+  <<"subject-x", "Alice">>,
+  <<"subject-y", "SECRET-S3">>,
+  <<"e1", "subject-x">>,
+  <<"e1", "producer-1">>,
+  <<"e1", "occurrence">>,
+  <<"D0", "definition-bytes">>,
+  <<"c0", "receipt-for-d0-s0-v0-sh0">>,
+  <<"S0", "family/exact-version/object">>,
+  <<"v0", "validator">> }
+/\ reason = "CAPABILITY_MISSING"
+/\ usedRoot = "R0"
+/\ checkedInput = { <<"shape", "sh0">>,
+  <<"profile", "P0">>,
+  <<"context", "C0">>,
+  <<"binding", "B0">>,
+  <<"R0", "root-record">>,
+  <<"subject-x", "Alice">>,
+  <<"subject-y", "SECRET-S3">>,
+  <<"e1", "subject-x">>,
+  <<"e1", "producer-1">>,
+  <<"e1", "occurrence">>,
+  <<"D0", "definition-bytes">>,
+  <<"c0", "receipt-for-d0-s0-v0-sh0">>,
+  <<"S0", "family/exact-version/object">>,
+  <<"v0", "validator">> }
+

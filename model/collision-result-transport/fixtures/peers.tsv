@@ -1,0 +1,7 @@
+peer_id	backend	origin_delivery
+peer-a	flat-file	delivery-a
+peer-b	sqlite	delivery-a2
+peer-c	flat-file	delivery-b
+peer-d	sqlite	delivery-c
+peer-e	flat-file	delivery-d
+peer-f	sqlite	delivery-evil

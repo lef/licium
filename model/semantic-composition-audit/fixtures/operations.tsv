@@ -1,0 +1,6 @@
+operation_id	operation	input_kind	output_kind	equation
+OP01	set_union	binary-edge-set	binary-edge-set	R
+OP02	selection	binary-edge-set	binary-edge-set	{(s,d) in R | s=a}
+OP03	projection	binary-edge-set	unary-node-set	{d | (a,d) in R}
+OP04	composition	binary-edge-set	binary-edge-set	{(s,d) | exists m: (s,m) in R and (m,d) in R}
+OP05	fixed_point	binary-edge-set	binary-edge-set	least positive transitive closure of R

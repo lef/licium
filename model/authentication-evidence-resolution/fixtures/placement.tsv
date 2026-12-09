@@ -1,0 +1,13 @@
+bind-a	binding	authority-a	authenticator	key-a	bind-a-line	-	-	-	-
+context-login	context	-	-	-	-	-	-	-	login
+def-single	definition	-	-	-	-	-	-	-	single
+ev-p1	evidence	alice	authentication	aal2	occ-p1	bind-a	-	prov-p1	fido
+ev-p2	evidence	alice	authentication	aal2	occ-p2	bind-a	-	prov-p2	fido
+private-sentinel	fact	alice	private	forbidden-secret	-	-	-	-	-
+profile-auth	profile	-	-	-	-	-	-	-	auth
+prov-p1	fact	ev-p1	provenance	producer-a	-	-	-	-	-
+prov-p2	fact	ev-p2	provenance	producer-a	-	-	-	-	-
+req-aal1	assurance-requirement	-	required	aal1	-	-	-	-	-
+time-t1	time-binding	-	-	-	-	-	-	-	t1
+trust-v1	trust-revision	-	-	-	-	-	-	-	tf-v1
+zz-root-placement	root	evidence	-	-	-	-	-	bind-a,context-login,def-single,ev-p1,ev-p2,profile-auth,prov-p1,prov-p2,req-aal1,time-t1,trust-v1	-

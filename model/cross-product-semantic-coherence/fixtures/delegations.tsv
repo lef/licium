@@ -1,0 +1,4 @@
+delegation_ref	head_id	context_ref	principal_id	actor_id	actor_kind	scope	audience	acting_role	valid_from	valid_until	retraction_status	provenance_ref	authority_domain
+delegation-employee-001	HEAD01	ctx-employee	lef	employee-session-001	human	read-directory	corp-directory	employee	2026-08-11T00:00:00Z	2026-08-11T23:59:59Z	active	prov-employee-001	corp
+delegation-father-001	HEAD02	ctx-father	lef	father-session-001	human	read-family	family-app	parent	2026-08-11T00:00:00Z	2026-08-11T23:59:59Z	retracted	prov-father-001	family
+delegation-soc-agent-001	HEAD03	ctx-soc	lef	agent-soc-001	llm-agent	triage	soc-console	incident-commander	2026-08-11T00:00:00Z	2026-08-11T23:59:59Z	active	prov-agent	corp

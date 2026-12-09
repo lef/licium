@@ -1,0 +1,23 @@
+claim_id	acceptance_scope	claim_status	evidence_path	exact_marker_or_relation	claim_boundary
+CE01	1-7,C01-C04	GREEN	model/cross-product-semantic-coherence/VERSION-AUTHORITY.tsv	actual-manifest-byte-identical	machine-does-not-enact-version-or-public-authority
+CE02	8-16,C05-C06	GREEN	model/cross-product-semantic-coherence/expected/candidate-differences.tsv	E165_E168_NORMAL_VALID	finite-candidate-classification-only
+CE03	17-25,C09-C10	CORRECTED_PENDING_REVIEW	model/cross-product-semantic-coherence/expected/head-control-artifacts.tsv	E165_E168_NORMAL_VALID reports=13 executors=2	one-four-head-topology-plus-three-decision-controls-and-actual-publication-artifacts-only
+CE04	26-33,C07-C08	CORRECTED_PENDING_REVIEW	model/cross-product-semantic-coherence/expected/validation-results.tsv	E165_E168_NORMAL_VALID reports=13 executors=2	finite-definition-receipt-and-consumption-control-cases-only
+CE05	34-42,C09-C10	CORRECTED_PENDING_REVIEW	model/cross-product-semantic-coherence/expected/archive-replay.tsv	E165_E168_NORMAL_VALID reports=13 executors=2	finite-byte-bearing-detached-archive-reconstruction-only
+CE06	43-48,C11,C15-C16	CORRECTED_PENDING_REVIEW	model/cross-product-semantic-coherence/expected/mutation-markers.tsv	E169_MUTATIONS_VALID mutations=16	actual-disposable-store-projection-and-replay-falsification-only
+CE07	49-52	GREEN	model/TDD-E165-E169.md	E156_E169_QUICK_VALID	no-protocol-rerun-because-change-does-not-reach-adapter
+CE08	53-54,C12,C17	GREEN	model/EXIT-AUDIT-E165-E169.md	E169_IMPACT_VALID run=1 inherit=15 blocked=0	heavy-leaves-inherited-heavy-runs-zero
+CE09	55	GREEN	model/EXIT-AUDIT-E165-E169.md	E165_E169_STATIC_VALID	pinned-dev-sh-manifest65-and-three-shell-four-zero-boundary
+CE10	56-58	PENDING	model/EXIT-AUDIT-E165-E169.md	E140_RESOURCE_GUARD_VALID sid=1900859 remaining=0	documentation-cs-md-contextus-green-final-review-pending
+CE11	59,C13-C14	PENDING	model/EXIT-AUDIT-E165-E169.md	FINAL_REVIEW_PENDING	completion-requires-independent-review
+NC01	60-63	NOT_CLAIMED	model/cross-product-semantic-coherence/VERSION-AUTHORITY.tsv	HUMAN_COUNTERSIGN_NOT_STARTED	no-version-freeze-or-public-authorization
+NC02	62	NOT_CLAIMED	model/RESULTS-E165-E169.md	unsupported-claims	no-production-formal-crypto-trust-or-backend-generalization
+CE12	53-55,C12,C17	GREEN	model/TDD-E165-E169.md	E169_IMPACT_VALID run=1 inherit=15 blocked=0	exact-executable-commit-heavy-runs-zero
+CE13	56-57	GREEN	model/EXIT-AUDIT-E165-E169.md	CS_MD_STATUS=0 MUST=0 SHOULD=30 FILES=10	contextus-claim-remains-cs-md-only
+CE14	58-59	REVISE	model/reviews/e165-e169-final-implementation-review.md	Independent final implementation review exact commit cf8d2971 REVISE	corrected-exact-commit-rereview-required-overall-completion-not-claimed
+CE15	60-63	NOT_CLAIMED	model/cross-product-semantic-coherence/VERSION-AUTHORITY.tsv	HUMAN_COUNTERSIGN_NOT_STARTED	version-and-public-authority-remain-human-and-separate
+CE16	18-19,28-29,35,41,43-46,50,C07-C08,C11	CORRECTED_PENDING_REVIEW	model/TDD-E165-E169.md	E165_E168_NORMAL_VALID reports=13 executors=2	thirteen-report-actual-publication-artifact-correction-heavy-runs-zero-rereview-required
+CE17	18-19,28-29,35,41,43-46,50,C07-C11	CORRECTED_PENDING_REVIEW	model/TDD-E165-E169.md	E169_MUTATIONS_VALID mutations=16	shared-publication-complete-merge-closure-and-state-derived-current-rereview-required
+CE18	51-57,C12,C17	GREEN	model/TDD-E165-E169.md	E140_RESOURCE_GUARD_VALID sid=1619817 remaining=0	non-heavy-all-outer-sid-1619800-heavy-runs-zero-cs-md-33-should-contextus-cs-md-only
+CE19	56-57	GREEN	model/EXIT-AUDIT-E165-E169.md	CS_MD_STATUS=0 MUST=0 SHOULD=33 FILES=10	current-ten-file-receipt-supersedes-historical-thirty-should-row-contextus-cs-md-only
+CE20	58-59,C13-C14	GREEN	model/reviews/e165-e169-final-implementation-review.md	Independent final exact-commit re-review exact commit 2fe38d87 ACCEPTED	bounded-model-validation-complete-version-human-only-public-unauthorized

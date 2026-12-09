@@ -1,0 +1,6 @@
+def-main	definition	identity-definition	requires	select,typed-compare	-	sem-v1	-	-	select-public
+s5-a0	association	entity-lef	display-name	Alice	s5-e1	-	-	-	-
+s5-e1	source_occurrence	producer-1	supports	subject-x	-	-	-	-	-
+s5-r0	root	state	complete	complete	-	-	-	s5-e1,s5-a0,s5-secret,def-main,sem-v1	-
+s5-secret	association	entity-lef	recovery-secret	SECRET-S5	s5-e1	-	-	-	-
+sem-v1	semantics	evaluation	version	sem-v1	-	-	-	-	finite-set-v1

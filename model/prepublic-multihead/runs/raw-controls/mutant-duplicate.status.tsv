@@ -1,0 +1,2 @@
+case	exit	limit_s	elapsed_ms	raw_sha256
+mutant-duplicate	13	45	2617	0c6e518160e04643e4a4cd2e5f316e1ef18e7478cd89e97aa7f1cac6bc253302

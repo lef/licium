@@ -1,0 +1,5 @@
+context_id	entity_id	predicate	value	provenance_id
+ctx-employee	lef	department	security	prov-department
+ctx-employee	lef	employee-number	E001	prov-employee
+ctx-father	lef	child-name	yui	prov-child
+ctx-soc	lef	soc-role	incident-commander	prov-soc

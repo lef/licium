@@ -1,0 +1,7 @@
+timestamp	2026-09-12T17:40:19.885Z
+tool_id	ctc_0552aa09831275d0016aa58e7d2cec87d0ab51f33f3cbbcd27
+call_id	call_o1pMTAJHRfJetr1du0R16oCX
+input_bytes	1242
+input_payload_begin
+const patch = "*** Begin Patch\\n*** Update File: $HOME/repos/licium-private/model/conformance-pilot/tests/shellspec/pilot_spec.sh\\n@@\\n-    [ ! -s \\"$RUN_DIR/primary/$primary_id-$primary_case-map/stderr\\" ] || return 1; [ ! -s \\"$RUN_DIR/primary/$primary_id-$primary_case-check/stderr\\" ] || return 1\\n+    [ ! -s \\"$RUN_DIR/primary/$primary_id-$primary_case-map/stderr\\" ] || return 1; [ ! -s \\"$RUN_DIR/primary/$primary_id-$primary_case-check/stderr\\" ] || return 1\\n+    [ \\"$primary_case\\" = F ] || [ ! -s \\"$RUN_DIR/primary/$primary_id-$primary_case-continuity/stderr\\" ] || return 1\\n@@\\n-  sh \\"$COMPONENT/bin/map-observation.sh\\" \\"$control_input\\" >\\"$control_capture/map.stdout\\" 2>\\"$control_capture/map.stderr\\"; [ ! -s \\"$control_capture/map.stderr\\" ] || return 1; cp \\"$control_capture/map.stdout\\" \\"$RUN_DIR/controls/wrong-producer/actual.tsv\\"\\n+  set +e; sh \\"$COMPONENT/bin/map-observation.sh\\" \\"$control_input\\" >\\"$control_capture/map.stdout\\" 2>\\"$control_capture/map.stderr\\"; map_rc=$?; set -e; [ \\"$map_rc\\" -eq 0 ] && [ ! -s \\"$control_capture/map.stderr\\" ] || return 1; cp \\"$control_capture/map.stdout\\" \\"$RUN_DIR/controls/wrong-producer/actual.tsv\\"\\n*** End Patch";\ntext(await tools.apply_patch(patch));\n
+input_payload_end

@@ -1,0 +1,2 @@
+configuration	witness-old-head
+expected_invariant	NoOldHeadSuccess

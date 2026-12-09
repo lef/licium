@@ -1,0 +1,11 @@
+case	first	second	portable_result
+exact	hit	-	eligible
+wrong-receipt	miss-rebuild	-	eligible
+wrong-definition	miss-rebuild	-	eligible
+wrong-semantics	miss-rebuild	-	eligible
+wrong-shape	miss-rebuild	-	eligible
+reversed-capabilities	hit	-	eligible
+exact-corrupt	PREPARED_CORRUPT	-	none
+exact-corrupt-retry	miss-rebuild	eligible	eligible
+
+

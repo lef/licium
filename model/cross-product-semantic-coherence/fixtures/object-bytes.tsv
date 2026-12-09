@@ -1,0 +1,4 @@
+object_bytes_ref	object_bytes
+semantics-bytes-001-a	semantics{selection(identity-lef,value-employee)}
+semantics-bytes-001-a-mutated	semantics{selection(identity-lef,value-employee);representation=mutated}
+semantics-bytes-002-a	semantics{selection(identity-lef,value-employee);selection-witness(identity-lef,value-soc-witness)}

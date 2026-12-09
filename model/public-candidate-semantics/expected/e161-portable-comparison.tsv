@@ -1,0 +1,3 @@
+case_id	portable_result	portable_diagnostics	portable_provenance	backend_local_excluded	verdict
+flat-to-sqlite	byte-identical	byte-identical	byte-identical	1	portable-equal
+sqlite-to-flat	byte-identical	byte-identical	byte-identical	1	portable-equal

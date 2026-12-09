@@ -1,0 +1,7 @@
+occ-a	source_occurrence	producer-a	supports	assoc-display	-	-	-	-	-
+occ-b	source_occurrence	producer-b	supports	assoc-display	-	-	-	-	-
+assoc-display	association	entity-lef	display-name	lef	occ-a,occ-b	-	-	-	-
+assoc-secret	association	entity-lef	recovery-secret	SECRET-E148	occ-a	-	-	-	-
+def-main	definition	identity-definition	requires	select,typed-compare	-	sem-v1	-	-	select-public
+def-merge	definition	merge-definition	requires	select,typed-compare	-	sem-v1	-	-	resolve-language-ja
+sem-v1	semantics	evaluation	version	sem-v1	-	-	-	-	finite-set-v1

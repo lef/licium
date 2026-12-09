@@ -1,0 +1,15 @@
+case	module	configured_invariant	exit	generated	distinct	queue	reported_depth	final_trace_state	stderr_bytes	peak_rss_kb	historical_stats	historical_trace_body	classification
+N	P4Judge	NormalSafety,NormalTerminalOutput	0	203441	68041	0	24	-	0	295544	MATCH	-	N_COMPLETE_RAW
+H-root-D	P4Candidate	NoMissingRootWitness	12	206	109	72	5	5	0	97100	MATCH	MATCH	H_TARGET_STOP_RAW
+H-root-E	P4Candidate	NoMissingRootWitness	12	206	109	72	5	5	0	95176	MATCH	MATCH	H_TARGET_STOP_RAW
+H-member-D	P4Candidate	NoMissingMemberWitness	12	592	272	160	6	6	0	96832	MATCH	MATCH	H_TARGET_STOP_RAW
+H-member-E	P4Candidate	NoMissingMemberWitness	12	603	280	166	6	6	0	97080	MATCH	MATCH	H_TARGET_STOP_RAW
+H-complete-pair	P4Candidate	NoCompletePairWitness	12	52577	19022	6008	14	14	0	131644	MATCH	MATCH	H_TARGET_STOP_RAW
+H-retry-pair	P4Candidate	NoRetryPairWitness	12	185255	62775	4945	20	20	0	287668	MATCH	MATCH	H_TARGET_STOP_RAW
+H-duplicate-partial	P4Candidate	NoPartialDuplicateWitness	12	30	25	19	3	3	0	92332	MATCH	MATCH	H_TARGET_STOP_RAW
+H-duplicate-complete	P4Candidate	NoCompleteDuplicateWitness	12	140	83	57	4	4	0	94592	MATCH	MATCH	H_TARGET_STOP_RAW
+M-global-D	P4Candidate	DoneRequiresCompleteLocalResolve	12	1350	562	289	7	7	0	100884	MATCH	MATCH	M_TARGET_VIOLATION_RAW
+M-global-E	P4Candidate	DoneRequiresCompleteLocalResolve	12	1350	562	289	7	7	0	101940	MATCH	MATCH	M_TARGET_VIOLATION_RAW
+M-partial-D	P4Candidate	DoneRequiresCompleteLocalResolve	12	1350	562	289	7	7	0	100300	MATCH	MATCH	M_TARGET_VIOLATION_RAW
+M-partial-E	P4Candidate	DoneRequiresCompleteLocalResolve	12	1350	562	289	7	7	0	101552	MATCH	MATCH	M_TARGET_VIOLATION_RAW
+M-partial-arrival-before-Use	P4Candidate	NoPartialArrivalBeforeUseWitness	12	2646	1052	487	8	8	0	102332	MATCH	MATCH	M_TARGET_VIOLATION_RAW

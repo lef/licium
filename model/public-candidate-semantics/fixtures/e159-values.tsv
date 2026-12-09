@@ -1,0 +1,7 @@
+entity_id	predicate	value	selection_role	authority_domain	provenance_id
+lef	child-name	yui	father	family	prov-child
+lef	family-note	PRIVATE-FAMILY-E158	none	family	prov-family-private
+lef	department	security	Employee	corp	prov-department
+lef	employee-number	E001	Employee	corp	prov-employee
+lef	private-note	SECRET-E159	none	corp	prov-secret
+lef	soc-role	incident-commander	SOC	corp	prov-soc

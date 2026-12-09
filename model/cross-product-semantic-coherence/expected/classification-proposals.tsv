@@ -1,0 +1,5 @@
+proposal_id	classifier_observation_ref	obligation_id	added_relation_count	removed_relation_count	changed_relation_count	representation_observation	compatibility_proposal	release_change_axis	core_change_axis	semantics_change_axis
+PROP01	OBS01	OBL01	0	0	0	representation-stable	unchanged	no-release-change	no-core-change	no-semantics-change
+PROP02	OBS02	OBL02	1	0	0	representation-stable	additive	unassigned-compatible-change	no-core-change	additive-semantic-capability
+PROP03	OBS03	OBL03	0	1	0	representation-stable	breaking	unassigned-incompatible-change	no-core-change	breaking-semantic-change
+PROP04	OBS04	OBL04	0	0	0	OBJECT_REPRESENTATION_CHANGED	ambiguous	unassigned-ambiguous-change	ambiguous-core-change	ambiguous-semantics-change

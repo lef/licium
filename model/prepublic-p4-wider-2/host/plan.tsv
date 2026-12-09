@@ -1,0 +1,9 @@
+id	case	gc	heap_mib	cap_s
+baseline	N	Serial	512	600
+serial512	Row3	Serial	512	1800
+parallel512	Row3	Parallel	512	1800
+parallel768	Row3	Parallel	768	1800
+dup3-long	Dup3	Parallel	768	10800
+row3-long	Row3	Parallel	768	10800
+peer3-long	Peer3	Parallel	768	10800
+slot3-long	Slot3	Parallel	768	10800

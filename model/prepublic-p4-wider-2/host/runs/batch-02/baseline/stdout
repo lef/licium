@@ -1,0 +1,35 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Warning: Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 0 and seed 1 with 1 worker on 1 cores with 494MB heap and 64MB offheap memory [pid: 3] (Linux 6.18.58.1-microsoft-standard-WSL2 aarch64, Eclipse Adoptium 17.0.20.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /model/P4Judge.tla
+Parsing file /model/P4Candidate.tla
+Parsing file /model/P4Expected.tla
+Parsing file /model/P4Inputs.tla
+Parsing file /work/Naturals.tla
+Parsing file /work/Sequences.tla
+Parsing file /work/FiniteSets.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module P4Inputs
+Semantic processing of module P4Candidate
+Semantic processing of module P4Expected
+Semantic processing of module P4Judge
+Starting... (2026-12-05 05:12:37)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-05 05:12:39.
+Progress(6) at 2026-12-05 05:12:42: 698 states generated (698 s/min), 321 distinct states found (321 ds/min), 190 states left on queue.
+Progress(13) at 2026-12-05 05:13:42: 37,667 states generated (36,969 s/min), 13,843 distinct states found (13,522 ds/min), 4,778 states left on queue.
+Progress(15) at 2026-12-05 05:14:42: 82,884 states generated (45,217 s/min), 29,317 distinct states found (15,474 ds/min), 7,652 states left on queue.
+Progress(17) at 2026-12-05 05:15:42: 134,614 states generated (51,730 s/min), 46,583 distinct states found (17,266 ds/min), 8,545 states left on queue.
+Progress(20) at 2026-12-05 05:16:42: 184,945 states generated (50,331 s/min), 62,680 distinct states found (16,097 ds/min), 5,001 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 5.0E-10
+  based on the actual fingerprints:  val = 2.5E-10
+203441 states generated, 68041 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 24.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 7 and the 95th percentile is 3).
+Finished in 04min 36s at (2026-12-05 05:17:09)

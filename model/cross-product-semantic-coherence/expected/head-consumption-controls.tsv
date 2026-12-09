@@ -1,0 +1,4 @@
+control_id	status	prepared_count	result_count
+HC01-unpinned	SEMANTICS_PIN_REQUIRED	0	0
+HC02-receipt-closure	RECEIPT_BINDING_MISMATCH	0	0
+HC03-context-audience	CONTEXT_BINDING_MISMATCH	0	0

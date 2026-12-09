@@ -1,0 +1,5 @@
+base_revision	fixture_path	blob_id	authority_batch
+8b644c17b897	model/collision-result-transport/fixtures/deliveries.tsv	d3207565245c5ed0ac9df54ccfde994df37bee68	E178-E185
+8b644c17b897	model/cross-product-semantic-coherence/fixtures/heads.tsv	7b5fab5347d35268f44fb005268657280c558b33	E165-E169
+8b644c17b897	model/public-candidate-semantics/fixtures/e156-version-cases.tsv	5f089193d63f5f852a6ff136ec2dfc8080059dc9	E156-E164
+8b644c17b897	model/semantic-composition-audit/fixtures/counterexamples.tsv	e3592dabf9f135ea10f134ee541be827e3dbec15	E170-E177

@@ -1,0 +1,72 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Warning: Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 0 and seed -7533795771507506824 with 1 worker on 2 cores with 371MB heap and 64MB offheap memory [pid: 2] (Linux 6.18.58.1-microsoft-standard-WSL2 aarch64, Eclipse Adoptium 17.0.20.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file model/prepublic-multihead/MultiHead.tla
+Parsing file standard-modules/Naturals.tla
+Parsing file standard-modules/FiniteSets.tla
+Parsing file standard-modules/Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module MultiHead
+Starting... (2026-12-05 03:33:39)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-05 03:33:40.
+Error: Action property DuplicateStable is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ result = << [ basis |-> {0},
+     heads |-> {0},
+     rows |-> {<<0, 0>>},
+     strict |-> "complete",
+     compatible |-> "complete",
+     conflictWitness |-> {} ],
+   [ basis |-> {0},
+     heads |-> {0},
+     rows |-> {<<0, 0>>},
+     strict |-> "complete",
+     compatible |-> "complete",
+     conflictWitness |-> {} ] >>
+/\ replay = FALSE
+/\ firstBranch = <<0, 0>>
+/\ inbox = <<{}, {}>>
+
+State 2: <New line 100, col 3 to line 107, col 26 of module MultiHead>
+/\ result = << [ basis |-> {1},
+     heads |-> {1},
+     rows |-> {},
+     strict |-> "incomplete",
+     compatible |-> "incomplete",
+     conflictWitness |-> {} ],
+   [ basis |-> {0},
+     heads |-> {0},
+     rows |-> {<<0, 0>>},
+     strict |-> "complete",
+     compatible |-> "complete",
+     conflictWitness |-> {} ] >>
+/\ replay = FALSE
+/\ firstBranch = <<1, 0>>
+/\ inbox = <<{<<"root", 1>>}, {}>>
+
+State 3: <Repeat line 110, col 3 to line 113, col 19 of module MultiHead>
+/\ result = << [ basis |-> {},
+     heads |-> {1},
+     rows |-> {},
+     strict |-> "complete",
+     compatible |-> "complete",
+     conflictWitness |-> {} ],
+   [ basis |-> {0},
+     heads |-> {0},
+     rows |-> {<<0, 0>>},
+     strict |-> "complete",
+     compatible |-> "complete",
+     conflictWitness |-> {} ] >>
+/\ replay = TRUE
+/\ firstBranch = <<1, 0>>
+/\ inbox = <<{<<"root", 1>>}, {}>>
+
+12 states generated, 12 distinct states found, 9 states left on queue.
+The depth of the complete state graph search is 3.
+The average outdegree of the complete state graph is 10 (minimum is 10, the maximum 10 and the 95th percentile is 10).
+Finished in 02s at (2026-12-05 03:33:40)

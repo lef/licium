@@ -1,0 +1,2 @@
+state_ref	state_bytes
+root-current-unchanged	current{root-current-before|TOPOLOGY01|authority-manifest-unchanged}

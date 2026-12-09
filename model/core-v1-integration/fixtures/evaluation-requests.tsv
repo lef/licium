@@ -1,0 +1,11 @@
+request_id	placement	peer	root	definition	receipt	binding	executor	phase	expected
+q-local-a	local-only	A	root-base	def-main	receipt-main-A	binding-v1	executor-v1	producer-evaluation	eligible
+q-local-b-before	local-only	B	root-base	def-main	receipt-main-B	binding-v1	executor-v1	before-local-validation	RECEIPT_NOT_AVAILABLE
+q-local-b-after	local-only	B	root-base	def-main	receipt-main-B	binding-v1	executor-v1	after-local-validation	eligible
+q-local-c-before	local-only	C	root-base	def-main	receipt-main-C	binding-v1	executor-v1	before-local-validation	RECEIPT_NOT_AVAILABLE
+q-local-c-validated	local-only	C	root-base	def-main	receipt-main-C	binding-v1	executor-v1	after-local-validation	CAPABILITY_MISSING
+q-local-c-capable	local-only	C	root-base	def-main	receipt-main-C	binding-v1	executor-v1	after-local-capability	eligible
+q-sync-a	synchronized	A	root-base	def-main	receipt-main	binding-v1	executor-v1	after-sync	eligible
+q-sync-b	synchronized	B	root-base	def-main	receipt-main	binding-v1	executor-v1	after-sync	eligible
+q-sync-c	synchronized	C	root-base	def-main	receipt-main	binding-v1	executor-v1	after-sync	CAPABILITY_MISSING
+q-sync-c-capable	synchronized	C	root-base	def-main	receipt-main	binding-v1	executor-v1	after-local-capability	eligible

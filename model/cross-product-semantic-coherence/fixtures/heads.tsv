@@ -1,0 +1,5 @@
+head_id	topology_id	root_ref	semantics_family	semantics_object_ref	definition_object_ref	receipt_ref	context_ref	provenance_ref	authority_decision_ref	purpose	relationship	acting_role	audience	evaluation_instant	authority_domain	delegation_state
+HEAD01	TOPOLOGY01	root-left	licium-evaluation-semantics	semantics-001-a	definition-v1	receipt-generated-a-001	ctx-employee	prov-employee-001	AUTH01	employment	member	employee	corp-directory	2026-08-11T12:00:00Z	corp	active
+HEAD02	TOPOLOGY01	root-right	licium-evaluation-semantics	semantics-002-a	definition-v1	receipt-generated-b-father-001	ctx-father	prov-father-001	AUTH02	parenting	father	parent	family-app	2026-08-11T12:00:00Z	family	retracted
+HEAD03	TOPOLOGY01	root-soc	licium-evaluation-semantics	semantics-002-a	definition-v1	receipt-generated-b-soc-001	ctx-soc	prov-agent	AUTH02	security-operations	operator	incident-commander	soc-console	2026-08-11T12:00:00Z	corp	active-llm-agent
+HEAD04	TOPOLOGY01	root-unknown	unsupported-semantics-family	semantics-unsupported-001	definition-v1	-	ctx-unknown-001	prov-unknown-001	-	unsupported	unsupported	unsupported	unsupported	2026-08-11T12:00:00Z	unknown	unsupported

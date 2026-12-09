@@ -1,0 +1,3 @@
+authority-a	upstream-alice	sub-b-alice-v1	aal1	aal1	issued
+authority-a	upstream-bob	sub-b-alice-v1	aal1	aal1	subject-collision
+authority-a	upstream-carol	sub-b-carol-v1	aal1	aal2	assurance-escalation

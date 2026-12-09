@@ -1,0 +1,2 @@
+configuration	witness-capability-failure
+expected_invariant	NoCapabilityFailure

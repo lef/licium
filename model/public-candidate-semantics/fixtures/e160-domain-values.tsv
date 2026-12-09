@@ -1,0 +1,4 @@
+authority_domain	entity_id	predicate	value	provenance_id
+corp	lef	display-name	Lef	prov-corp-name
+external	lef	display-name	Lef	prov-external-name
+personal	lef	display-name	Lef	prov-personal-name

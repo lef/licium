@@ -1,0 +1,5 @@
+relation	left	right	value
+accepted_binding	binding-v1	validator-v1	sem-v1
+accepted_binding	binding-wrong	validator-v9	sem-v1
+executor_capability	executor-v1	select	present
+executor_capability	executor-v1	typed-compare	present

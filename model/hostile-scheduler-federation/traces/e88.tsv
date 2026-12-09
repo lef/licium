@@ -1,0 +1,8 @@
+INIT	A	sqlite
+INIT	B	flatfile
+WRITE	A	a.tsv
+LINK	A	B	up
+PLAN	s1	A	B
+DELIVER	s1	1	normal
+DELIVER	s1	all	reverse
+DRAIN	1

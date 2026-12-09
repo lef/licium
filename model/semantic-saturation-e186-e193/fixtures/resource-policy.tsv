@@ -1,0 +1,2 @@
+policy_id	guard_path	guard_blob	interval_seconds	breach_samples	leaf_timeout_seconds	min_memory_available_pct	max_tasks	max_tmp_kib	max_swap_delta_pages	max_memory_full_avg10_x100	max_io_full_avg10_x100	max_load_x100	cpu_quota_percent	cpu_weight	io_weight	nice	io_class	memory_high_bytes	max_concurrent_executors	io_controller_fallback
+RP01	model/receipt-six-peer-convergence/resource-guard.sh	9eea3f176a16baf0ce8a70d2bb66628a044a3c83	5	3	43200	15	96	1048576	0	100	500	600	100	1	1	19	idle	2147483648	1	controller-unavailable-requires-idle

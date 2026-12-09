@@ -1,0 +1,7 @@
+definition_ref	operator	parameter
+def-compose	composition	edge
+def-closure	fixed-point	edge
+def-active-grant	active-grant	admin
+def-unique-color	unique-attribute	color
+def-context-select	context-selection	ctx-soc
+def-merge	set-union	value

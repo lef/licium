@@ -1,0 +1,2 @@
+decision_id	case_count	unordered_satisfying_cases	typed_sequence_satisfying_cases	sequence_graph_satisfying_cases	native_list_decision	sequence_graph_decision	e157_gate	exact_reason	non_conclusions
+e157-list-decision	9	0	0	9	not-adopted	allowed	pass	sequence-graph-preserves-all-required-observations-without-inventing-human-name-or-protocol-array-semantic-order	no-kv-pair-encoding-canonical-encoding-or-distributed-sequence-merge-rule

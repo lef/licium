@@ -1,0 +1,5 @@
+case	expected_exit	actual_exit
+positive	0	0
+wrong-root	1	1
+wrong-view	1	1
+no-state	1	1

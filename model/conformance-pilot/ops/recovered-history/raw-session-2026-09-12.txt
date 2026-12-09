@@ -1,0 +1,84 @@
+# Scoped pilot-spec transcript evidence
+
+Source transcript (read-only):
+`$HOME/.codex/sessions/2026/09/12/rollout-2026-09-12T21-38-52-01a095a0-b6c4-76d3-9973-e2be0c9c3424.jsonl`
+
+This is a bounded verbatim command/output excerpt, not a copy of the full
+session and not a source reconstruction. It excludes unrelated transcript and
+configuration content.
+
+## Source-read and hash records
+
+At `2026-09-12T17:57:34.486Z`, the recorded command was:
+
+```sh
+git status --short -- model/conformance-pilot/tests/shellspec/pilot_spec.sh model/conformance-pilot/ops
+git diff --stat -- model/conformance-pilot/tests/shellspec/pilot_spec.sh
+git hash-object model/conformance-pilot/tests/shellspec/pilot_spec.sh
+git rev-parse HEAD
+git ls-tree HEAD model/conformance-pilot/tests/shellspec/pilot_spec.sh
+```
+
+The recorded output included working-tree hash
+`bbadc1c1e97373cc6d98d0ed26d6c8f17a70c1af`, parent `1ae35d056f22af085f74a62937a7d5e009ad8b2a`, and HEAD tree entry
+`100644 blob bbadc1c1e97373cc6d98d0ed26d6c8f17a70c1af` for the pilot spec.
+
+At `2026-09-12T17:57:40.452Z`, the transcript recorded SHA-256 calculations
+for the five committed snapshots (`ceaa2f7`, `3ee3ec0`, `fcd76ab`, `122d5f3`,
+`4e1dd94`) and the current file, followed by a clock read. The Git blob IDs
+above are SHA-1 object IDs; they must not be confused with those SHA-256 file
+digests.
+
+## Static evidence
+
+At `2026-09-12T17:56:57.662Z`, the recorded output was:
+
+```text
+model/conformance-pilot/bin/check-continuity.sh: OK
+model/conformance-pilot/lib/record-validator.sh: OK
+model/conformance-pilot/tests/shellspec/construction_spec.sh: OK
+model/conformance-pilot/tests/shellspec/pilot_spec.sh: OK
+model/conformance-pilot/tests/shellspec/record_spec.sh: OK
+raw files: 21
+```
+
+The transcript also contains exact `apply_patch` input blocks for later
+pilot-spec corrections. Those blocks are partial edits, not complete historical
+file snapshots; the committed snapshots remain the authoritative recoverable
+files. No conclusion that other intermediate bytes are lost is made here.
+
+## Direct pilot-spec patch-call inventory
+
+The bounded JSONL filter was: response item `custom_tool_call`, input starting
+`const patch`, and input containing `pilot_spec.sh`. It found 20 calls. The
+following are the exact timestamp/call identifiers and input byte lengths,
+which delimit the available edit records without copying unrelated transcript:
+
+```text
+17:35:17.463Z call_3sU3gsHSaGxnipfkkBE8IUjL 8929
+17:35:43.394Z call_5uhw1Kdcy1fOrMySZmrW9MN0 2359
+17:38:10.931Z call_qx29t7EFJqI5VWDJ5Xi5NEMX 11982
+17:38:15.459Z call_HLYIAXJh92iooD1Lo6gIKc4E 189
+17:39:17.587Z call_vaSqclcfowSOkkuPJ8uXqTYv 11060
+17:40:05.393Z call_himZxA1zR2gfNq8Db4j0EhrB 4260
+17:40:19.885Z call_o1pMTAJHRfJetr1du0R16oCX 1242
+17:40:37.009Z call_yqlhu91sQfRqLVMnleJGbaX2 1997
+17:41:01.293Z call_Goi8fScqso0mGdxmgrtQpUI2 3804
+17:41:19.859Z call_WIRTtauRVk0v4fOmdRsYW1D5 2055
+17:43:50.986Z call_O55s2ijnSF09gk33y4GkeLdC 5283
+17:45:41.980Z call_dkNXxDYdjLBdQsHKTsEeSEuq 2253
+17:46:05.841Z call_4D8rd87JWyTyYGWuSEYhZtjG 1517
+17:46:25.902Z call_DIKxsli3hm8YLGJcipQZ0Cqb 3332
+17:46:58.010Z call_O46yjGskPrZdGnGsnfWtMgBT 3871
+17:47:07.111Z call_LqYPRYDwM7BSpOkJ6dgORhdD 775
+17:47:36.537Z call_KEdfu771FYYfSzjpyxfFsmXG 1401
+17:48:59.858Z call_syHc7zcHjXOXASaXje97fhho 2750
+18:07:08.322Z call_DwzZsbMJfe6dKvuQR7x9T3U2 11258
+18:07:34.968Z call_BpL2E5jAJ8NfXeUZDF705X6j 3916
+```
+
+The first 18 records cover the live edit sequence visible in this transcript;
+the final two are preservation-record authoring blocks that quote earlier
+patch material. This inventory proves availability of scoped edit records,
+not that applying them in sequence would reconstruct every working-tree
+state. No isolated replay was performed.

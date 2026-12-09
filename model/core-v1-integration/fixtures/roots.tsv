@@ -1,0 +1,6 @@
+root_id	parents	members	status
+root-base	-	occ-a,occ-b,assoc-display,assoc-secret,def-main,def-merge,sem-v1	complete
+root-left	root-base	occ-a,occ-b,assoc-display,assoc-secret,def-main,def-merge,sem-v1,assoc-language-ja	complete
+root-right	root-base	occ-a,occ-b,assoc-display,assoc-secret,def-main,def-merge,sem-v1,assoc-language-en	complete
+root-merge	root-left,root-right	occ-a,occ-b,assoc-display,assoc-secret,def-main,def-merge,sem-v1,assoc-language-merge	complete
+root-incomplete	root-base	occ-a,missing-object	incomplete

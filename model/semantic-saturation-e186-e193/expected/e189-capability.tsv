@@ -1,0 +1,3 @@
+case_id	status	reuse	local_capability	local_evaluation	logical_result
+CAP01	REUSED_VERIFIED_RESULT	1	1	0	identity-view-lef
+CAP02	LOCAL_CAPABILITY_UNAVAILABLE	0	0	0	-

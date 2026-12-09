@@ -1,0 +1,4 @@
+effect_id	base_root	association_id	predicate	value	result_id	transition_id	observation_id	new_root
+effect-left	root-base	assoc-language-ja	preferred-language	ja	result-left	transition-left	observation-left	root-left
+effect-right	root-base	assoc-language-en	preferred-language	en	result-right	transition-right	observation-right	root-right
+effect-merge	root-left,root-right	assoc-language-merge	preferred-language	ja	result-merge	transition-merge	observation-merge	root-merge

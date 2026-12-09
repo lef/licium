@@ -1,0 +1,6 @@
+chain	ancestry	accepted
+cycle	ancestry	EVIDENCE_ANCESTRY_CYCLE
+diamond	shared-ancestor	applied-once-paths-preserved
+historical	ambient-advanced	replay-identical
+limit	ancestry	EVIDENCE_SEMANTIC_LIMIT
+missing-parent	ancestry	EVIDENCE_CLOSURE_INCOMPLETE

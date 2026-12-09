@@ -1,0 +1,7 @@
+phase	result_store	transitions	observations	new_roots	publications
+ordinary-evaluation	0	0	0	0	0
+record-result	1	0	0	0	0
+accepted-effect	1	1	1	1	0
+published-effect	1	1	1	1	1
+duplicate-effect	1	1	1	1	1
+failed-effect	1	0	0	0	0

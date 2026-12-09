@@ -1,0 +1,12 @@
+case_id	outcome	status	selected_semantics_ref	selected_definition_ref	selected_receipt_ref	canonical_semantics_ref	canonical_bytes_ref
+V01-valid	eligible	ELIGIBLE	semantics-001-a	definition-main-001	receipt-main-001	semantics-001-a	semantics-bytes-001-a
+V02-ambient-latest	rejected	AMBIENT_LATEST_FORBIDDEN	-	-	-	semantics-001-a	semantics-bytes-001-a
+V03-version-only	rejected	SEMANTICS_OBJECT_REQUIRED	-	-	-	semantics-001-a	semantics-bytes-001-a
+V04-object-only	rejected	SEMANTICS_FAMILY_VERSION_REQUIRED	-	-	-	semantics-001-a	semantics-bytes-001-a
+V05-wrong-receipt	rejected	RECEIPT_REFERENCE_MISMATCH	-	-	-	semantics-001-a	semantics-bytes-001-a
+V06-same-version-different-bytes	rejected	SEMANTICS_OBJECT_COLLISION	-	-	-	semantics-001-a	semantics-bytes-001-a
+V07-wrong-definition	rejected	RECEIPT_DEFINITION_MISMATCH	-	-	-	semantics-001-a	semantics-bytes-001-a
+V08-wrong-semantics	rejected	RECEIPT_SEMANTICS_MISMATCH	-	-	-	semantics-001-a	semantics-bytes-001-a
+V09-wrong-validator	rejected	VALIDATOR_BINDING_MISMATCH	-	-	-	semantics-001-a	semantics-bytes-001-a
+V10-wrong-shape	rejected	OUTPUT_SHAPE_MISMATCH	-	-	-	semantics-001-a	semantics-bytes-001-a
+V11-wrong-capability	rejected	RECEIPT_CAPABILITY_MISMATCH	-	-	-	semantics-001-a	semantics-bytes-001-a

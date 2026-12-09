@@ -1,0 +1,7 @@
+case_id	stage	status	receipt_rows	result_rows
+incomplete-root	Stored	ROOT_INCOMPLETE	0	0
+missing-definition	Decoded	DEFINITION_MISSING	0	0
+missing-root	Stored	ROOT_MISSING	0	0
+unsupported-semantics	WellFormed	UNSUPPORTED_SEMANTICS	0	0
+valid	Validated	ACCEPTED	5	0
+wrong-kind	Decoded	DEFINITION_INVALID	0	0

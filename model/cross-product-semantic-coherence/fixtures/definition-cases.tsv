@@ -1,0 +1,14 @@
+case_id	definition_object_ref	semantics_object_ref	context_ref	head_id	source_input_ref	request_kind	initial_receipt_ref
+D167-01-employee-valid	definition-v1	semantics-001-a	ctx-employee	HEAD01	input-employee-001	identity-evaluation	-
+D167-02-father-valid	definition-v1	semantics-002-a	ctx-father	HEAD02	input-father-001	identity-evaluation	-
+D167-03-invalid-missing-ref	definition-invalid-missing-ref-v1	semantics-001-a	ctx-employee	HEAD01	input-employee-001	validation-only	-
+D167-04-invalid-negative-cycle	definition-invalid-negative-cycle-v1	semantics-001-a	ctx-employee	HEAD01	input-employee-001	validation-only	-
+D167-05-invalid-unknown-predicate	definition-invalid-unknown-predicate-v1	semantics-001-a	ctx-employee	HEAD01	input-employee-001	validation-only	-
+D167-06-invalid-unsupported-capability	definition-invalid-unsupported-capability-v1	semantics-001-a	ctx-employee	HEAD01	input-employee-001	validation-only	-
+D167-07-soc-valid	definition-v1	semantics-002-a	ctx-soc	HEAD03	input-soc-001	identity-evaluation	-
+D167-08-receipt-missing	definition-v1	semantics-001-a	ctx-employee	HEAD01	input-employee-001	receipt-consumption-check	-
+D167-09-receipt-preseeded	definition-v1	semantics-001-a	ctx-employee	HEAD01	input-employee-001	receipt-consumption-check	receipt-preseeded-001
+D167-10-receipt-forged	definition-v1	semantics-001-a	ctx-employee	HEAD01	input-employee-001	receipt-consumption-check	receipt-forged-001
+D167-11-receipt-stale	definition-v1	semantics-001-a	ctx-employee	HEAD01	input-employee-001	receipt-consumption-check	receipt-old-definition-001
+D167-12-receipt-modified	definition-v1	semantics-001-a	ctx-employee	HEAD01	input-employee-001	receipt-consumption-check	receipt-modified-001
+D168-01-merge-valid	definition-v1	semantics-002-a	ctx-merge-001	MRG01	input-merge-001	merge-evaluation	-

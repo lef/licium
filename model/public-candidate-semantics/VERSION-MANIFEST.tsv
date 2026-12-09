@@ -1,0 +1,4 @@
+axis	exact_version	semantics_family	immutable_object_ref	classification	release_status
+core-contract	0.0.1	-	-	initial-candidate	not-released
+evaluation-semantics	0.0.1	licium-evaluation-semantics	semantics-001-a	initial-candidate	not-released
+licium-release	0.0.1	-	-	initial-candidate	not-released

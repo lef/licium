@@ -1,0 +1,7 @@
+case	tips	missing_pin_result
+pre-merge	r-left,r-right	REQUEST_PIN_MISSING
+unrelated-published	r-left,r-right,r-unrelated	REQUEST_PIN_MISSING
+valid-merge	r-merge	REQUEST_PIN_MISSING
+receipt-injected	r-merge	REQUEST_PIN_MISSING
+
+

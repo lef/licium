@@ -1,0 +1,21 @@
+progress 4438 1685 868 7
+progress 169372 59221 21654 14
+progress 295862 101070 31217 15
+progress 405390 137052 37606 16
+progress 507346 170350 41991 17
+progress 599434 199878 43606 18
+progress 682329 226615 44157 18
+progress 764374 252142 41472 19
+progress 838194 275198 37629 20
+progress 906438 296051 32163 20
+progress 968859 314709 22728 21
+progress 1022600 330311 10752 22
+collision-optimistic 1.3E-8
+collision-observed 7.6E-9
+counts 1043359 335037 0 25 final
+complete 1
+tlc-error 0
+model-failure 0
+SIGSEGV 0
+known-markWord-frame 0
+flag-error 0

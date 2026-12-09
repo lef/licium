@@ -1,0 +1,2 @@
+docs/gc-free-policy-transition-for-review.en.md:40: trailing whitespace.
++So: “GC-free” is not “no physical deletion anywhere.”  

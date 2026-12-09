@@ -1,0 +1,3 @@
+source_relation	result_status	result_value
+relation-collision	OBJECT_IDENTITY_COLLISION	-
+relation-lef	RESULT_AVAILABLE	identity-view-lef

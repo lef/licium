@@ -1,0 +1,93 @@
+Running: /usr/bin/sh [sh]
+
+language-neutral retained-observation construction boundary
+  maps and checks one complete normal E observation (FAILED - 1)
+
+model-based conformance retained S5 pilot
+  checks both backends and all declared controls (FAILED - 2)
+
+strict pilot record shape controls
+  rejects a missing required root scalar (FAILED - 3)
+  rejects a duplicate scalar with a different value (FAILED - 4)
+  rejects an unknown channel marker (FAILED - 5)
+  rejects superseded expected input (FAILED - 6)
+  rejects a missing final LF (FAILED - 7)
+  rejects an empty record (FAILED - 8)
+
+Examples:
+  1) language-neutral retained-observation construction boundary maps and checks one complete normal E observation
+     When call run_vertical_E
+
+     1.1) The stderr should be blank
+
+            expected: blank (unset or zero length string)
+                 got: "sed: -e expression #1, char 146: extra characters after command
+            sed: -e expression #1, char 145: extra characters after command"
+
+          # model/conformance-pilot/tests/shellspec/construction_spec.sh:38
+
+  a) ERROR: An error occurred in before all hook 'setup_pilot' (exit status: 1)
+
+       <no error>
+
+     # model/conformance-pilot/tests/shellspec/pilot_spec.sh:154
+
+  2) model-based conformance retained S5 pilot checks both backends and all declared controls
+     2.1) Treat as a failure due to a preceding hook error
+
+          # model/conformance-pilot/tests/shellspec/pilot_spec.sh:155
+
+  b) ERROR: An error occurred in before all hook 'setup_shape' (exit status: 1)
+
+       <no error>
+
+     # model/conformance-pilot/tests/shellspec/record_spec.sh:60
+
+  3) strict pilot record shape controls rejects a missing required root scalar
+     3.1) Treat as a failure due to a preceding hook error
+
+          # model/conformance-pilot/tests/shellspec/record_spec.sh:61
+
+  4) strict pilot record shape controls rejects a duplicate scalar with a different value
+     4.1) Treat as a failure due to a preceding hook error
+
+          # model/conformance-pilot/tests/shellspec/record_spec.sh:65
+
+  5) strict pilot record shape controls rejects an unknown channel marker
+     5.1) Treat as a failure due to a preceding hook error
+
+          # model/conformance-pilot/tests/shellspec/record_spec.sh:69
+
+  6) strict pilot record shape controls rejects superseded expected input
+     6.1) Treat as a failure due to a preceding hook error
+
+          # model/conformance-pilot/tests/shellspec/record_spec.sh:73
+
+  7) strict pilot record shape controls rejects a missing final LF
+     7.1) Treat as a failure due to a preceding hook error
+
+          # model/conformance-pilot/tests/shellspec/record_spec.sh:77
+
+  8) strict pilot record shape controls rejects an empty record
+     8.1) Treat as a failure due to a preceding hook error
+
+          # model/conformance-pilot/tests/shellspec/record_spec.sh:81
+
+Finished in 0.55 seconds (user: 0.28s, sys: 0.61s) [time: external-time]
+8 examples, 8 failures, 2 errors
+
+
+Failure examples / Errors: (Listed here affect your suite's status)
+
+shellspec model/conformance-pilot/tests/shellspec/construction_spec.sh:34 # 1) language-neutral retained-observation construction boundary maps and checks one complete normal E observation FAILED
+shellspec model/conformance-pilot/tests/shellspec/pilot_spec.sh:154 # a) An error occurred in before all hook 'setup_pilot' (exit status: 1) ERROR
+shellspec model/conformance-pilot/tests/shellspec/pilot_spec.sh:155 # 2) model-based conformance retained S5 pilot checks both backends and all declared controls FAILED
+shellspec model/conformance-pilot/tests/shellspec/record_spec.sh:60 # b) An error occurred in before all hook 'setup_shape' (exit status: 1) ERROR
+shellspec model/conformance-pilot/tests/shellspec/record_spec.sh:61 # 3) strict pilot record shape controls rejects a missing required root scalar FAILED
+shellspec model/conformance-pilot/tests/shellspec/record_spec.sh:65 # 4) strict pilot record shape controls rejects a duplicate scalar with a different value FAILED
+shellspec model/conformance-pilot/tests/shellspec/record_spec.sh:69 # 5) strict pilot record shape controls rejects an unknown channel marker FAILED
+shellspec model/conformance-pilot/tests/shellspec/record_spec.sh:73 # 6) strict pilot record shape controls rejects superseded expected input FAILED
+shellspec model/conformance-pilot/tests/shellspec/record_spec.sh:77 # 7) strict pilot record shape controls rejects a missing final LF FAILED
+shellspec model/conformance-pilot/tests/shellspec/record_spec.sh:81 # 8) strict pilot record shape controls rejects an empty record FAILED
+
+E140_RESOURCE_GUARD_VALID	sid=765352	remaining=0

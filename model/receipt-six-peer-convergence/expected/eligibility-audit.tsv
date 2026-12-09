@@ -1,0 +1,7 @@
+request	receipt	result
+A01	receipt-future-a-v1	RECEIPT_NOT_ACCEPTED
+A02	receipt-future-d-v1	RECEIPT_NOT_ACCEPTED
+A03	receipt-negative-b-v2	RECEIPT_NOT_ACCEPTED
+A04	receipt-large-e-v2	RECEIPT_NOT_ACCEPTED
+A05	receipt-unsupported-b-v2	RECEIPT_NOT_ACCEPTED
+

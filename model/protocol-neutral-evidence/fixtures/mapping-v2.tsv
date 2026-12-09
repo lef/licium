@@ -1,0 +1,2 @@
+source-a	http://127.0.0.1:56200#upstream-alice	entity-lef	display-name	text	lef	evidence-a	occurrence-a	binding-a	input-a	definition-a	executor-a	provenance-a
+source-b	source-b#external-b	entity-other	display-name	text	lef	evidence-b2	occurrence-b	binding-b	input-b	definition-b2	executor-b	provenance-b2

@@ -1,0 +1,10 @@
+case_id	status	reason	delegation_id	actor_id	principal_id	provenance_id
+agent-audience-mismatch	rejected	DELEGATION_AUDIENCE_MISMATCH	d-agent	-	-	-
+agent-expired	rejected	DELEGATION_NOT_VALID_AT_INSTANT	d-expired	-	-	-
+agent-retracted	rejected	DELEGATION_RETRACTED	d-retracted	-	-	-
+agent-role-mismatch	rejected	DELEGATION_ROLE_MISMATCH	d-agent	-	-	-
+agent-scope-mismatch	rejected	DELEGATION_SCOPE_MISMATCH	d-agent	-	-	-
+agent-valid	accepted	-	d-agent	agent-soc-1	lef	prov-agent
+human-valid	accepted	-	d-human	aya	lef	prov-human
+two-hop-valid	accepted	-	d-chain-two-hop	tool-run-1	lef	prov-tool
+workload-valid	accepted	-	d-workload	pod-pay-7	svc-pay	prov-workload

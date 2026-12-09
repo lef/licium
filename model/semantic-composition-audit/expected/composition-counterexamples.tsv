@@ -1,0 +1,9 @@
+case_id	result_union_status	post_merge_status	result_union_relation	post_merge_relation	disposition
+CX01	complete	complete	-	a>c	result-union-not-adopted
+CX02	complete	complete	-	a>c	result-union-not-adopted
+CX03	complete	complete	grant:admin	-	result-union-not-adopted
+CX04	complete	conflict	color:blue;color:red	UNIQUE_COLOR_CONFLICT	result-union-not-adopted
+CX05	complete	complete	relationship:guardian;role:admin	-	result-union-not-adopted
+CX06	incompatible	incompatible	-	-	post-merge-evaluation-required
+CX07	incompatible	receipt-closure-mismatch	-	-	post-merge-evaluation-required
+

@@ -1,0 +1,8 @@
+case_id	semantics	definition_bytes	context	knowledge_cut	receipt_closure	authority_decision
+PIN00	sem-a	def-bytes-a	ctx-a	cut-a	closure-a	auth-a
+PIN01	sem-b	def-bytes-a	ctx-a	cut-a	closure-a	auth-a
+PIN02	sem-a	def-bytes-b	ctx-a	cut-a	closure-a	auth-a
+PIN03	sem-a	def-bytes-a	ctx-b	cut-a	closure-a	auth-a
+PIN04	sem-a	def-bytes-a	ctx-a	cut-b	closure-a	auth-a
+PIN05	sem-a	def-bytes-a	ctx-a	cut-a	closure-b	auth-a
+PIN06	sem-a	def-bytes-a	ctx-a	cut-a	closure-a	auth-b

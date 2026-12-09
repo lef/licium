@@ -1,0 +1,16 @@
+diff -ru model/conformance-pilot/runs/candidate-005/retained/pilot/controls/checked-echo/original/F.echo.tsv model/conformance-pilot/runs/candidate-005/retained/pilot/controls/checked-echo/input/F.echo.tsv
+--- model/conformance-pilot/runs/candidate-005/retained/pilot/controls/checked-echo/original/F.echo.tsv	2026-09-13 02:52:55.194496525 +0900
++++ model/conformance-pilot/runs/candidate-005/retained/pilot/controls/checked-echo/input/F.echo.tsv	2026-09-13 02:52:55.219089872 +0900
+@@ -29,10 +29,9 @@
+ input.checked	S
+ input.checked	X
+ input.consumed	D
+-input.consumed	N1
++input.consumed	N0
+ input.consumed	O1
+-input.consumed	O2
+-input.consumed	Q1
++input.consumed	Q0
+ input.consumed	S
+ input.consumed	X
+ local.delta	unchanged

@@ -1,0 +1,11 @@
+group_key	occurrences	receipt_ids
+def-future|sem-v2|validator-v1|retained|UNKNOWN_SCHEMA	2	receipt-future-a-v1,receipt-future-d-v1
+def-future|sem-v2|validator-v2|accepted|ACCEPTED	2	receipt-future-b-v2,receipt-future-e-v2
+def-known|sem-v1|validator-v1|accepted|ACCEPTED	2	receipt-known-a,receipt-known-d
+def-large|sem-v2|validator-v2|rejected|RESOURCE_LIMIT	1	receipt-large-e-v2
+def-left|sem-v2|validator-v2|accepted|ACCEPTED	1	receipt-left-b-v2
+def-merge|sem-v2|validator-v2|accepted|ACCEPTED	1	receipt-merge-b-v2
+def-negative|sem-v2|validator-v2|rejected|NEGATIVE_CYCLE	1	receipt-negative-b-v2
+def-right|sem-v2|validator-v2|accepted|ACCEPTED	1	receipt-right-e-v2
+def-unsupported|sem-v3|validator-v2|rejected|UNSUPPORTED_SEMANTICS	1	receipt-unsupported-b-v2
+

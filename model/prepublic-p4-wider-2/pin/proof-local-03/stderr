@@ -1,0 +1,555 @@
+File "./P4LocalSuccess.tla", line 262, characters 28-29:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  UnusedAttempt ==
+                    [phase |-> "unused", 
+                     reason |-> NoRecord, 
+                     request |-> NoRecord,
+                     availabilityAtOpenRows |-> NoRecord,
+                     availabilityAtOpenIds |-> NoRecord,
+                     appliedClaim |-> NoRecord,
+                     localAtResolveRows |-> NoRecord,
+                     localAtResolveIds |-> NoRecord,
+                     checkedRootOrder |-> NoRecord,
+                     checkedRootRows |-> NoRecord,
+                     checkedRootMembers |-> NoRecord,
+                     missingRoot |-> NoRecord, 
+                     resolvedRootRows |-> NoRecord,
+                     resolvedMembers |-> NoRecord,
+                     resolvedMemberIds |-> NoRecord,
+                     localHeldMemberRows |-> NoRecord,
+                     localHeldMemberIds |-> NoRecord,
+                     localMissingMembers |-> NoRecord,
+                     heldMemberRows |-> NoRecord, 
+                     heldMemberIds |-> NoRecord,
+                     remoteAtResolveRows |-> NoRecord,
+                     remoteAtResolveIds |-> NoRecord,
+                     borrowedRows |-> NoRecord, 
+                     borrowedIds |-> NoRecord, 
+                     consumedRootRows |-> NoRecord,
+                     consumedMemberRows |-> NoRecord,
+                     consumedMemberIds |-> NoRecord, 
+                     resultPresent |-> FALSE, 
+                     resultInput |-> NoRecord, 
+                     resultRelation |-> NoRecord, 
+                     stdout |-> NoRecord, 
+                     stderr |-> NoRecord, 
+                     status |-> NoRecord, 
+                     receiptBeforeUse |-> NoRecord],
+                  Keys ==
+                    {"phase", "reason", "request", "localAtResolveRows",
+                     "localMissingMembers", "resolvedRootRows",
+                     "resolvedMemberIds", "localHeldMemberRows",
+                     "heldMemberRows", "heldMemberIds", "borrowedRows",
+                     "borrowedIds", "remoteAtResolveRows",
+                     "remoteAtResolveIds", "consumedRootRows",
+                     "consumedMemberRows", "consumedMemberIds"},
+                  Shape(a) == Keys \subseteq DOMAIN a,
+                  SMTT(12) 
+           PROVE  Shape(UnusedAttempt)
+File "./P4LocalSuccess.tla", line 261, characters 38-39:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  UnusedAttempt ==
+                    [phase |-> "unused", 
+                     reason |-> NoRecord, 
+                     request |-> NoRecord,
+                     availabilityAtOpenRows |-> NoRecord,
+                     availabilityAtOpenIds |-> NoRecord,
+                     appliedClaim |-> NoRecord,
+                     localAtResolveRows |-> NoRecord,
+                     localAtResolveIds |-> NoRecord,
+                     checkedRootOrder |-> NoRecord,
+                     checkedRootRows |-> NoRecord,
+                     checkedRootMembers |-> NoRecord,
+                     missingRoot |-> NoRecord, 
+                     resolvedRootRows |-> NoRecord,
+                     resolvedMembers |-> NoRecord,
+                     resolvedMemberIds |-> NoRecord,
+                     localHeldMemberRows |-> NoRecord,
+                     localHeldMemberIds |-> NoRecord,
+                     localMissingMembers |-> NoRecord,
+                     heldMemberRows |-> NoRecord, 
+                     heldMemberIds |-> NoRecord,
+                     remoteAtResolveRows |-> NoRecord,
+                     remoteAtResolveIds |-> NoRecord,
+                     borrowedRows |-> NoRecord, 
+                     borrowedIds |-> NoRecord, 
+                     consumedRootRows |-> NoRecord,
+                     consumedMemberRows |-> NoRecord,
+                     consumedMemberIds |-> NoRecord, 
+                     resultPresent |-> FALSE, 
+                     resultInput |-> NoRecord, 
+                     resultRelation |-> NoRecord, 
+                     stdout |-> NoRecord, 
+                     stderr |-> NoRecord, 
+                     status |-> NoRecord, 
+                     receiptBeforeUse |-> NoRecord]
+           PROVE  UnusedAttempt.phase = "unused"
+File "./P4LocalSuccess.tla", line 251, characters 35-36:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  UsedAttempt(a, s) ==
+                    LET result == ProjectConflictRows(a.heldMemberRows)
+                        used ==
+                          [[[[[[[[[[a EXCEPT !
+                                   .phase = "done"] EXCEPT
+                                   !
+                                   .consumedRootRows = a.resolvedRootRows] EXCEPT
+                                   !
+                                   .consumedMemberRows = a.heldMemberRows] EXCEPT
+                                   !
+                                   .consumedMemberIds = a.heldMemberIds] EXCEPT
+                                  !.resultPresent = TRUE] EXCEPT
+                                 !.resultRelation = result] EXCEPT
+                                !.status = 0] EXCEPT
+                               !.stdout = SerializeConflictRows(result)] EXCEPT
+                              !.stderr = ""] EXCEPT
+                             !.receiptBeforeUse = IF
+                                   ArrivalCase /\ s = TargetSlot
+                                   THEN arrivalWindowSeen
+                                   ELSE NoRecord]
+                    IN  [used EXCEPT !
+                                   .resultInput = ResultInputBody(used)],
+                  Keys ==
+                    {"phase", "reason", "request", "localAtResolveRows",
+                     "localMissingMembers", "resolvedRootRows",
+                     "resolvedMemberIds", "localHeldMemberRows",
+                     "heldMemberRows", "heldMemberIds", "borrowedRows",
+                     "borrowedIds", "remoteAtResolveRows",
+                     "remoteAtResolveIds", "consumedRootRows",
+                     "consumedMemberRows", "consumedMemberIds"},
+                  Shape(a) == Keys \subseteq DOMAIN a,
+                  Cut(a, l) ==
+                    LET sc == ScanLocal(l, a.request.rootOrder)
+                    IN  /\ a.localAtResolveRows = l
+                        /\ sc.missingRoot = NoRecord
+                        /\ sc.memberIds \subseteq RowIds(l)
+                        /\ a.localMissingMembers = {}
+                        /\ a.resolvedRootRows = sc.resolvedRootRows
+                        /\ a.resolvedMemberIds = sc.memberIds
+                        /\ a.localHeldMemberRows
+                           = RowsForIds(l, sc.memberIds)
+                        /\ a.heldMemberRows = RowsForIds(l, sc.memberIds)
+                        /\ a.heldMemberIds = RowIds(a.heldMemberRows)
+                        /\ a.borrowedRows = NoRecord
+                           /\ a.borrowedIds = NoRecord
+                        /\ a.remoteAtResolveRows = NoRecord
+                           /\ a.remoteAtResolveIds = NoRecord,
+                  NEW CONSTANT a,
+                  NEW CONSTANT s,
+                  Shape(a) ,
+                  Cut(a, a.localAtResolveRows) ,
+                  b == UsedAttempt(a, s),
+                  SMTT(20) 
+           PROVE  Cut(b, a.localAtResolveRows)
+File "./P4LocalSuccess.tla", line 249, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  UsedAttempt(a, s) ==
+                    LET result == ProjectConflictRows(a.heldMemberRows)
+                        used ==
+                          [[[[[[[[[[a EXCEPT !
+                                   .phase = "done"] EXCEPT
+                                   !
+                                   .consumedRootRows = a.resolvedRootRows] EXCEPT
+                                   !
+                                   .consumedMemberRows = a.heldMemberRows] EXCEPT
+                                   !
+                                   .consumedMemberIds = a.heldMemberIds] EXCEPT
+                                  !.resultPresent = TRUE] EXCEPT
+                                 !.resultRelation = result] EXCEPT
+                                !.status = 0] EXCEPT
+                               !.stdout = SerializeConflictRows(result)] EXCEPT
+                              !.stderr = ""] EXCEPT
+                             !.receiptBeforeUse = IF
+                                   ArrivalCase /\ s = TargetSlot
+                                   THEN arrivalWindowSeen
+                                   ELSE NoRecord]
+                    IN  [used EXCEPT !
+                                   .resultInput = ResultInputBody(used)],
+                  Keys ==
+                    {"phase", "reason", "request", "localAtResolveRows",
+                     "localMissingMembers", "resolvedRootRows",
+                     "resolvedMemberIds", "localHeldMemberRows",
+                     "heldMemberRows", "heldMemberIds", "borrowedRows",
+                     "borrowedIds", "remoteAtResolveRows",
+                     "remoteAtResolveIds", "consumedRootRows",
+                     "consumedMemberRows", "consumedMemberIds"},
+                  Shape(a) == Keys \subseteq DOMAIN a,
+                  NEW CONSTANT a,
+                  NEW CONSTANT s,
+                  Shape(a) ,
+                  Cut(a, a.localAtResolveRows) ,
+                  b == UsedAttempt(a, s),
+                  SMT 
+           PROVE  Shape(b) /\ b.phase = "done"
+                  /\ b.localAtResolveRows = a.localAtResolveRows
+File "./P4LocalSuccess.tla", line 159, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  ResolvedAttempt(a, p, localRows, remoteRows) ==
+                    LET scan == ScanLocal(localRows, a.request.rootOrder)
+                        captured ==
+                          [[[[[[[[[a EXCEPT !
+                                   .localAtResolveRows = localRows] EXCEPT
+                                   !
+                                   .localAtResolveIds = RowIds(localRows)] EXCEPT
+                                   !
+                                   .checkedRootOrder = scan.rootOrder] EXCEPT
+                                  !.checkedRootRows = scan.rootRows] EXCEPT
+                                 !.checkedRootMembers = scan.rootMembers] EXCEPT
+                                !.missingRoot = scan.missingRoot] EXCEPT
+                               !.resolvedRootRows = scan.resolvedRootRows] EXCEPT
+                              !.resolvedMembers = scan.resolvedMembers] EXCEPT
+                             !.resolvedMemberIds = scan.memberIds]
+                    IN  IF scan.missingRoot # NoRecord
+                          THEN [[[[[captured EXCEPT !
+                                   .phase = "failed"] EXCEPT
+                                   !
+                                   .reason = "missing-root"] EXCEPT
+                                   !
+                                   .status = 2] EXCEPT 
+                                   !
+                                   .stdout = ""] EXCEPT
+                                  !.stderr = "E76_INCOMPLETE_ROOT: "
+                                   \o scan.missingRoot \o "\n"]
+                          ELSE LET localHeld ==
+                                   RowsForIds(localRows, scan.memberIds)
+                                   missing ==
+                                   scan.memberIds \ RowIds(localRows)
+                                   faultHere ==
+                                   p = FaultPeer
+                                   /\ 
+                                   missing = {RemoteFactId(p)}
+                                   borrow ==
+                                   Mode = "M-global" /\ faultHere
+                                   /\ 
+                                   RemoteFactRow(p) \in remoteRows
+                                   partial == Mode = "M-partial" /\ faultHere
+                                   borrowed ==
+                                   IF borrow
+                                   THEN RowsForIds(remoteRows, missing)
+                                   ELSE {}
+                                   held == localHeld \cup borrowed
+                                   ready == missing = {} \/ borrow \/ partial
+                                   cut ==
+                                   [[[[[[[[[captured EXCEPT
+                                   !
+                                   .localHeldMemberRows = localHeld] EXCEPT
+                                   !
+                                   .localHeldMemberIds = RowIds(localHeld)] EXCEPT
+                                   !
+                                   .localMissingMembers = missing] EXCEPT
+                                   !
+                                   .heldMemberRows = held] EXCEPT
+                                   !
+                                   .heldMemberIds = RowIds(held)] EXCEPT
+                                   !
+                                   .remoteAtResolveRows = IF borrow
+                                   THEN remoteRows
+                                   ELSE NoRecord] EXCEPT
+                                   !
+                                   .remoteAtResolveIds = IF borrow
+                                   THEN RowIds(remoteRows)
+                                   ELSE NoRecord] EXCEPT
+                                   !
+                                   .borrowedRows = IF borrow
+                                   THEN borrowed
+                                   ELSE NoRecord] EXCEPT
+                                   !
+                                   .borrowedIds = IF borrow
+                                   THEN RowIds(borrowed)
+                                   ELSE NoRecord]
+                               IN  IF ready
+                                   THEN [cut EXCEPT !
+                                   .phase = "ready"]
+                                   ELSE 
+                                   [[[[[cut EXCEPT !
+                                   .phase = "failed"] EXCEPT
+                                   !
+                                   .reason = "missing-member"] EXCEPT
+                                   !
+                                   .status = 2] EXCEPT 
+                                   !
+                                   .stdout = ""] EXCEPT
+                                   !
+                                   .stderr = "E76_INCOMPLETE_ROOT: "
+                                   \o (CHOOSE id \in missing : TRUE) \o "\n"],
+                  Capture(a, l, sc) ==
+                    [[[[[[[[[a EXCEPT !
+                                   .localAtResolveRows = l] EXCEPT
+                              !.localAtResolveIds = RowIds(l)] EXCEPT
+                             !.checkedRootOrder = sc.rootOrder] EXCEPT
+                            !.checkedRootRows = sc.rootRows] EXCEPT
+                           !.checkedRootMembers = sc.rootMembers] EXCEPT
+                          !.missingRoot = sc.missingRoot] EXCEPT
+                         !.resolvedRootRows = sc.resolvedRootRows] EXCEPT
+                        !.resolvedMembers = sc.resolvedMembers] EXCEPT
+                       !.resolvedMemberIds = sc.memberIds],
+                  MemberCut(c, lh, m, h, rr, ri, br, bi) ==
+                    [[[[[[[[[c EXCEPT !
+                                   .localHeldMemberRows = lh] EXCEPT
+                              !.localHeldMemberIds = RowIds(lh)] EXCEPT
+                             !.localMissingMembers = m] EXCEPT
+                            !.heldMemberRows = h] EXCEPT
+                           !.heldMemberIds = RowIds(h)] EXCEPT
+                          !.remoteAtResolveRows = rr] EXCEPT
+                         !.remoteAtResolveIds = ri] EXCEPT
+                        !.borrowedRows = br] EXCEPT
+                       !.borrowedIds = bi],
+                  Fail(c, reason, err) ==
+                    [[[[[c EXCEPT !.phase = "failed"] EXCEPT
+                          !.reason = reason] EXCEPT
+                         !.status = 2] EXCEPT
+                        !.stdout = ""] EXCEPT
+                       !.stderr = err],
+                  Ready(c) == [c EXCEPT !
+                                   .phase = "ready"],
+                  RootErr(id) == "E76_INCOMPLETE_ROOT: " \o id \o "\n",
+                  MemberErr(m) ==
+                    "E76_INCOMPLETE_ROOT: " \o (CHOOSE id \in m : TRUE)
+                    \o "\n",
+                  Branch(c, v, id, m, ok) ==
+                    IF id # NoRecord
+                      THEN Fail(c, "missing-root", RootErr(id))
+                      ELSE IF ok
+                             THEN Ready(v)
+                             ELSE Fail(v, "missing-member", MemberErr(m)),
+                  BuildCut(c, lh, m, r, borrow) ==
+                    LET borrowed == IF borrow THEN RowsForIds(r, m) ELSE {}
+                    IN  MemberCut(c, lh, m, 
+                                  lh \cup borrowed,
+                                  IF borrow THEN r ELSE NoRecord,
+                                  IF borrow THEN RowIds(r) ELSE NoRecord,
+                                  IF borrow THEN borrowed ELSE NoRecord,
+                                  IF borrow
+                                   THEN RowIds(borrowed)
+                                   ELSE NoRecord),
+                  Fault(p, m) == p = FaultPeer /\ m = {RemoteFactId(p)},
+                  Borrow(p, m, r) ==
+                    Mode = "M-global" /\ Fault(p, m)
+                    /\ RemoteFactRow(p) \in r,
+                  Partial(p, m) == Mode = "M-partial" /\ Fault(p, m),
+                  Factor(a, p, l, r) ==
+                    LET sc == ScanLocal(l, a.request.rootOrder)
+                        c == Capture(a, l, sc)
+                        lh == RowsForIds(l, sc.memberIds)
+                        m == sc.memberIds \ RowIds(l)
+                        borrow == Borrow(p, m, r)
+                    IN  Branch(c, BuildCut(c, lh, m, r, borrow),
+                               sc.missingRoot, m,
+                               m = {} \/ borrow \/ Partial(p, m)),
+                  NEW CONSTANT a,
+                  NEW CONSTANT p,
+                  NEW CONSTANT l,
+                  NEW CONSTANT r
+           PROVE  Factor(a, p, l, r) = ResolvedAttempt(a, p, l, r)
+File "./P4LocalSuccess.tla", line 64, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  ScanLocal(rows, order) ==
+                    LET rd == CheckedRoot(rows, order[1])
+                        re ==
+                          IF rd = NoRecord
+                            THEN NoRecord
+                            ELSE CheckedRoot(rows, order[2])
+                        md ==
+                          IF rd = NoRecord
+                            THEN NoRecord
+                            ELSE ParseMembers(rd)
+                        me ==
+                          IF re = NoRecord
+                            THEN NoRecord
+                            ELSE ParseMembers(re)
+                        absentRoot ==
+                          IF rd = NoRecord
+                            THEN order[1]
+                            ELSE IF re = NoRecord THEN order[2] ELSE NoRecord
+                    IN  [rootOrder |-> IF rd = NoRecord
+                                   THEN <<>>
+                                   ELSE 
+                                   IF re = NoRecord
+                                   THEN <<order[1]>>
+                                   ELSE order,
+                         rootRows |-> [rootD |-> rd, rootE |-> re],
+                         rootMembers |-> [rootD |-> md, rootE |-> me],
+                         missingRoot |-> absentRoot,
+                         resolvedRootRows |-> IF absentRoot = NoRecord
+                                   THEN {rd, re}
+                                   ELSE NoRecord,
+                         resolvedMembers |-> IF absentRoot = NoRecord
+                                   THEN [rootD |-> md, rootE |-> me]
+                                   ELSE NoRecord,
+                         memberIds |-> IF absentRoot = NoRecord
+                                   THEN md \cup me
+                                   ELSE NoRecord],
+                  NEW CONSTANT l,
+                  NEW CONSTANT o,
+                  o[1] # NoRecord ,
+                  o[2] # NoRecord ,
+                  sc == ScanLocal(l, o),
+                  r1 == CheckedRoot(l, o[1]),
+                  r2 == CheckedRoot(l, o[2]),
+                  SMT 
+           PROVE  sc.missingRoot = NoRecord /\ r1 # NoRecord /\ r2 # NoRecord
+                  => sc.resolvedRootRows = {r1, r2}
+File "./P4LocalSuccess.tla", line 1, character 1 to line 308, character 80:
+[ERROR]: 6/217 obligations failed.
+There were backend errors processing module `"P4LocalSuccess"`.

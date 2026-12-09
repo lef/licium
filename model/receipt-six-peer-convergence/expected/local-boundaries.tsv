@@ -1,0 +1,11 @@
+placement	category	seeded	remote_repository_hits
+local-only	accepted-binding	6	0
+local-only	executor-capability	6	0
+local-only	prepared-definition	1	0
+local-only	transfer-receipt	1	0
+synchronized	accepted-binding	6	0
+synchronized	executor-capability	6	0
+synchronized	prepared-definition	1	0
+synchronized	transfer-receipt	1	0
+
+

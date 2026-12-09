@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "dependencies": {
-    "oidc-provider": "9.11.1"
+    "oidc-provider": "9.11.1",
+    "openid-client": "6.8.4"
   }
 }

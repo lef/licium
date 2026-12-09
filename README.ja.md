@@ -139,7 +139,7 @@ Root が親を指すので、全体は一本の列ではなく graph になり�
 
 **まず、動かして試しました（実験）。**
 
-- 実行可能な実験を、E1 から E197 まで番号を振った batch として重ねました。batch ごとに、受け入れ基準、結果、言えないことを記録しています。この batch ごとの記録は [`model/batches/`](model/batches/) に置きました（計画、受け入れ基準、結果、監査の記録で、158 file）。いちばん試行錯誤が残っているのはここです。E1 から E87 までの試験の script と fixture も入れました。手元の空の写しで入口 125 本を走らせて、125 本とも通りました。動かし方と、まだ入れていない物（E88 以降の script、大きな実行出力）は [`model/EXPERIMENTS.ja.md`](model/EXPERIMENTS.ja.md) に書きました。
+- 実行可能な実験を、E1 から E197 まで番号を振った batch として重ねました。batch ごとに、受け入れ基準、結果、言えないことを記録しています。この batch ごとの記録は [`model/batches/`](model/batches/) に置きました（計画、受け入れ基準、結果、監査の記録で、158 file）。いちばん試行錯誤が残っているのはここです。E1 から E87 までの試験の script と fixture も入れました。手元の空の写しで入口 125 本を走らせて、125 本とも通りました。E88 から E197 までの script、review、作業の log も、作業の記録としてここに置きました。こちらは、この repository には無い道具と checkout を前提にしています。E1〜E87 の動かし方、記録の一覧、まだ入れていない物（公開前の Codex とのやり取り、大きな実行出力）は [`model/EXPERIMENTS.ja.md`](model/EXPERIMENTS.ja.md) に書きました。
 - 6 peer、72 通りの schedule、意地悪な配送順で、分散の実験をしました。
 - 64² 通りと 64³ 通りの graph の組を全部調べて、反例を探しました。
 - SQLite の provider と、それとは独立に作った flat-file/POSIX の provider の、二つを用意しました。
@@ -283,7 +283,7 @@ evidence/        実行した結果の記録
 
 **model/batches/** は、E1 から E197 までの batch ごとの記録です。
 
-**model/EXPERIMENTS.ja.md** は、E1 から E87 までの実験の動かし方です。script と fixture は `model/` の直下、`model/experiments/`、`model/tdd/`、`model/six-peer-conflict/`、`model/filesystem-sync-contract/` などにあります。
+**model/EXPERIMENTS.ja.md** は、E1 から E87 までの実験の動かし方です。E88 から E197 までの script と、作業の記録（`model/reviews/`、`model/worklogs/`、公開前の TLC の出力）の一覧もここにあります。script と fixture は `model/` の直下、`model/experiments/`、`model/tdd/`、`model/six-peer-conflict/`、`model/filesystem-sync-contract/` などにあります。
 
 **toy/licium-go-idp/** は、Go と SQLite で作った小さな OIDC の IdP です。検証用で、製品に使う物ではありません。
 

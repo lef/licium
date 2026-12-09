@@ -1,0 +1,5 @@
+case_id	outcome_count	result_count	effect_count	observation_count	receipt_count	recursive_count	status
+OB00	1	0	0	0	1	0	EPHEMERAL_OUTCOME
+OB01	1	1	0	0	1	0	RESULT_RECORDED
+OB02	1	1	1	1	1	0	EFFECT_OBSERVED
+OB03	1	1	0	0	1	0	OBSERVATION_STORE_FAILED

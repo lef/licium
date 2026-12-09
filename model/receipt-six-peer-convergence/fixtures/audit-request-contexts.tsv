@@ -1,0 +1,7 @@
+request	root_ref	binding_id	executor_id
+A01	r0	binding-v1-sem2	executor-A
+A02	r0	binding-v1-sem2	executor-D
+A03	r0	binding-v2-sem2	executor-B
+A04	r0	binding-v2-sem2	executor-E
+A05	r0	binding-v2-sem2	executor-B
+

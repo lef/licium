@@ -1,0 +1,15 @@
+case	cfg_path	cfg_sha256	entry_module	mode	fault_peer	target_slot	duplicate_peer	invariant_or_invariants	proposed_child_raw_rc	expected_evidence_kind
+N	../../../N.cfg	8f80cbedcb870fabec7a5b85b78b1cd233362f7fc3b5a2fc589f27da108f0a5d	P4Judge	N	NoRecord	NoRecord	NoRecord	NormalSafety,NormalTerminalOutput	0	complete-search
+H-root-D	../../../H-root-D.cfg	25a03b0954f70aee63b1c7ee809a8e5646e7670451448c56c545084dede80398	P4Candidate	N	NoRecord	D1	NoRecord	NoMissingRootWitness	12	target-witness
+H-root-E	../../../H-root-E.cfg	8d3077779d641dde2cf5edd26689969160ff8f44b7bb70c5aa62bd899b577bd9	P4Candidate	N	NoRecord	E1	NoRecord	NoMissingRootWitness	12	target-witness
+H-member-D	../../../H-member-D.cfg	3428a9c62b65f69be7692c5db6059376ec9db32635e273bfed76a64d9b9032f3	P4Candidate	N	NoRecord	D1	NoRecord	NoMissingMemberWitness	12	target-witness
+H-member-E	../../../H-member-E.cfg	135c0e43e6f21f94e0359fd4d127b27b0e2bad961723ae3fa202ca1b99d3d96f	P4Candidate	N	NoRecord	E1	NoRecord	NoMissingMemberWitness	12	target-witness
+H-complete-pair	../../../H-complete-pair.cfg	c7c1e7f793806c519aa1c4d26b05a8d11032b7bc03d7ed9edca99cabd08315f5	P4Candidate	N	NoRecord	NoRecord	NoRecord	NoCompletePairWitness	12	target-witness
+H-retry-pair	../../../H-retry-pair.cfg	5471037b513ef6ffc85dfe1d4e0f9a1495349ec84bc4b3cd24eab0e30e38fd6a	P4Candidate	N	NoRecord	NoRecord	NoRecord	NoRetryPairWitness	12	target-witness
+H-duplicate-partial	../../../H-duplicate-partial.cfg	50e9d8b34ff59f96e8b7b695e251cfeccb25d1d31836d7e0e59154e464e97245	P4Candidate	N	NoRecord	NoRecord	D	NoPartialDuplicateWitness	12	target-witness
+H-duplicate-complete	../../../H-duplicate-complete.cfg	512566b0ed7babbcf88224502b29991f60ceb4a100be7cdf442a25e5c4bd25e2	P4Candidate	N	NoRecord	NoRecord	D	NoCompleteDuplicateWitness	12	target-witness
+M-global-D	../../../M-global-D.cfg	0143a0da55cd9c2c713ea9f1ffac8c2a6e949266d54593111bd3c56ee2d6cb4a	P4Candidate	M-global	D	D1	NoRecord	DoneRequiresCompleteLocalResolve	12	target-witness
+M-global-E	../../../M-global-E.cfg	cbbe4c23b5b8fbb61a4e2913fb0e46aad4c2e7b51d3dcbd5cf00382c267af63f	P4Candidate	M-global	E	E1	NoRecord	DoneRequiresCompleteLocalResolve	12	target-witness
+M-partial-D	../../../M-partial-D.cfg	04a184adf3bb115ab3dc94dab49a6ed8f42723b89f9a0102230db02b6c2f5677	P4Candidate	M-partial	D	D1	NoRecord	DoneRequiresCompleteLocalResolve	12	target-witness
+M-partial-E	../../../M-partial-E.cfg	2c9186f4cfcb5ca44ef88cc103154eee2748b6c740813cbd660b574e37b716eb	P4Candidate	M-partial	E	E1	NoRecord	DoneRequiresCompleteLocalResolve	12	target-witness
+M-partial-arrival-before-Use	../../../M-partial-arrival-before-Use.cfg	ba89b8bbb2a3d3e3c7c85ea6ebbdd0b0fd1988c9a5080446323b22842f4c1da7	P4Candidate	M-partial	D	D1	NoRecord	NoPartialArrivalBeforeUseWitness	12	target-witness

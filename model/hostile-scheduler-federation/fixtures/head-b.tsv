@@ -1,0 +1,4 @@
+def-role	definition	-	-	-	-	-	-	-	unique-role
+vb	fact	alice	role	reviewer	line-b	-	-	-	-
+root-b	root	authority	-	-	-	-	r0	def-role,vb	-
+pub-b	publication	authority	-	-	-	root-b	-	-	-

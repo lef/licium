@@ -1,0 +1,2 @@
+acceptance_id	base_revision	entrypoint	entrypoint_blob	required_marker	evidence_path	evidence_blob	claim
+A23	8b644c17b897	model/collision-result-transport/verify-all.sh	7e276c741b2ea4677d344b9d32878ceb0f014e01	E178_E185_ALL_LIGHTWEIGHT_VALID	model/collision-result-transport/expected/result-transport.tsv	bd14ec94792d30fd80cb07452f1dad3e429f70fe	eight-axis-pin-validation

@@ -1,0 +1,5 @@
+head_id	artifact_kind	artifact_ref	status	semantics_family	semantics_object_ref	definition_object_ref	receipt_ref	context_ref	provenance_ref	authority_decision_ref
+HEAD01	result	result-employee-a-001	VALID_RESULT	licium-evaluation-semantics	semantics-001-a	definition-v1	receipt-generated-a-001	ctx-employee	prov-employee-001	AUTH01
+HEAD02	result	result-father-b-001	VALID_RESULT	licium-evaluation-semantics	semantics-002-a	definition-v1	receipt-generated-b-father-001	ctx-father	prov-father-001	AUTH02
+HEAD03	result	result-soc-b-001	VALID_RESULT	licium-evaluation-semantics	semantics-002-a	definition-v1	receipt-generated-b-soc-001	ctx-soc	prov-agent	AUTH02
+HEAD04	status	status-unknown-unsupported-001	UNSUPPORTED_SEMANTICS	unsupported-semantics-family	semantics-unsupported-001	definition-v1	-	ctx-unknown-001	prov-unknown-001	-

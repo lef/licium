@@ -1,0 +1,3 @@
+model	information_preserved	arrival_order_independent	historical_replay	untrusted_noninterference	backend_parity	no_mandatory_entry_id	criteria_passed	decision
+functional-object	0	0	0	1	1	1	3	not-adopted
+multivalue-substrate	1	1	1	1	1	1	6	design-candidate

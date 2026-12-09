@@ -1,0 +1,4 @@
+authority_decision_id	authority_kind	decision_state	semantics_family	exact_version	semantics_object_ref	decision_evidence_ref	decision_review_ref
+AUTH01	synthetic-human-authority	synthetic-eligible	licium-evaluation-semantics	0.0.1	semantics-001-a	evidence-authority-a-001	review-authority-a-001
+AUTH02	synthetic-human-authority	synthetic-eligible	licium-evaluation-semantics	0.0.2	semantics-002-a	evidence-authority-b-001	review-authority-b-001
+AUTH03	synthetic-human-authority	synthetic-frozen	licium-evaluation-semantics	0.0.2	semantics-002-a	evidence-authority-b-freeze-001	review-authority-b-freeze-001

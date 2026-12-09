@@ -1,0 +1,43 @@
+File "./P4Agreement.tla", line 134, characters 11-12:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  SeenRule(s, x) ==
+                    Spec /\ <>(Attempt(s) = x)
+                    => CompleteLocalConsumption(x) /\ Output(x),
+                  NEW CONSTANT s \in Slots,
+                  NEW CONSTANT x,
+                  Mode = "N" ,
+                  SentinelSeparated ,
+                  x.phase = "done" ,
+                  <1>3 ,
+                  PTL 
+           PROVE  SeenRule(s, x)
+File "./P4Agreement.tla", line 1, character 1 to line 145, character 77:
+[ERROR]: 1/99 obligations failed.
+There were backend errors processing module `"P4Agreement"`.

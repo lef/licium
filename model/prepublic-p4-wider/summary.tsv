@@ -1,0 +1,8 @@
+case	generated	distinct	queue	depth	counts_from	wall_s	limit_s	exit	disposition
+N	203441	68041	0	24	final	215	600	0	exhausted
+Peer3	191736	54566	26833	11	last-progress	100	100	124	wall-timeout
+Slot3	47205	17613	6498	13	last-progress	101	100	124	wall-timeout
+Row3	735779	243215	42393	19	last-progress	900	900	124	wall-timeout
+Row3-long	874899	286319	34477	20	last-progress	956	1800	134	jvm-fatal-SIGSEGV
+Dup2	306970	98369	0	25	final	377	420	0	exhausted
+Dup3	336931	107922	12354	20	last-progress	421	420	124	wall-timeout

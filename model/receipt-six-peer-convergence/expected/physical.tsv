@@ -1,0 +1,15 @@
+placement	peer	common_objects	receipt_objects	total_repository_objects
+local-only	A	15	0	15
+local-only	B	15	0	15
+local-only	C	15	0	15
+local-only	D	15	0	15
+local-only	E	15	0	15
+local-only	F	15	0	15
+synchronized	A	15	49	64
+synchronized	B	15	49	64
+synchronized	C	15	49	64
+synchronized	D	15	49	64
+synchronized	E	15	49	64
+synchronized	F	15	49	64
+
+

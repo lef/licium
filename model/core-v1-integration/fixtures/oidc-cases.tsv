@@ -1,0 +1,7 @@
+case_id	login	proof	account	entity	expected_subject	injected_subject	client	token_audience	expected_audience	sent_state	expected_state	token_nonce	expected_nonce	mutation	expected_marker	postcondition
+valid	lef	proof-valid	account-lef	entity-lef	subject-lef	-	client-core-v1	client-core-v1	client-core-v1	state-valid	state-valid	nonce-valid	nonce-valid	none	OIDC_CORE_V1_ACCEPTED	token-and-claims-present
+invalid-proof	lef	proof-invalid	account-lef	entity-lef	subject-lef	-	client-core-v1	client-core-v1	client-core-v1	state-valid	state-valid	nonce-valid	nonce-valid	proof	OIDC_PROOF_REJECTED	no-token-issued
+wrong-state	lef	proof-valid	account-lef	entity-lef	subject-lef	-	client-core-v1	client-core-v1	client-core-v1	state-valid	state-wrong	nonce-valid	nonce-valid	state	OIDC_STATE_REJECTED	no-token-exchange-no-projection
+wrong-nonce	lef	proof-valid	account-lef	entity-lef	subject-lef	-	client-core-v1	client-core-v1	client-core-v1	state-valid	state-valid	nonce-valid	nonce-wrong	nonce	OIDC_NONCE_REJECTED	token-response-unaccepted-no-userinfo-no-core-projection
+wrong-audience	lef	proof-valid	account-lef	entity-lef	subject-lef	-	client-core-v1	client-core-v1	client-wrong	state-valid	state-valid	nonce-valid	nonce-valid	audience	OIDC_AUDIENCE_REJECTED	token-response-unaccepted-no-userinfo-no-core-projection
+subject-substitution	lef	proof-valid	account-lef	entity-lef	subject-lef	subject-mallory	client-core-v1	client-core-v1	client-core-v1	state-valid	state-valid	nonce-valid	nonce-valid	subject	OIDC_SUBJECT_REJECTED	no-accepted-mapping-no-userinfo-no-core-projection

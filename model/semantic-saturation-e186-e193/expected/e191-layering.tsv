@@ -1,0 +1,4 @@
+case_id	repository_state_imported	local_head_changed	cached_result_reused	local_evaluation	copied_foreign_result	status
+D01	1	1	1	0	0	DISTRIBUTED_STATE_ACCEPTED
+D02	0	0	0	1	0	FEDERATED_EVIDENCE_REEVALUATED
+D03	0	0	0	0	0	FOREIGN_ROOT_NOT_AUTHORITY_STATE

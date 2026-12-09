@@ -1,0 +1,6 @@
+case_id	outcome	status	selected_authority_decision_ref	selected_semantics_object_ref	actual_manifest_mutation	actual_manifest_byte_identity
+VC01	rejected	HUMAN_VERSION_DECISION_REQUIRED	-	-	0	byte-identical
+VC02	eligible	SYNTHETIC_EXACT_VERSION_OBJECT_ELIGIBLE	AUTH01	semantics-001-a	0	byte-identical
+VC03	eligible	SYNTHETIC_EXACT_VERSION_OBJECT_ELIGIBLE	AUTH02	semantics-002-a	0	byte-identical
+VC04	rejected	SYNTHETIC_VERSION_OBJECT_DECISION_REQUIRED	-	-	0	byte-identical
+VC05	rejected	FROZEN_VERSION_BINDING_MISMATCH	AUTH03	-	0	byte-identical

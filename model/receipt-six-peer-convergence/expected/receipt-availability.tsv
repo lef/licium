@@ -1,0 +1,14 @@
+placement	peer	occurrences	rows
+local-only	A	2	8
+local-only	B	5	21
+local-only	C	0	0
+local-only	D	2	8
+local-only	E	3	12
+local-only	F	0	0
+synchronized	A	12	49
+synchronized	B	12	49
+synchronized	C	12	49
+synchronized	D	12	49
+synchronized	E	12	49
+synchronized	F	12	49
+

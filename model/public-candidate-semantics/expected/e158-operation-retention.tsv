@@ -1,0 +1,9 @@
+operation_id	classification	positive_case	deletion_observation	decision
+composition	primitive	d-agent	delegated-relation-missing	retain
+emit_diagnostic	result-envelope	ctx-missing	no-semantic-observation-lost	do-not-retain-as-primitive
+positive_fixed_point	primitive	d-chain-two-hop	two-hop-relation-missing	retain
+projection	primitive	ctx-employee	selected-value-missing	retain
+selection	primitive	ctx-father	non-selected-value-included	retain
+set_union	primitive	heads-before-merge	offline-head-missing	retain
+stratified_difference	primitive	d-retracted	retracted-delegation-included	retain
+typed_predicate	primitive	d-expired	expired-delegation-included	retain

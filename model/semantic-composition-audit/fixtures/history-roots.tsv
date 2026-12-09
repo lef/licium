@@ -1,0 +1,12 @@
+history_id	root_ref	parent_ref
+direct	root-direct	root-a
+direct	root-direct	root-b
+direct	root-direct	root-c
+left-nested	root-left-final	root-left-intermediate
+left-nested	root-left-final	root-c
+left-nested	root-left-intermediate	root-a
+left-nested	root-left-intermediate	root-b
+right-nested	root-right-final	root-a
+right-nested	root-right-final	root-right-intermediate
+right-nested	root-right-intermediate	root-b
+right-nested	root-right-intermediate	root-c

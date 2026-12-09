@@ -1,0 +1,1 @@
+timeout --kill-after=5s 120s $HOME/.cache/tlaps-1.6.0-pre-aarch64-linux-gnu/tlapm/bin/tlapm --strict --threads 1 --nofp --timing --cache-dir .tlacache P4Agreement.tla

@@ -1,0 +1,8 @@
+case_id	association	transition	observation	root
+accepted-left	assoc-language-ja	transition-left	observation-left	root-left
+accepted-merge	assoc-language-merge	transition-merge	observation-merge	root-merge
+accepted-right	assoc-language-en	transition-right	observation-right	root-right
+duplicate	-	-	-	-
+fail-before-ingest	-	-	-	-
+incomplete	-	-	-	-
+stale	-	-	-	-

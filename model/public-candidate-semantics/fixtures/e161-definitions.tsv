@@ -1,0 +1,5 @@
+definition_ref	schema_revision	semantics_ref	validator_revision	understood	output_shape	required_capabilities
+definition-unknown	v3	semantics-001-a	validator-v1	0	identity-v1	selection,projection
+definition-unknown	v3	semantics-001-a	validator-v3	1	identity-v3	selection,projection,composition
+definition-v1	v1	semantics-001-a	validator-v1	1	identity-v1	selection,projection
+definition-v2	v2	semantics-001-a	validator-v2	1	identity-v2	selection,projection,composition

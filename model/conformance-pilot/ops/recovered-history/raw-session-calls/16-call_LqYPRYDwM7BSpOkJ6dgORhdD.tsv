@@ -1,0 +1,7 @@
+timestamp	2026-09-12T17:47:07.111Z
+tool_id	ctc_0552aa09831275d0016aa5901738bc87d085130804a30fe40a
+call_id	call_LqYPRYDwM7BSpOkJ6dgORhdD
+input_bytes	775
+input_payload_begin
+const patch = "*** Begin Patch\\n*** Update File: $HOME/repos/licium-private/model/conformance-pilot/tests/shellspec/pilot_spec.sh\\n@@\\n-  mkdir -p \\"$RUN_DIR/controls/checked-echo/input\\"\\n+  mkdir -p \\"$RUN_DIR/controls/checked-echo/input\\" \\"$RUN_DIR/controls/checked-echo/original\\" || return 1\\n   cp \\"$RUN_DIR/primary/flatfile-F.actual.tsv\\" \\"$RUN_DIR/controls/checked-echo/input/F.actual.tsv\\"\\n   cp \\"$RUN_DIR/primary/flatfile-F.actual.tsv\\" \\"$RUN_DIR/controls/checked-echo/input/F.echo.tsv\\"\\n+  cp \\"$RUN_DIR/primary/flatfile-F.actual.tsv\\" \\"$RUN_DIR/controls/checked-echo/original/F.actual.tsv\\"\\n+  cp \\"$RUN_DIR/primary/flatfile-F.actual.tsv\\" \\"$RUN_DIR/controls/checked-echo/original/F.echo.tsv\\"\\n*** End Patch";\ntext(await tools.apply_patch(patch));\n
+input_payload_end

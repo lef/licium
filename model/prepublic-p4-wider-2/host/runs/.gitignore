@@ -1,0 +1,3 @@
+# The guarded worker uses disk scratch. Do not ingest its changing TLC queue.
+# Do not ignore the scratch directory itself, JVM crash diagnostics or run receipts.
+/*/*/.scratch-*/states/

@@ -1,0 +1,5 @@
+case_id	persist_result	apply_effect	observation_store_ok
+OB00	0	0	1
+OB01	1	0	1
+OB02	1	1	1
+OB03	1	1	0

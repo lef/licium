@@ -1,0 +1,7 @@
+relation	left	right	value
+credential	lef	proof-valid	accepted
+credential	lef	proof-invalid	rejected
+account	lef	account-lef	credential-bound
+entity	account-lef	entity-lef	mapped
+subject	account-lef	subject-lef	expected
+subject	account-mallory	subject-mallory	injected-substitute

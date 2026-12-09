@@ -1,0 +1,8 @@
+object_role	object_ref	required
+context	ctx-soc	1
+definition	definition-v1	1
+evidence	evidence-m2m	1
+evidence	evidence-oidc	1
+receipt	receipt-v1	1
+root	root-merge	1
+semantics	semantics-001-a	1

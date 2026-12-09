@@ -1,0 +1,4 @@
+phase	publisher_id	head_ref	parent_refs	accepted_publication
+after-merge	publisher-merge	root-merge	root-left,root-right	1
+before-merge	publisher-left	root-left	root-base	1
+before-merge	publisher-right	root-right	root-base	1

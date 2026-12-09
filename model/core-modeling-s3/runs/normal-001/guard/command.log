@@ -1,0 +1,12 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Warning: Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 0 and seed -3821544425005570645 with 1 worker on 1 cores with 92MB heap and 64MB offheap memory [pid: 251312] (Linux 6.18.33.2-microsoft-standard-WSL2 aarch64, Eclipse Adoptium 17.0.20.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file $HOME/repos/licium-private/model/core-modeling-s3/CheckUse.tla
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 32744 bytes. Error detail: ChunkPool::allocate
+# An error report file with more information is saved as:
+# $HOME/repos/licium-private/model/core-modeling-s3/hs_err_pid251312.log
+#
+# Can't open file to dump replay data. Error: Not enough space

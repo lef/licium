@@ -1,0 +1,9 @@
+graph_id	relation	left	right	value_type
+root-a	parent	alice	bob	entity
+root-a	parent	bob	carol	entity
+root-a	allow	alice	console	resource
+root-a	role	alice	engineer	text
+root-b	deny	alice	console	resource
+root-b	role	bob	reviewer	text
+root-b	typed	alice	42	integer
+root-b	typed	bob	not-an-integer	text

@@ -1,0 +1,5 @@
+explicit-result	state-result-observation	0-1-0
+inline-evaluate	state-result-observation	0-0-0
+repository-evaluate	state-result-observation	0-0-0
+repository-source-ingest	source-result-observation	positive-0-0
+transient-evaluate	state-result-observation	0-0-0

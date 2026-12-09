@@ -1,0 +1,2 @@
+configuration	mutant-latest
+expected_invariant	PinnedInput

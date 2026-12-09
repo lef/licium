@@ -1,0 +1,804 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 32744 bytes. Error detail: ChunkPool::allocate
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (arena.cpp:79), pid=251312, tid=251324
+#
+# JRE version: OpenJDK Runtime Environment Temurin-17.0.20.1+1 (17.0.20.1+1) (build 17.0.20.1+1)
+# Java VM: OpenJDK 64-Bit Server VM Temurin-17.0.20.1+1 (17.0.20.1+1, mixed mode, tiered, serial gc, linux-aarch64)
+# No core dump will be written. Core dumps have been disabled. To enable core dumping, try "ulimit -c unlimited" before starting Java again
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Xms16m -Xmx96m -Xss256k -XX:+UseSerialGC -XX:ReservedCodeCacheSize=32m -XX:MaxMetaspaceSize=64m -XX:-UseCompressedOops -XX:-UseCompressedClassPointers -XX:ActiveProcessorCount=1 -XX:+ExitOnOutOfMemoryError -Djava.io.tmpdir=$HOME/repos/licium-private/model/core-modeling-s3/runs/normal-001/guard/tmp tlc2.TLC -workers 1 -fp 0 -fpmem 0.1 -metadir $HOME/repos/licium-private/model/core-modeling-s3/runs/normal-001/guard/tmp/states -config normal.cfg CheckUse.tla
+
+Host: AArch64, 8 cores, 7G, Ubuntu 26.04 LTS
+Time: Tue Sep  8 14:13:46 2026 UTC elapsed time: 0.644538 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000f01998202680):  JavaThread "C1 CompilerThread0" daemon [_thread_in_native, id=251324, stack(0x0000f0199ccf6000,0x0000f0199cef4000)]
+
+
+Current CompileTask:
+C1:644  829   !   3      
+[error occurred during error reporting (printing current compile task), id 0xe0000001, Out of Memory Error (src/hotspot/share/memory/arena.cpp:79)]
+
+Stack: [0x0000f0199ccf6000,0x0000f0199cef4000],  sp=0x0000f0199cef02e0,  free space=2024k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [libjvm.so+0xe037a0]
+V  [libjvm.so+0xe04374]
+V  [libjvm.so+0x5ce974]
+V  [libjvm.so+0x3f407c]
+V  [libjvm.so+0x3f3a84]
+V  [libjvm.so+0xd303b8]
+V  [libjvm.so+0xaf6518]
+V  [libjvm.so+0x5a61d8]
+V  [libjvm.so+0xe010e4]
+V  [libjvm.so+0xe037a0]
+V  [libjvm.so+0xe04374]
+V  [libjvm.so+0x5ce974]
+V  [libjvm.so+0x3f407c]
+V  [libjvm.so+0x3f3a84]
+V  [libjvm.so+0x4779e0]
+V  [libjvm.so+0x40b828]
+V  [libjvm.so+0x49bbf8]
+V  [libjvm.so+0x49bd90]
+V  [libjvm.so+0x48ca30]
+V  [libjvm.so+0x470b7c]
+V  [libjvm.so+0x44a61c]
+V  [libjvm.so+0x44b6ec]
+V  [libjvm.so+0x44b9b0]
+V  [libjvm.so+0x44bd28]
+V  [libjvm.so+0x44c844]
+V  [libjvm.so+0x5a3174]
+V  [libjvm.so+0x5a3bfc]
+V  [libjvm.so+0xd8b6a0]
+V  [libjvm.so+0xd9069c]
+V  [libjvm.so+0xb68dfc]
+C  [libc.so.6+0x8c288]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x0000f0199c1d8010, length=11, elements={
+0x0000f01998029150, 0x0000f019981d3820, 0x0000f019981d4e30, 0x0000f019981faf10,
+0x0000f019981fc320, 0x0000f019981ff830, 0x0000f01998201160, 0x0000f01998202680,
+0x0000f01998203ae0, 0x0000f01998299f40, 0x0000f019982a87a0
+}
+
+Java Threads: ( => current thread )
+  0x0000f01998029150 JavaThread "main" [_thread_in_Java, id=251316, stack(0x0000f0199f5a0000,0x0000f0199f5e0000)]
+  0x0000f019981d3820 JavaThread "Reference Handler" daemon [_thread_blocked, id=251318, stack(0x0000f0199f43e000,0x0000f0199f47e000)]
+  0x0000f019981d4e30 JavaThread "Finalizer" daemon [_thread_blocked, id=251319, stack(0x0000f0199d1b2000,0x0000f0199d1f2000)]
+  0x0000f019981faf10 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=251320, stack(0x0000f0199d172000,0x0000f0199d1b2000)]
+  0x0000f019981fc320 JavaThread "Service Thread" daemon [_thread_blocked, id=251321, stack(0x0000f0199d132000,0x0000f0199d172000)]
+  0x0000f019981ff830 JavaThread "Monitor Deflation Thread" daemon [_thread_blocked, id=251322, stack(0x0000f0199d0f2000,0x0000f0199d132000)]
+  0x0000f01998201160 JavaThread "C2 CompilerThread0" daemon [_thread_blocked, id=251323, stack(0x0000f0199cef4000,0x0000f0199d0f2000)]
+=>0x0000f01998202680 JavaThread "C1 CompilerThread0" daemon [_thread_in_native, id=251324, stack(0x0000f0199ccf6000,0x0000f0199cef4000)]
+  0x0000f01998203ae0 JavaThread "Sweeper thread" daemon [_thread_blocked, id=251325, stack(0x0000f0199ccb6000,0x0000f0199ccf6000)]
+  0x0000f01998299f40 JavaThread "Notification Thread" daemon [_thread_blocked, id=251326, stack(0x0000f0199cc0c000,0x0000f0199cc4c000)]
+  0x0000f019982a87a0 JavaThread "Common-Cleaner" daemon [_thread_blocked, id=251328, stack(0x0000f0199c9ac000,0x0000f0199c9ec000)]
+
+Other Threads:
+  0x0000f019981c3ec0 VMThread "VM Thread" [stack: 0x0000f0199d202000,0x0000f0199d400000] [id=251317]
+  0x0000f0199829b880 WatcherThread [stack: 0x0000f0199ca09000,0x0000f0199cc07000] [id=251327]
+
+Threads with active compile tasks:
+C1 CompilerThread0  646  829   !   3      
+[error occurred during error reporting (printing all threads), id 0xe0000001, Out of Memory Error (src/hotspot/share/memory/arena.cpp:79)]
+
+VM state: not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+GC Precious Log:
+ CPUs: 8 total, 1 available
+ Memory: 7924M
+ Large Page Support: Disabled
+ NUMA Support: Disabled
+ Compressed Oops: Disabled
+ Heap Min Capacity: 16M
+ Heap Initial Capacity: 16M
+ Heap Max Capacity: 96M
+ Pre-touch: Disabled
+
+Heap:
+ def new generation   total 4928K, used 2928K [0x0000f0198ce00000, 0x0000f0198d350000, 0x0000f0198ee00000)
+  eden space 4416K,  54% used [0x0000f0198ce00000, 0x0000f0198d05c3b0, 0x0000f0198d250000)
+  from space 512K,  99% used [0x0000f0198d2d0000, 0x0000f0198d34fff8, 0x0000f0198d350000)
+  to   space 512K,   0% used [0x0000f0198d250000, 0x0000f0198d250000, 0x0000f0198d2d0000)
+ tenured generation   total 10944K, used 2966K [0x0000f0198ee00000, 0x0000f0198f8b0000, 0x0000f01992e00000)
+   the space 10944K,  27% used [0x0000f0198ee00000, 0x0000f0198f0e5a48, 0x0000f0198f0e5c00, 0x0000f0198f8b0000)
+ Metaspace       used 11532K, committed 11648K, reserved 65536K
+
+Card table byte_map: [0x0000f0199f49f000,0x0000f0199f4d0000] _byte_map_base: 0x0000efa192838000
+
+Polling page: 0x0000f019a0c91000
+
+Metaspace:
+
+Usage:
+   11.26 MB used.
+
+Virtual space:
+     64.00 MB reserved,      11.38 MB ( 18%) committed,  1 nodes.
+
+Chunk freelists:
+3.86 MB
+
+MaxMetaspaceSize: 64.00 MB
+No class space
+Initial GC threshold: 21.00 MB
+Current GC threshold: 21.00 MB
+CDS: off
+MetaspaceReclaimPolicy: balanced
+ - commit_granule_bytes: 65536.
+ - commit_granule_words: 8192.
+ - virtual_space_node_default_size: 8388608.
+ - enlarge_chunks_in_place: 1.
+ - new_chunks_are_fully_committed: 0.
+ - uncommit_free_chunks: 1.
+ - use_allocation_guard: 0.
+ - handle_deallocations: 1.
+
+
+Internal statistics:
+
+num_allocs_failed_limit: 0.
+num_arena_births: 38.
+num_arena_deaths: 0.
+num_vsnodes_births: 1.
+num_vsnodes_deaths: 0.
+num_space_committed: 182.
+num_space_uncommitted: 0.
+num_chunks_returned_to_freelist: 0.
+num_chunks_taken_from_freelist: 147.
+num_chunk_merges: 0.
+num_chunk_splits: 105.
+num_chunks_enlarged: 79.
+num_inconsistent_stats: 0.
+
+CodeCache: size=32768Kb used=2606Kb max_used=2619Kb free=30161Kb
+ bounds [0x0000f0199d400000, 0x0000f0199d6a0000, 0x0000f0199f400000]
+ total_blobs=1273 nmethods=826 adapters=366
+ compilation: enabled
+              stopped_count=0, restarted_count=0
+ full_count=0
+
+Compilation events (20 events):
+Event: 0.611 Thread 0x0000f01998202680 nmethod 816 0x0000f0199d681510 code [0x0000f0199d6816c0, 0x0000f0199d6818d8]
+Event: 0.613 Thread 0x0000f01998202680  817       3       java.util.zip.ZipUtils::CENSIZ (9 bytes)
+Event: 0.613 Thread 0x0000f01998202680 nmethod 817 0x0000f0199d681a10 code [0x0000f0199d681bc0, 0x0000f0199d681e98]
+Event: 0.613 Thread 0x0000f01998202680  818   !   3       java.util.jar.JarFile::checkForSpecialAttributes (163 bytes)
+Event: 0.616 Thread 0x0000f01998202680 nmethod 818 0x0000f0199d682010 code [0x0000f0199d6823c0, 0x0000f0199d6834d8]
+Event: 0.616 Thread 0x0000f01998202680  823       3       java.util.WeakHashMap::remove (131 bytes)
+Event: 0.617 Thread 0x0000f01998202680 nmethod 823 0x0000f0199d683d90 code [0x0000f0199d684000, 0x0000f0199d684a98]
+Event: 0.618 Thread 0x0000f01998202680  820   !   3       java.util.concurrent.ConcurrentHashMap::computeIfAbsent (578 bytes)
+Event: 0.619 Thread 0x0000f01998201160  827       4       java.lang.String::<init> (14 bytes)
+Event: 0.620 Thread 0x0000f01998202680 nmethod 820 0x0000f0199d684f10 code [0x0000f0199d6853c0, 0x0000f0199d687298]
+Event: 0.620 Thread 0x0000f01998202680  826       3       tla2sany.configuration.ConfigurationTokenManager::jjCheckNAdd (34 bytes)
+Event: 0.620 Thread 0x0000f01998202680 nmethod 826 0x0000f0199d688310 code [0x0000f0199d6884c0, 0x0000f0199d688698]
+Event: 0.620 Thread 0x0000f01998202680  824       3       tla2sany.configuration.ASCII_CharStream::readChar (89 bytes)
+Event: 0.621 Thread 0x0000f01998202680 nmethod 824 0x0000f0199d688790 code [0x0000f0199d688980, 0x0000f0199d688c98]
+Event: 0.621 Thread 0x0000f01998202680  829   !   3       tla2sany.configuration.ConfigurationTokenManager::jjMoveNfa_0 (5928 bytes)
+Event: 0.622 Thread 0x0000f01998201160 nmethod 827 0x0000f0199d68c790 code [0x0000f0199d68c940, 0x0000f0199d68cc10]
+Event: 0.622 Thread 0x0000f01998201160  830       4       java.lang.String::<init> (74 bytes)
+Event: 0.624 Thread 0x0000f01998201160 nmethod 830 0x0000f0199d689b90 code [0x0000f0199d689d40, 0x0000f0199d689f90]
+Event: 0.630 Thread 0x0000f01998201160  842       4       tla2sany.configuration.ASCII_CharStream::readChar (89 bytes)
+Event: 0.636 Thread 0x0000f01998201160 nmethod 842 0x0000f0199d688e10 code [0x0000f0199d689000, 0x0000f0199d689330]
+
+GC Heap History (6 events):
+Event: 0.267 GC heap before
+{Heap before GC invocations=0 (full 0):
+ def new generation   total 4928K, used 4416K [0x0000f0198ce00000, 0x0000f0198d350000, 0x0000f0198ee00000)
+  eden space 4416K, 100% used [0x0000f0198ce00000, 0x0000f0198d250000, 0x0000f0198d250000)
+  from space 512K,   0% used [0x0000f0198d250000, 0x0000f0198d250000, 0x0000f0198d2d0000)
+  to   space 512K,   0% used [0x0000f0198d2d0000, 0x0000f0198d2d0000, 0x0000f0198d350000)
+ tenured generation   total 10944K, used 0K [0x0000f0198ee00000, 0x0000f0198f8b0000, 0x0000f01992e00000)
+   the space 10944K,   0% used [0x0000f0198ee00000, 0x0000f0198ee00000, 0x0000f0198ee00200, 0x0000f0198f8b0000)
+ Metaspace       used 7200K, committed 7296K, reserved 65536K
+}
+Event: 0.272 GC heap after
+{Heap after GC invocations=1 (full 0):
+ def new generation   total 4928K, used 511K [0x0000f0198ce00000, 0x0000f0198d350000, 0x0000f0198ee00000)
+  eden space 4416K,   0% used [0x0000f0198ce00000, 0x0000f0198ce00000, 0x0000f0198d250000)
+  from space 512K,  99% used [0x0000f0198d2d0000, 0x0000f0198d34fff8, 0x0000f0198d350000)
+  to   space 512K,   0% used [0x0000f0198d250000, 0x0000f0198d250000, 0x0000f0198d2d0000)
+ tenured generation   total 10944K, used 1727K [0x0000f0198ee00000, 0x0000f0198f8b0000, 0x0000f01992e00000)
+   the space 10944K,  15% used [0x0000f0198ee00000, 0x0000f0198efaffc8, 0x0000f0198efb0000, 0x0000f0198f8b0000)
+ Metaspace       used 7200K, committed 7296K, reserved 65536K
+}
+Event: 0.398 GC heap before
+{Heap before GC invocations=1 (full 0):
+ def new generation   total 4928K, used 4927K [0x0000f0198ce00000, 0x0000f0198d350000, 0x0000f0198ee00000)
+  eden space 4416K, 100% used [0x0000f0198ce00000, 0x0000f0198d250000, 0x0000f0198d250000)
+  from space 512K,  99% used [0x0000f0198d2d0000, 0x0000f0198d34fff8, 0x0000f0198d350000)
+  to   space 512K,   0% used [0x0000f0198d250000, 0x0000f0198d250000, 0x0000f0198d2d0000)
+ tenured generation   total 10944K, used 1727K [0x0000f0198ee00000, 0x0000f0198f8b0000, 0x0000f01992e00000)
+   the space 10944K,  15% used [0x0000f0198ee00000, 0x0000f0198efaffc8, 0x0000f0198efb0000, 0x0000f0198f8b0000)
+ Metaspace       used 8186K, committed 8320K, reserved 65536K
+}
+Event: 0.403 GC heap after
+{Heap after GC invocations=2 (full 0):
+ def new generation   total 4928K, used 512K [0x0000f0198ce00000, 0x0000f0198d350000, 0x0000f0198ee00000)
+  eden space 4416K,   0% used [0x0000f0198ce00000, 0x0000f0198ce00000, 0x0000f0198d250000)
+  from space 512K, 100% used [0x0000f0198d250000, 0x0000f0198d2d0000, 0x0000f0198d2d0000)
+  to   space 512K,   0% used [0x0000f0198d2d0000, 0x0000f0198d2d0000, 0x0000f0198d350000)
+ tenured generation   total 10944K, used 2449K [0x0000f0198ee00000, 0x0000f0198f8b0000, 0x0000f01992e00000)
+   the space 10944K,  22% used [0x0000f0198ee00000, 0x0000f0198f0644d8, 0x0000f0198f064600, 0x0000f0198f8b0000)
+ Metaspace       used 8186K, committed 8320K, reserved 65536K
+}
+Event: 0.572 GC heap before
+{Heap before GC invocations=2 (full 0):
+ def new generation   total 4928K, used 4928K [0x0000f0198ce00000, 0x0000f0198d350000, 0x0000f0198ee00000)
+  eden space 4416K, 100% used [0x0000f0198ce00000, 0x0000f0198d250000, 0x0000f0198d250000)
+  from space 512K, 100% used [0x0000f0198d250000, 0x0000f0198d2d0000, 0x0000f0198d2d0000)
+  to   space 512K,   0% used [0x0000f0198d2d0000, 0x0000f0198d2d0000, 0x0000f0198d350000)
+ tenured generation   total 10944K, used 2449K [0x0000f0198ee00000, 0x0000f0198f8b0000, 0x0000f01992e00000)
+   the space 10944K,  22% used [0x0000f0198ee00000, 0x0000f0198f0644d8, 0x0000f0198f064600, 0x0000f0198f8b0000)
+ Metaspace       used 10475K, committed 10560K, reserved 65536K
+}
+Event: 0.576 GC heap after
+{Heap after GC invocations=3 (full 0):
+ def new generation   total 4928K, used 511K [0x0000f0198ce00000, 0x0000f0198d350000, 0x0000f0198ee00000)
+  eden space 4416K,   0% used [0x0000f0198ce00000, 0x0000f0198ce00000, 0x0000f0198d250000)
+  from space 512K,  99% used [0x0000f0198d2d0000, 0x0000f0198d34fff8, 0x0000f0198d350000)
+  to   space 512K,   0% used [0x0000f0198d250000, 0x0000f0198d250000, 0x0000f0198d2d0000)
+ tenured generation   total 10944K, used 2966K [0x0000f0198ee00000, 0x0000f0198f8b0000, 0x0000f01992e00000)
+   the space 10944K,  27% used [0x0000f0198ee00000, 0x0000f0198f0e5a48, 0x0000f0198f0e5c00, 0x0000f0198f8b0000)
+ Metaspace       used 10475K, committed 10560K, reserved 65536K
+}
+
+Dll operation events (6 events):
+Event: 0.002 Loaded shared library $HOME/.cache/licium-tlc-s3/jre/lib/libjava.so
+Event: 0.078 Loaded shared library $HOME/.cache/licium-tlc-s3/jre/lib/libnio.so
+Event: 0.087 Loaded shared library $HOME/.cache/licium-tlc-s3/jre/lib/libzip.so
+Event: 0.162 Loaded shared library $HOME/.cache/licium-tlc-s3/jre/lib/libjimage.so
+Event: 0.445 Loaded shared library $HOME/.cache/licium-tlc-s3/jre/lib/libmanagement.so
+Event: 0.447 Loaded shared library $HOME/.cache/licium-tlc-s3/jre/lib/libmanagement_ext.so
+
+Deoptimization events (4 events):
+Event: 0.493 Thread 0x0000f01998029150 Uncommon trap: trap_request=0xffffff45 fr.pc=0x0000f0199d5e8fa4 relative=0x00000000000000a4
+Event: 0.493 Thread 0x0000f01998029150 Uncommon trap: reason=unstable_if action=reinterpret pc=0x0000f0199d5e8fa4 method=java.util.ArrayDeque.pollFirst()Ljava/lang/Object; @ 17 c2
+Event: 0.493 Thread 0x0000f01998029150 DEOPT PACKING pc=0x0000f0199d5e8fa4 sp=0x0000f0199f5ddd90
+Event: 0.493 Thread 0x0000f01998029150 DEOPT UNPACKING pc=0x0000f0199d44791c sp=0x0000f0199f5ddd20 mode 2
+
+Classes loaded (20 events):
+Event: 0.610 Loading class java/io/StringReader done
+Event: 0.611 Loading class java/util/Vector
+Event: 0.612 Loading class java/util/Vector done
+Event: 0.622 Loading class org/w3c/dom/Node
+Event: 0.622 Loading class org/w3c/dom/Node done
+Event: 0.637 Loading class java/util/Hashtable$Enumerator
+Event: 0.637 Loading class java/util/Hashtable$Enumerator done
+Event: 0.639 Loading class java/util/Formatter
+Event: 0.639 Loading class java/util/Formatter done
+Event: 0.639 Loading class java/util/regex/CharPredicates
+Event: 0.640 Loading class java/util/regex/CharPredicates done
+Event: 0.640 Loading class java/util/regex/Pattern$First
+Event: 0.640 Loading class java/util/regex/Pattern$First done
+Event: 0.640 Loading class java/util/regex/Pattern$Start
+Event: 0.640 Loading class java/util/regex/Pattern$Start done
+Event: 0.640 Loading class java/util/regex/Pattern$TreeInfo
+Event: 0.640 Loading class java/util/regex/Pattern$TreeInfo done
+Event: 0.641 Loading class java/util/Formatter$Conversion
+Event: 0.641 Loading class java/util/Formatter$Conversion done
+Event: 0.641 Loading class java/util/Formatter$FormatSpecifier
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (9 events):
+Event: 0.256 Thread 0x0000f01998029150 Exception <a 'java/lang/NoSuchMethodError'{0x0000f0198d231f08}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeStaticInit(java.lang.Object, java.lang.Object, java.lang.Object)'> (0x0000f0198d231f08) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 0.294 Thread 0x0000f01998029150 Exception <a 'java/lang/NoSuchMethodError'{0x0000f0198ce526f0}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.newInvokeSpecial(java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object)'> (0x0000f0198ce526f0) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 0.311 Thread 0x0000f01998029150 Exception <a 'java/lang/NoSuchMethodError'{0x0000f0198ceca7f8}: 'void java.lang.invoke.DirectMethodHandle$Holder.invokeStatic(java.lang.Object, java.lang.Object)'> (0x0000f0198ceca7f8) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 0.438 Thread 0x0000f01998029150 Exception <a 'java/lang/ClassNotFoundException'{0x0000f0198ceddb68}: jdk/jfr/internal/handlers/EventHandler1300_1788876826735-251312> (0x0000f0198ceddb68) 
+thrown [src/hotspot/share/classfile/systemDictionary.cpp, line 257]
+Event: 0.444 Thread 0x0000f01998029150 Exception <a 'java/lang/NoSuchMethodError'{0x0000f0198cef7960}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeStaticInit(java.lang.Object)'> (0x0000f0198cef7960) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 0.482 Thread 0x0000f01998029150 Exception <a 'java/lang/NoSuchMethodError'{0x0000f0198cf88230}: 'int java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(java.lang.Object, java.lang.Object, java.lang.Object)'> (0x0000f0198cf88230) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 0.523 Thread 0x0000f01998029150 Exception <a 'java/lang/NoSuchMethodError'{0x0000f0198d067c30}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.invokeStaticInit(java.lang.Object, java.lang.Object, long, java.lang.Object)'> (0x0000f0198d067c30) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 0.524 Thread 0x0000f01998029150 Exception <a 'java/lang/NoSuchMethodError'{0x0000f0198d0700a0}: 'java.lang.Object java.lang.invoke.DirectMethodHandle$Holder.newInvokeSpecial(java.lang.Object, java.lang.Object, long)'> (0x0000f0198d0700a0) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+Event: 0.524 Thread 0x0000f01998029150 Exception <a 'java/lang/NoSuchMethodError'{0x0000f0198d074ea8}: 'java.lang.Object java.lang.invoke.Invokers$Holder.linkToTargetMethod(java.lang.Object, long, java.lang.Object)'> (0x0000f0198d074ea8) 
+thrown [src/hotspot/share/interpreter/linkResolver.cpp, line 758]
+
+VM Operations (14 events):
+Event: 0.090 Executing VM operation: HandshakeAllThreads
+Event: 0.090 Executing VM operation: HandshakeAllThreads done
+Event: 0.110 Executing VM operation: HandshakeAllThreads
+Event: 0.110 Executing VM operation: HandshakeAllThreads done
+Event: 0.267 Executing VM operation: GenCollectForAllocation
+Event: 0.272 Executing VM operation: GenCollectForAllocation done
+Event: 0.398 Executing VM operation: GenCollectForAllocation
+Event: 0.403 Executing VM operation: GenCollectForAllocation done
+Event: 0.498 Executing VM operation: HandshakeAllThreads
+Event: 0.498 Executing VM operation: HandshakeAllThreads done
+Event: 0.572 Executing VM operation: GenCollectForAllocation
+Event: 0.576 Executing VM operation: GenCollectForAllocation done
+Event: 0.625 Executing VM operation: HandshakeAllThreads
+Event: 0.625 Executing VM operation: HandshakeAllThreads done
+
+Memory protections (12 events):
+Event: 0.002 Protecting memory [0x0000f0199f5a0000,0x0000f0199f5a4000] with protection modes 0
+Event: 0.024 Protecting memory [0x0000f0199f43e000,0x0000f0199f442000] with protection modes 0
+Event: 0.025 Protecting memory [0x0000f0199d1b2000,0x0000f0199d1b6000] with protection modes 0
+Event: 0.037 Protecting memory [0x0000f0199d172000,0x0000f0199d176000] with protection modes 0
+Event: 0.039 Protecting memory [0x0000f0199d132000,0x0000f0199d136000] with protection modes 0
+Event: 0.039 Protecting memory [0x0000f0199d0f2000,0x0000f0199d0f6000] with protection modes 0
+Event: 0.040 Protecting memory [0x0000f0199cef4000,0x0000f0199cef8000] with protection modes 0
+Event: 0.041 Protecting memory [0x0000f0199ccf6000,0x0000f0199ccfa000] with protection modes 0
+Event: 0.041 Protecting memory [0x0000f0199ccb6000,0x0000f0199ccba000] with protection modes 0
+Event: 0.069 Protecting memory [0x0000f0199cc0c000,0x0000f0199cc10000] with protection modes 0
+Event: 0.075 Protecting memory [0x0000f0199c9ac000,0x0000f0199c9b0000] with protection modes 0
+Event: 0.538 Protecting memory [0x0000f0199c1e0000,0x0000f0199c1e4000] with protection modes 0
+
+Nmethod flushes (0 events):
+No events
+
+Events (13 events):
+Event: 0.015 Thread 0x0000f01998029150 Thread added: 0x0000f01998029150
+Event: 0.024 Thread 0x0000f01998029150 Thread added: 0x0000f019981d3820
+Event: 0.025 Thread 0x0000f01998029150 Thread added: 0x0000f019981d4e30
+Event: 0.037 Thread 0x0000f01998029150 Thread added: 0x0000f019981faf10
+Event: 0.039 Thread 0x0000f01998029150 Thread added: 0x0000f019981fc320
+Event: 0.039 Thread 0x0000f01998029150 Thread added: 0x0000f019981ff830
+Event: 0.040 Thread 0x0000f01998029150 Thread added: 0x0000f01998201160
+Event: 0.040 Thread 0x0000f01998029150 Thread added: 0x0000f01998202680
+Event: 0.041 Thread 0x0000f01998029150 Thread added: 0x0000f01998203ae0
+Event: 0.069 Thread 0x0000f01998029150 Thread added: 0x0000f01998299f40
+Event: 0.075 Thread 0x0000f01998029150 Thread added: 0x0000f019982a87a0
+Event: 0.538 Thread 0x0000f01998029150 Thread added: 0x0000f019984a95e0
+Event: 0.539 Thread 0x0000f019984a95e0 Thread exited: 0x0000f019984a95e0
+
+
+Dynamic libraries:
+b7d99de30000-b7d99de32000 r-xp 00000000 08:30 566449                     $HOME/.cache/licium-tlc-s3/jre/bin/java
+b7d99de4f000-b7d99de50000 r--p 0000f000 08:30 566449                     $HOME/.cache/licium-tlc-s3/jre/bin/java
+b7d99de50000-b7d99de51000 rw-p 00010000 08:30 566449                     $HOME/.cache/licium-tlc-s3/jre/bin/java
+b7d99de51000-b7d99e000000 rw-p 00000000 00:00 0                          [heap]
+f01970000000-f01970200000 rw-p 00000000 00:00 0 
+f01970200000-f01974000000 ---p 00000000 00:00 0 
+f01974000000-f01974200000 rw-p 00000000 00:00 0 
+f01974200000-f01978000000 ---p 00000000 00:00 0 
+f01978000000-f01978200000 rw-p 00000000 00:00 0 
+f01978200000-f0197c000000 ---p 00000000 00:00 0 
+f0197c000000-f0197c200000 rw-p 00000000 00:00 0 
+f0197c200000-f01980000000 ---p 00000000 00:00 0 
+f01980000000-f01980200000 rw-p 00000000 00:00 0 
+f01980200000-f01984000000 ---p 00000000 00:00 0 
+f01984000000-f01984200000 rw-p 00000000 00:00 0 
+f01984200000-f01988000000 ---p 00000000 00:00 0 
+f01988000000-f01988400000 rw-p 00000000 00:00 0 
+f01988400000-f01988460000 rw-p 00000000 00:00 0 
+f01988460000-f01988480000 rw-p 00000000 00:00 0 
+f01988480000-f01988500000 rw-p 00000000 00:00 0 
+f01988500000-f01988700000 rw-p 00000000 00:00 0 
+f01988700000-f01988740000 rw-p 00000000 00:00 0 
+f01988740000-f01988780000 rw-p 00000000 00:00 0 
+f01988780000-f01988900000 rw-p 00000000 00:00 0 
+f01988900000-f01988980000 rw-p 00000000 00:00 0 
+f01988980000-f01988a00000 rw-p 00000000 00:00 0 
+f01988a00000-f01988b00000 rw-p 00000000 00:00 0 
+f01988b00000-f01988b30000 rw-p 00000000 00:00 0 
+f01988b30000-f01988c00000 ---p 00000000 00:00 0 
+f01988c00000-f01988c30000 rw-p 00000000 00:00 0 
+f01988c30000-f0198c000000 ---p 00000000 00:00 0 
+f0198ce00000-f0198d350000 rw-p 00000000 00:00 0 
+f0198d350000-f0198ee00000 ---p 00000000 00:00 0 
+f0198ee00000-f0198f8b0000 rw-p 00000000 00:00 0 
+f0198f8b0000-f01992e00000 ---p 00000000 00:00 0 
+f01992e00000-f01997e9f000 r--s 00000000 08:30 566475                     $HOME/.cache/licium-tlc-s3/jre/lib/modules
+f01997f13000-f01998000000 rw-p 00000000 00:00 0 
+f01998000000-f01998200000 rw-p 00000000 00:00 0 
+f01998200000-f01998600000 rw-p 00000000 00:00 0 
+f01998600000-f0199c000000 ---p 00000000 00:00 0 
+f0199c000000-f0199c1e0000 rw-p 00000000 00:00 0 
+f0199c1e0000-f0199c1e4000 ---p 00000000 00:00 0 
+f0199c1e4000-f0199c220000 rw-p 00000000 00:00 0 
+f0199c220000-f0199c310000 rw-p 00000000 00:00 0 
+f0199c310000-f0199c316000 r-xp 00000000 08:30 566482                     $HOME/.cache/licium-tlc-s3/jre/lib/libmanagement_ext.so
+f0199c316000-f0199c32f000 ---p 00006000 08:30 566482                     $HOME/.cache/licium-tlc-s3/jre/lib/libmanagement_ext.so
+f0199c32f000-f0199c330000 r--p 0000f000 08:30 566482                     $HOME/.cache/licium-tlc-s3/jre/lib/libmanagement_ext.so
+f0199c330000-f0199c331000 rw-p 00010000 08:30 566482                     $HOME/.cache/licium-tlc-s3/jre/lib/libmanagement_ext.so
+f0199c331000-f0199c340000 rw-p 00000000 00:00 0 
+f0199c340000-f0199c344000 r-xp 00000000 08:30 566499                     $HOME/.cache/licium-tlc-s3/jre/lib/libmanagement.so
+f0199c344000-f0199c35f000 ---p 00004000 08:30 566499                     $HOME/.cache/licium-tlc-s3/jre/lib/libmanagement.so
+f0199c35f000-f0199c360000 r--p 0000f000 08:30 566499                     $HOME/.cache/licium-tlc-s3/jre/lib/libmanagement.so
+f0199c360000-f0199c361000 rw-p 00010000 08:30 566499                     $HOME/.cache/licium-tlc-s3/jre/lib/libmanagement.so
+f0199c361000-f0199c890000 rw-p 00000000 00:00 0 
+f0199c890000-f0199c8ab000 r-xp 00000000 08:30 566492                     $HOME/.cache/licium-tlc-s3/jre/lib/libzip.so
+f0199c8ab000-f0199c8bf000 ---p 0001b000 08:30 566492                     $HOME/.cache/licium-tlc-s3/jre/lib/libzip.so
+f0199c8bf000-f0199c8c0000 r--p 0001f000 08:30 566492                     $HOME/.cache/licium-tlc-s3/jre/lib/libzip.so
+f0199c8c0000-f0199c8c1000 rw-p 00020000 08:30 566492                     $HOME/.cache/licium-tlc-s3/jre/lib/libzip.so
+f0199c8c1000-f0199c930000 rw-p 00000000 00:00 0 
+f0199c930000-f0199c947000 r-xp 00000000 08:30 566455                     $HOME/.cache/licium-tlc-s3/jre/lib/libnet.so
+f0199c947000-f0199c95f000 ---p 00017000 08:30 566455                     $HOME/.cache/licium-tlc-s3/jre/lib/libnet.so
+f0199c95f000-f0199c960000 r--p 0001f000 08:30 566455                     $HOME/.cache/licium-tlc-s3/jre/lib/libnet.so
+f0199c960000-f0199c961000 rw-p 00020000 08:30 566455                     $HOME/.cache/licium-tlc-s3/jre/lib/libnet.so
+f0199c961000-f0199c970000 rw-p 00000000 00:00 0 
+f0199c970000-f0199c984000 r-xp 00000000 08:30 566504                     $HOME/.cache/licium-tlc-s3/jre/lib/libnio.so
+f0199c984000-f0199c99f000 ---p 00014000 08:30 566504                     $HOME/.cache/licium-tlc-s3/jre/lib/libnio.so
+f0199c99f000-f0199c9a0000 r--p 0001f000 08:30 566504                     $HOME/.cache/licium-tlc-s3/jre/lib/libnio.so
+f0199c9a0000-f0199c9a1000 rw-p 00020000 08:30 566504                     $HOME/.cache/licium-tlc-s3/jre/lib/libnio.so
+f0199c9a1000-f0199c9ac000 rw-p 00000000 00:00 0 
+f0199c9ac000-f0199c9b0000 ---p 00000000 00:00 0 
+f0199c9b0000-f0199c9ec000 rw-p 00000000 00:00 0 
+f0199c9ec000-f0199c9f9000 rw-p 00000000 00:00 0 
+f0199c9f9000-f0199cc07000 rw-p 00000000 00:00 0 
+f0199cc07000-f0199cc0c000 rw-p 00000000 00:00 0 
+f0199cc0c000-f0199cc10000 ---p 00000000 00:00 0 
+f0199cc10000-f0199cc4c000 rw-p 00000000 00:00 0 
+f0199cc4c000-f0199ccb6000 rw-p 00000000 00:00 0 
+f0199ccb6000-f0199ccba000 ---p 00000000 00:00 0 
+f0199ccba000-f0199ccf6000 rw-p 00000000 00:00 0 
+f0199ccf6000-f0199ccfa000 ---p 00000000 00:00 0 
+f0199ccfa000-f0199cef4000 rw-p 00000000 00:00 0 
+f0199cef4000-f0199cef8000 ---p 00000000 00:00 0 
+f0199cef8000-f0199d0f2000 rw-p 00000000 00:00 0 
+f0199d0f2000-f0199d0f6000 ---p 00000000 00:00 0 
+f0199d0f6000-f0199d132000 rw-p 00000000 00:00 0 
+f0199d132000-f0199d136000 ---p 00000000 00:00 0 
+f0199d136000-f0199d172000 rw-p 00000000 00:00 0 
+f0199d172000-f0199d176000 ---p 00000000 00:00 0 
+f0199d176000-f0199d1b2000 rw-p 00000000 00:00 0 
+f0199d1b2000-f0199d1b6000 ---p 00000000 00:00 0 
+f0199d1b6000-f0199d400000 rw-p 00000000 00:00 0 
+f0199d400000-f0199d6a0000 rwxp 00000000 00:00 0 
+f0199d6a0000-f0199f400000 ---p 00000000 00:00 0 
+f0199f400000-f0199f43e000 rw-p 00000000 00:00 0 
+f0199f43e000-f0199f442000 ---p 00000000 00:00 0 
+f0199f442000-f0199f47e000 rw-p 00000000 00:00 0 
+f0199f47e000-f0199f484000 rw-p 00000000 00:00 0 
+f0199f484000-f0199f49f000 ---p 00000000 00:00 0 
+f0199f49f000-f0199f4a2000 rw-p 00000000 00:00 0 
+f0199f4a2000-f0199f4af000 ---p 00000000 00:00 0 
+f0199f4af000-f0199f4b5000 rw-p 00000000 00:00 0 
+f0199f4b5000-f0199f4cf000 ---p 00000000 00:00 0 
+f0199f4cf000-f0199f4d6000 rw-p 00000000 00:00 0 
+f0199f4d6000-f0199f510000 ---p 00000000 00:00 0 
+f0199f510000-f0199f535000 r-xp 00000000 08:30 566494                     $HOME/.cache/licium-tlc-s3/jre/lib/libjava.so
+f0199f535000-f0199f54f000 ---p 00025000 08:30 566494                     $HOME/.cache/licium-tlc-s3/jre/lib/libjava.so
+f0199f54f000-f0199f550000 r--p 0002f000 08:30 566494                     $HOME/.cache/licium-tlc-s3/jre/lib/libjava.so
+f0199f550000-f0199f551000 rw-p 00030000 08:30 566494                     $HOME/.cache/licium-tlc-s3/jre/lib/libjava.so
+f0199f551000-f0199f560000 rw-p 00000000 00:00 0 
+f0199f560000-f0199f57b000 r-xp 00000000 08:30 566458                     $HOME/.cache/licium-tlc-s3/jre/lib/libjimage.so
+f0199f57b000-f0199f58e000 ---p 0001b000 08:30 566458                     $HOME/.cache/licium-tlc-s3/jre/lib/libjimage.so
+f0199f58e000-f0199f590000 r--p 0001e000 08:30 566458                     $HOME/.cache/licium-tlc-s3/jre/lib/libjimage.so
+f0199f590000-f0199f591000 rw-p 00020000 08:30 566458                     $HOME/.cache/licium-tlc-s3/jre/lib/libjimage.so
+f0199f591000-f0199f5a0000 rw-p 00000000 00:00 0 
+f0199f5a0000-f0199f5a4000 ---p 00000000 00:00 0 
+f0199f5a4000-f0199f5e0000 rw-p 00000000 00:00 0 
+f0199f5e0000-f0199f68f000 r-xp 00000000 08:30 24512                      /usr/lib/aarch64-linux-gnu/libm.so.6
+f0199f68f000-f0199f69f000 ---p 000af000 08:30 24512                      /usr/lib/aarch64-linux-gnu/libm.so.6
+f0199f69f000-f0199f6a0000 r--p 000af000 08:30 24512                      /usr/lib/aarch64-linux-gnu/libm.so.6
+f0199f6a0000-f0199f6a1000 rw-p 000b0000 08:30 24512                      /usr/lib/aarch64-linux-gnu/libm.so.6
+f0199f6a1000-f0199f6b0000 rw-p 00000000 00:00 0 
+f0199f6b0000-f0199f6b1000 r-xp 00000000 08:30 24523                      /usr/lib/aarch64-linux-gnu/librt.so.1
+f0199f6b1000-f0199f6cf000 ---p 00001000 08:30 24523                      /usr/lib/aarch64-linux-gnu/librt.so.1
+f0199f6cf000-f0199f6d0000 r--p 0000f000 08:30 24523                      /usr/lib/aarch64-linux-gnu/librt.so.1
+f0199f6d0000-f0199f6d1000 rw-p 00010000 08:30 24523                      /usr/lib/aarch64-linux-gnu/librt.so.1
+f0199f6d1000-f0199f6e0000 rw-p 00000000 00:00 0 
+f0199f6e0000-f019a084e000 r-xp 00000000 08:30 566468                     $HOME/.cache/licium-tlc-s3/jre/lib/server/libjvm.so
+f019a084e000-f019a086c000 ---p 0116e000 08:30 566468                     $HOME/.cache/licium-tlc-s3/jre/lib/server/libjvm.so
+f019a086c000-f019a0940000 r--p 0117c000 08:30 566468                     $HOME/.cache/licium-tlc-s3/jre/lib/server/libjvm.so
+f019a0940000-f019a0971000 rw-p 01250000 08:30 566468                     $HOME/.cache/licium-tlc-s3/jre/lib/server/libjvm.so
+f019a0971000-f019a09f0000 rw-p 00000000 00:00 0 
+f019a09f0000-f019a0b99000 r-xp 00000000 08:30 24509                      /usr/lib/aarch64-linux-gnu/libc.so.6
+f019a0b99000-f019a0bad000 ---p 001a9000 08:30 24509                      /usr/lib/aarch64-linux-gnu/libc.so.6
+f019a0bad000-f019a0bb0000 r--p 001ad000 08:30 24509                      /usr/lib/aarch64-linux-gnu/libc.so.6
+f019a0bb0000-f019a0bb2000 rw-p 001b0000 08:30 24509                      /usr/lib/aarch64-linux-gnu/libc.so.6
+f019a0bb2000-f019a0bbf000 rw-p 00000000 00:00 0 
+f019a0bbf000-f019a0bc0000 rw-p 00000000 00:00 0 
+f019a0bc0000-f019a0bc1000 r-xp 00000000 08:30 24511                      /usr/lib/aarch64-linux-gnu/libdl.so.2
+f019a0bc1000-f019a0bdf000 ---p 00001000 08:30 24511                      /usr/lib/aarch64-linux-gnu/libdl.so.2
+f019a0bdf000-f019a0be0000 r--p 0000f000 08:30 24511                      /usr/lib/aarch64-linux-gnu/libdl.so.2
+f019a0be0000-f019a0be1000 rw-p 00010000 08:30 24511                      /usr/lib/aarch64-linux-gnu/libdl.so.2
+f019a0be1000-f019a0bf0000 rw-p 00000000 00:00 0 
+f019a0bf0000-f019a0bf1000 r-xp 00000000 08:30 24521                      /usr/lib/aarch64-linux-gnu/libpthread.so.0
+f019a0bf1000-f019a0c0f000 ---p 00001000 08:30 24521                      /usr/lib/aarch64-linux-gnu/libpthread.so.0
+f019a0c0f000-f019a0c10000 r--p 0000f000 08:30 24521                      /usr/lib/aarch64-linux-gnu/libpthread.so.0
+f019a0c10000-f019a0c11000 rw-p 00010000 08:30 24521                      /usr/lib/aarch64-linux-gnu/libpthread.so.0
+f019a0c11000-f019a0c20000 rw-p 00000000 00:00 0 
+f019a0c20000-f019a0c38000 r-xp 00000000 08:30 566506                     $HOME/.cache/licium-tlc-s3/jre/lib/libjli.so
+f019a0c38000-f019a0c4f000 ---p 00018000 08:30 566506                     $HOME/.cache/licium-tlc-s3/jre/lib/libjli.so
+f019a0c4f000-f019a0c50000 r--p 0001f000 08:30 566506                     $HOME/.cache/licium-tlc-s3/jre/lib/libjli.so
+f019a0c50000-f019a0c51000 rw-p 00020000 08:30 566506                     $HOME/.cache/licium-tlc-s3/jre/lib/libjli.so
+f019a0c51000-f019a0c56000 rw-p 00000000 00:00 0 
+f019a0c56000-f019a0c5e000 rw-s 00000000 00:49 56192                      /tmp/hsperfdata_lef/251312
+f019a0c5e000-f019a0c88000 r-xp 00000000 08:30 24506                      /usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+f019a0c88000-f019a0c8f000 rw-p 00000000 00:00 0 
+f019a0c8f000-f019a0c91000 rw-p 00000000 00:00 0 
+f019a0c91000-f019a0c92000 ---p 00000000 00:00 0 
+f019a0c92000-f019a0c93000 r--p 00000000 00:00 0 
+f019a0c93000-f019a0c94000 ---p 00000000 00:00 0 
+f019a0c94000-f019a0c96000 rw-p 00000000 00:00 0 
+f019a0c96000-f019a0c9a000 r--p 00000000 00:00 0                          [vvar]
+f019a0c9a000-f019a0c9c000 r-xp 00000000 00:00 0                          [vdso]
+f019a0c9c000-f019a0c9e000 r--p 0002e000 08:30 24506                      /usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+f019a0c9e000-f019a0c9f000 rw-p 00030000 08:30 24506                      /usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+f019a0c9f000-f019a0ca0000 rw-p 00000000 00:00 0 
+fffffd181000-fffffd1a2000 rw-p 00000000 00:00 0                          [stack]
+
+
+VM Arguments:
+jvm_args: -Xms16m -Xmx96m -Xss256k -XX:+UseSerialGC -XX:ReservedCodeCacheSize=32m -XX:MaxMetaspaceSize=64m -XX:-UseCompressedOops -XX:-UseCompressedClassPointers -XX:ActiveProcessorCount=1 -XX:+ExitOnOutOfMemoryError -Djava.io.tmpdir=$HOME/repos/licium-private/model/core-modeling-s3/runs/normal-001/guard/tmp 
+java_command: tlc2.TLC -workers 1 -fp 0 -fpmem 0.1 -metadir $HOME/repos/licium-private/model/core-modeling-s3/runs/normal-001/guard/tmp/states -config normal.cfg CheckUse.tla
+java_class_path (initial): $HOME/.cache/licium-tlc-s3/tla2tools-1.7.4.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     bool UseCompressedOops                        = false                          {product lp64_product} {command line}
+     bool UseCompressedClassPointers               = false                          {product lp64_product} {command line}
+     bool ExitOnOutOfMemoryError                   = true                                      {product} {command line}
+     intx CICompilerCount                          = 2                                         {product} {ergonomic}
+   size_t MaxMetaspaceSize                         = 67108864                                  {product} {command line}
+   size_t MinHeapDeltaBytes                        = 196608                                    {product} {ergonomic}
+     intx ThreadStackSize                          = 256                                    {pd product} {command line}
+    uintx ReservedCodeCacheSize                    = 33554432                               {pd product} {command line}
+    uintx NonProfiledCodeHeapSize                  = 0                                      {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 0                                      {pd product} {ergonomic}
+     bool UseSerialGC                              = true                                      {product} {command line}
+      int ActiveProcessorCount                     = 1                                         {product} {command line}
+   size_t MinHeapSize                              = 16777216                                  {product} {command line}
+   size_t InitialHeapSize                          = 16777216                                  {product} {command line}
+   size_t MaxHeapSize                              = 100663296                                 {product} {command line}
+   size_t SoftMaxHeapSize                          = 100663296                              {manageable} {ergonomic}
+   size_t OldSize                                  = 11206656                                  {product} {ergonomic}
+   size_t NewSize                                  = 5570560                                   {product} {ergonomic}
+   size_t MaxNewSize                               = 33554432                                  {product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+PATH=$HOME/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/codex-path:$HOME/.local/bin:$HOME/.npm-global/bin:$HOME/.local/bin:$HOME/.local/share/mise/installs/npm/12.0.1/package/bin:$HOME/.local/share/mise/installs/node/latest/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.local/bin:$HOME/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/snap/bin:$HOME/.npm-global/bin:$HOME/.codex/tmp/arg0/codex-arg0NuaXfv:$HOME/.npm-global/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-arm64/vendor/aarch64-unknown-linux-musl/codex-path:$HOME/.npm-global/bin:$HOME/.npm-global/bin
+SHELL=/bin/bash
+DISPLAY=:0
+HOSTTYPE=aarch64
+LANG=C
+LC_ALL=C
+LC_CTYPE=C.UTF-8
+TERM=xterm-256color
+TMPDIR=$HOME/repos/licium-private/model/core-modeling-s3/runs/normal-001/guard/tmp
+TZ=UTC
+
+Active Locale:
+LC_ALL=C
+LC_COLLATE=C
+LC_CTYPE=C
+LC_MESSAGES=C
+LC_MONETARY=C
+LC_NUMERIC=C
+LC_TIME=C
+
+Signal Handlers:
+   SIGSEGV: 0x0000f019a04e4390 in libjvm.so+14697360, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+    SIGBUS: 0x0000f019a04e4390 in libjvm.so+14697360, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+    SIGFPE: 0x0000f019a04e4390 in libjvm.so+14697360, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+   SIGPIPE: 0x0000f019a0388060 in libjvm.so+13271136, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+   SIGXFSZ: 0x0000f019a0388060 in libjvm.so+13271136, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+    SIGILL: 0x0000f019a04e4390 in libjvm.so+14697360, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+   SIGUSR2: 0x0000f019a03897e0 in libjvm.so+13277152, mask=00000000000000000000000000000000, flags=SA_RESTART|SA_SIGINFO, unblocked
+    SIGHUP: 0x0000f019a0387884 in libjvm.so+13269124, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+    SIGINT: SIG_IGN, mask=00000000000000000000000000000000, flags=none, unblocked
+   SIGTERM: 0x0000f019a0387884 in libjvm.so+13269124, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+   SIGQUIT: 0x0000f019a0387884 in libjvm.so+13269124, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, blocked
+   SIGTRAP: 0x0000f019a04e4390 in libjvm.so+14697360, mask=11100100010111111101111111111110, flags=SA_RESTART|SA_SIGINFO, unblocked
+
+
+Periodic native trim disabled
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+DISTRIB_ID=Ubuntu
+DISTRIB_RELEASE=26.04
+DISTRIB_CODENAME=resolute
+DISTRIB_DESCRIPTION="Ubuntu 26.04 LTS"
+uname: Linux 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:38:49 UTC 2026 aarch64
+OS uptime: 0 days 10:23 hours
+libc: glibc 2.43 NPTL 2.43 
+rlimit (soft/hard): STACK 8192k/infinity , CORE 0k/0k , NPROC 31815/31815 , NOFILE 1048576/1048576 , AS 786432k/786432k , CPU 30/30 , DATA infinity/infinity , FSIZE 8192k/8192k , MEMLOCK 65536k/65536k
+load average: 0.18 0.17 0.12
+
+/proc/meminfo:
+MemTotal:        8114196 kB
+MemFree:         5958464 kB
+MemAvailable:    6500284 kB
+Buffers:           12720 kB
+Cached:           797940 kB
+SwapCached:            0 kB
+Active:           294484 kB
+Inactive:        1449244 kB
+Active(anon):       1832 kB
+Inactive(anon):  1087268 kB
+Active(file):     292652 kB
+Inactive(file):   361976 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+SwapTotal:       4194304 kB
+SwapFree:        4194304 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:              1300 kB
+Writeback:             0 kB
+AnonPages:        933332 kB
+Mapped:           303180 kB
+Shmem:            156080 kB
+KReclaimable:      57668 kB
+Slab:             143528 kB
+SReclaimable:      57668 kB
+SUnreclaim:        85860 kB
+KernelStack:        7104 kB
+PageTables:        29952 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     8251400 kB
+Committed_AS:    2928456 kB
+VmallocTotal:   135288315904 kB
+VmallocUsed:       34184 kB
+VmallocChunk:          0 kB
+Percpu:             2816 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:    167936 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+CmaTotal:          16384 kB
+CmaFree:           13312 kB
+Balloon:               0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+
+/sys/kernel/mm/transparent_hugepage/enabled: always [madvise] never
+/sys/kernel/mm/transparent_hugepage/hpage_pmd_size: 2097152
+/sys/kernel/mm/transparent_hugepage/defrag (defrag/compaction efforts parameter): always defer defer+madvise [madvise] never
+
+Process Memory:
+Could not open /proc/self/status to get process memory related information
+C-Heap outstanding allocations: 17038K, retained: 14025K
+glibc malloc tunables: (default)
+
+/proc/sys/kernel/threads-max (system-wide limit on the number of threads): 63631
+/proc/sys/vm/max_map_count (maximum number of memory map areas a process may have): 1048576
+/proc/sys/vm/swappiness (control to define how aggressively the kernel swaps out anonymous memory): 60
+/proc/sys/kernel/pid_max (system-wide limit on number of process identifiers): 4194304
+
+container (cgroup) information:
+container_type: cgroupv2
+cpu_cpuset_cpus: not supported
+cpu_memory_nodes: not supported
+active_processor_count: 8, but overridden by -XX:ActiveProcessorCount 1
+cpu_quota: not supported
+cpu_period: not supported
+cpu_shares: not supported
+memory_limit_in_bytes: unlimited
+memory_and_swap_limit_in_bytes: not supported
+memory_soft_limit_in_bytes: not supported
+memory_usage_in_bytes: not supported
+memory_max_usage_in_bytes: not supported
+rss_usage_in_bytes: not supported
+cache_usage_in_bytes: not supported
+memory_swap_current_in_bytes: not supported
+memory_swap_max_limit_in_bytes: not supported
+maximum number of tasks: not supported
+current number of tasks: not supported
+
+
+CPU: total 8 (initial active 1) 0x51:0xd:0x804:14(0x805), fp, simd, evtstrm, aes, pmull, sha1, sha256, crc, lse, dcpop
+/proc/cpuinfo:
+processor	: 0
+BogoMIPS	: 38.40
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x51
+CPU architecture: 8
+CPU variant	: 0xd
+CPU part	: 0x804
+CPU revision	: 14
+
+processor	: 1
+BogoMIPS	: 38.40
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x51
+CPU architecture: 8
+CPU variant	: 0xd
+CPU part	: 0x804
+CPU revision	: 14
+
+processor	: 2
+BogoMIPS	: 38.40
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x51
+CPU architecture: 8
+CPU variant	: 0xd
+CPU part	: 0x804
+CPU revision	: 14
+
+processor	: 3
+BogoMIPS	: 38.40
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x51
+CPU architecture: 8
+CPU variant	: 0xd
+CPU part	: 0x805
+CPU revision	: 14
+
+processor	: 4
+BogoMIPS	: 38.40
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x51
+CPU architecture: 8
+CPU variant	: 0xd
+CPU part	: 0x805
+CPU revision	: 14
+
+processor	: 5
+BogoMIPS	: 38.40
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x51
+CPU architecture: 8
+CPU variant	: 0xd
+CPU part	: 0x804
+CPU revision	: 14
+
+processor	: 6
+BogoMIPS	: 38.40
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x51
+CPU architecture: 8
+CPU variant	: 0xd
+CPU part	: 0x804
+CPU revision	: 14
+
+processor	: 7
+BogoMIPS	: 38.40
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+CPU implementer	: 0x51
+CPU architecture: 8
+CPU variant	: 0xd
+CPU part	: 0x804
+CPU revision	: 14
+
+
+Online cpus: 0-7
+Offline cpus: 
+
+Memory: 4k page, physical 8114196k(5958464k free), swap 4194304k(4194304k free)
+Page Sizes: 4k
+
+vm_info: OpenJDK 64-Bit Server VM (17.0.20.1+1) for linux-aarch64 JRE (17.0.20.1+1), built on Aug 18 2026 00:00:00 by "admin" with gcc 10.3.0
+
+END.

@@ -1,0 +1,7 @@
+case_id	context_id	purpose	relationship	acting_role	audience	evaluation_instant
+ctx-audience-substitution	ctx-soc	security-operations	operator	incident-commander	family-app	2026-08-11T12:00:00Z
+ctx-employee-valid	ctx-employee	employment	member	employee	corp-directory	2026-08-11T12:00:00Z
+ctx-father-valid	ctx-father	parenting	father	parent	family-app	2026-08-11T12:00:00Z
+ctx-missing	ctx-absent	security-operations	operator	incident-commander	soc-console	2026-08-11T12:00:00Z
+ctx-purpose-near-miss	ctx-employee	payroll	member	employee	corp-directory	2026-08-11T12:00:00Z
+ctx-soc-valid	ctx-soc	security-operations	operator	incident-commander	soc-console	2026-08-11T12:00:00Z

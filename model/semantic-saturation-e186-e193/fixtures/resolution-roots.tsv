@@ -1,0 +1,15 @@
+root_ref	authority_domain	parents	object_id	representation
+A	domain-a	-	object-x	bytes-a
+B	domain-a	-	object-x	bytes-b
+C	domain-a	-	object-x	bytes-c
+Y1	domain-a	-	object-y	bytes-y1
+Y2	domain-a	-	object-y	bytes-y2
+R	domain-a	A,B	object-x	bytes-a
+S	domain-a	A	object-x	bytes-a
+R1	domain-a	A,B	object-x	bytes-a
+R2	domain-a	A,B	object-x	bytes-a
+D1	domain-a	A,B	object-x	bytes-a
+D2	domain-a	A,B	object-x	bytes-b
+F	domain-a	D1,D2	object-x	bytes-a
+FP	domain-a	D1	object-x	bytes-a
+YR	domain-a	Y1,Y2	object-y	bytes-y1

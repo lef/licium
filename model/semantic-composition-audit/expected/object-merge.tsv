@@ -1,0 +1,4 @@
+case_id	status	reason	receiver_before	receiver_after	partial_applied
+OM00	compatible	MERGED	object-a=bytes-a	object-a=bytes-a;object-b=bytes-b	0
+OM01	rejected	OBJECT_IDENTITY_COLLISION	object-a=bytes-a;object-z=bytes-z	object-a=bytes-a;object-z=bytes-z	0
+OM02	rejected	OBJECT_IDENTITY_COLLISION	object-a=bytes-a	object-a=bytes-a	0

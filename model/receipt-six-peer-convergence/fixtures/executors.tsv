@@ -1,0 +1,9 @@
+executor_id	peer	capabilities
+executor-A	A	project,select
+executor-B	B	project,select
+executor-C	C	project,select
+executor-D	D	project,select
+executor-E	E	select
+executor-F	F	project,select
+executor-empty	A	-
+

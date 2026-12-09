@@ -1,0 +1,5 @@
+recipe	boundaries	source_run	raw_path	raw_git_blob	action_order	source_kind	future_adapter_status
+T01	B1,B3	witness-old-head-001	model/core-modeling-s3/runs/witness-old-head-001/guard/command.log	4587a4b8d5c6abca3ce29e3a7c95cb7dbdfd8526	Init>Open>Check>Receive>Use	healthy-reachability	UNEXECUTED
+T02	B1,B3	mutant-latest-001	model/core-modeling-s3/runs/mutant-latest-001/guard/command.log	888959f36f827c4b9e3ca71985b12cc59b91c3c6	Init>Receive>Open>Check>Use	defective-counterexample	UNEXECUTED
+T03	B2,B3	witness-capability-failure-001	model/core-modeling-s3/runs/witness-capability-failure-001/guard/command.log	ee3a4ff5ae4ffc1d51f0745fbbd91c9776151b7b	Init>Open>Check>Configure>Use	healthy-reachability	UNEXECUTED
+T04	B2,B3	mutant-checked-001	model/core-modeling-s3/runs/mutant-checked-001/guard/command.log	dffe5b1ca5e2cf1087d1181857970f1a9ec7c179	Init>Open>Check>Configure>Use	defective-counterexample	UNEXECUTED

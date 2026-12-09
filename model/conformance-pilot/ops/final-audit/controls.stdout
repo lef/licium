@@ -1,0 +1,33 @@
+[missing-consumed]
+status=1
+stdout_bytes=0
+stderr=494e56414c4944094d495353494e475f4f42534552564154494f4e20696e7075742e636f6e73756d65640a
+changed.paths=model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-consumed/input/trace/consumed.input.tsv
+diff_files=[missing-stderr]
+status=1
+stdout_bytes=0
+stderr=494e56414c4944094d495353494e475f4f42534552564154494f4e207261772e7374646572720a
+changed.paths=model/conformance-pilot/runs/candidate-005/retained/pilot/controls/missing-stderr/input/stderr
+diff_files=[id-only-content]
+status=1
+stdout_bytes=0
+stderr=494e56414c494409554e4d41505045445f494e50555420696e7075742e636f6e73756d65640a
+changed.paths=model/conformance-pilot/runs/candidate-005/retained/pilot/controls/id-only-content/input/trace/consumed.input.tsv
+diff_files=diff -ru model/conformance-pilot/runs/candidate-005/retained/pilot/controls/id-only-content/original/trace/consumed.input.tsv model/conformance-pilot/runs/candidate-005/retained/pilot/controls/id-only-content/input/trace/consumed.input.tsv
+[wrong-producer]
+status=1
+stdout_bytes=0
+stderr=4d49534d41544348094d4f44454c09726573756c742e70726f76656e616e63650a
+changed.paths=model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/provenance.tsv
+diff_files=diff -ru model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/original/trace/provenance.tsv model/conformance-pilot/runs/candidate-005/retained/pilot/controls/wrong-producer/input/trace/provenance.tsv
+[checked-echo]
+status=1
+stdout_bytes=0
+stderr=4d49534d41544348094d4f44454c09696e7075742e636f6e73756d65640a
+changed.paths=model/conformance-pilot/runs/candidate-005/retained/pilot/controls/checked-echo/input/F.echo.tsv
+diff_files=diff -ru model/conformance-pilot/runs/candidate-005/retained/pilot/controls/checked-echo/original/F.echo.tsv model/conformance-pilot/runs/candidate-005/retained/pilot/controls/checked-echo/input/F.echo.tsv
+[echo checks]
+nonconsumed_cmp=0
+consumed_cmp=0
+consumed_expected_rows=6
+consumed_after_rows=6

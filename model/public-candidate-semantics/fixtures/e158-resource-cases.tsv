@@ -1,0 +1,3 @@
+case_id	relation_count	resource_limit
+resource-complete	8	8
+resource-overflow	9	8

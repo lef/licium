@@ -1,0 +1,19 @@
+source_manifest_cmp
+source-before-after	0
+model/conformance-pilot/MODEL.md: OK
+model/conformance-pilot/MAPPING.md: OK
+model/conformance-pilot/data/input-dictionary.tsv: OK
+model/conformance-pilot/data/evidence.sha256: OK
+model/conformance-pilot/expected/model/L.tsv: OK
+model/conformance-pilot/expected/model/E.tsv: OK
+model/conformance-pilot/expected/model/F.tsv: OK
+model/conformance-pilot/expected/s5-profile/L.tsv: OK
+model/conformance-pilot/expected/s5-profile/E.tsv: OK
+model/conformance-pilot/expected/s5-profile/F.tsv: OK
+model/conformance-pilot/bin/map-observation.sh: OK
+model/conformance-pilot/bin/check-observation.sh: OK
+model/conformance-pilot/bin/check-continuity.sh: OK
+model/conformance-pilot/lib/record-validator.sh: OK
+model/conformance-pilot/tests/shellspec/construction_spec.sh: OK
+model/conformance-pilot/tests/shellspec/pilot_spec.sh: OK
+model/conformance-pilot/tests/shellspec/record_spec.sh: OK

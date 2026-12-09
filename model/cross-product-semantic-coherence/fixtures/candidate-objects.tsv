@@ -1,0 +1,4 @@
+candidate_id	semantics_family	semantics_object_ref	object_bytes_ref	inventory_state
+CAND-A	licium-evaluation-semantics	semantics-001-a	semantics-bytes-001-a	baseline-unversioned
+CAND-A-MUTATED	licium-evaluation-semantics	semantics-001-a	semantics-bytes-001-a-mutated	collision-candidate
+CAND-B	licium-evaluation-semantics	semantics-002-a	semantics-bytes-002-a	candidate-unversioned

@@ -1,0 +1,3 @@
+object_id	semantic_id	value	root_id
+object-role-admin	role	admin	root-semantic-a
+object-role-revoked	role	revoked	root-semantic-b

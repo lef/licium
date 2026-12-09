@@ -1,0 +1,14 @@
+stage	publication_id	root_id	authority_domain	accepted
+stored-only	-	root-a	domain-main	0
+stored-only	-	root-b	domain-main	0
+branch-published	publication-a	root-a	domain-main	1
+branch-published	publication-b	root-b	domain-main	1
+branch-plus-untrusted	publication-a	root-a	domain-main	1
+branch-plus-untrusted	publication-b	root-b	domain-main	1
+branch-plus-untrusted	publication-evil	root-evil	domain-foreign	0
+resolution-stored	publication-a	root-a	domain-main	1
+resolution-stored	publication-b	root-b	domain-main	1
+resolution-stored	-	root-resolution	domain-main	0
+resolution-published	publication-a	root-a	domain-main	1
+resolution-published	publication-b	root-b	domain-main	1
+resolution-published	publication-resolution	root-resolution	domain-main	1

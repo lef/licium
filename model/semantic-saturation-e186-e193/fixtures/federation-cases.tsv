@@ -1,0 +1,4 @@
+case_id	mode	source_domain	target_domain	input_role	allow_repository_sync	allow_result_reuse	require_local_evaluation
+D01	distribution	domain-a	domain-a	repository-state	1	1	0
+D02	federation	domain-foreign	domain-a	protocol-neutral-evidence	0	0	1
+D03	federation	domain-foreign	domain-a	foreign-root	0	0	0

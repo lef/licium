@@ -1,0 +1,12 @@
+concurrent	no-list	merge-obligation-hidden
+concurrent	sequence-graph	fork-observed-merge-unresolved
+concurrent	typed-sequence	divergent-sequences-merge-unresolved
+duplicate	no-list	collision
+duplicate	sequence-graph	distinct
+duplicate	typed-sequence	distinct
+order	no-list	collision
+order	sequence-graph	distinct
+order	typed-sequence	distinct
+provenance	no-list	collision
+provenance	sequence-graph	distinct
+provenance	typed-sequence	collision

@@ -1,0 +1,10 @@
+record_kind	record_ref	semantics_family	semantics_object_ref	candidate_version_status	synthetic_decision_ref	exact_version	validator_object_ref	validator_revision	output_shape	capabilities	status
+capability	capability-output-shape	-	-	-	-	-	definition-validator-v1	validator-v1	identity-view-v1	output-shape	supported
+capability	capability-select	-	-	-	-	-	definition-validator-v1	validator-v1	identity-view-v1	select	supported
+capability	capability-typed-compare	-	-	-	-	-	definition-validator-v1	validator-v1	identity-view-v1	typed-compare	supported
+decision	AUTH01	licium-evaluation-semantics	semantics-001-a	baseline-unversioned	AUTH01	0.0.1	-	-	-	-	synthetic-eligible
+decision	AUTH02	licium-evaluation-semantics	semantics-002-a	candidate-unversioned	AUTH02	0.0.2	-	-	-	-	synthetic-eligible
+semantics	semantics-001-a	licium-evaluation-semantics	semantics-001-a	baseline-unversioned	AUTH01	0.0.1	-	-	-	-	eligible-by-synthetic-decision
+semantics	semantics-002-a	licium-evaluation-semantics	semantics-002-a	candidate-unversioned	AUTH02	0.0.2	-	-	-	-	eligible-by-synthetic-decision
+semantics	semantics-unsupported-001	unsupported-semantics-family	semantics-unsupported-001	unassigned	-	-	-	-	-	-	unsupported
+validator	validator-v1	-	-	-	-	-	definition-validator-v1	validator-v1	identity-view-v1	output-shape,select,typed-compare	available

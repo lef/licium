@@ -1,0 +1,43 @@
+flatfile-L map=0
+check=0
+continuity=0
+mapstderr=0
+checkstderr=0
+
+flatfile-E map=0
+check=0
+continuity=0
+mapstderr=0
+checkstderr=0
+
+flatfile-F map=0
+check=0
+continuity=1
+mapstderr=0
+checkstderr=0
+
+sqlite-L map=0
+check=0
+continuity=0
+mapstderr=0
+checkstderr=0
+
+sqlite-E map=0
+check=0
+continuity=0
+mapstderr=0
+checkstderr=0
+
+sqlite-F map=0
+check=0
+continuity=1
+mapstderr=0
+checkstderr=0
+
+expected_git_compare
+model/L.tsv=0
+model/E.tsv=0
+model/F.tsv=0
+s5-profile/L.tsv=0
+s5-profile/E.tsv=0
+s5-profile/F.tsv=0

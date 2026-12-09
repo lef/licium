@@ -1,0 +1,17 @@
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/observer-bookkeeping-20261009-01/corrected-observer-20261201/ops/observe.sh: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/observer-bookkeeping-20261009-01/corrected-observer-20261201/ops/capture.awk: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/observer-bookkeeping-20261009-01/corrected-observer-20261201/ops/value-codec.awk: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/observer-bookkeeping-20261009-01/corrected-observer-20261201/ops/literals.awk: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/observer-bookkeeping-20261009-01/corrected-observer-20261201/ops/state-values.awk: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/observer-bookkeeping-20261009-01/corrected-observer-20261201/ops/semantics.awk: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/observer-bookkeeping-20261009-01/corrected-observer-20261201/ops/observer-literals.tsv: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/observer-bookkeeping-20261009-01/corrected-observer-20261201/oracle/complete.tsv: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/observer-bookkeeping-20261009-01/corrected-observer-20261201/oracle/partial-mutant.tsv: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/record-command.sh: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/batch-14/preflight/reproduction14-successor-20261201/observe-w5-slot-corrected.sh: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/batch-14/preflight/reproduction14-successor-20261201/check-w5-slot-record-corrected.sh: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/batch-14/preflight/reproduction14-successor-20261201/compare-w5-report.sh: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/batch-14/preflight/reproduction14-successor-20261201/compare-w5-report.awk: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/batch-14/preflight/reproduction14-successor-20261201/PRIMARY-BASELINE.tsv: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/batch-14/preflight/reproduction14-successor-20261201/INTEGRATION-CORRECTED-OBSERVER.md: OK
+$HOME/repos/licium-private/model/core-reference-semantics-preparation/cycle-01/p4/ops/qualification/batch-14/preflight/reproduction14-20261009-01/reproduction-cases.tsv: OK

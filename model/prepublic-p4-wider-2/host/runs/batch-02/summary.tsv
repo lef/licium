@@ -1,0 +1,9 @@
+id	case	gc	heap_mib	cap_s	jdk	workers	symmetry	generated	distinct	queue	depth	source	wall_s	exit	disposition
+baseline	N	Serial	512	600	17.0.20.1+1	1	none	203441	68041	0	24	final	277	0	exhausted
+serial512	Row3	Serial	512	1800	17.0.20.1+1	1	none	1043359	335037	0	25	final	1493	0	exhausted
+parallel512	Row3	Parallel	512	1800	17.0.20.1+1	1	none	1043359	335037	0	25	final	1029	0	exhausted
+parallel768	Row3	Parallel	768	1800	17.0.20.1+1	1	none	1043359	335037	0	25	final	835	0	exhausted
+dup3-long	Dup3	Parallel	768	10800	17.0.20.1+1	1	none	410499	128697	0	26	final	295	0	exhausted
+row3-long	Row3	Parallel	768	10800	17.0.20.1+1	1	none	1043359	335037	0	25	final	794	0	exhausted
+peer3-long	Peer3	Parallel	768	10800	17.0.20.1+1	1	none	19788651	4729466	1292503	20	last-progress	10800	124	timeout
+slot3-long	Slot3	Parallel	768	10800	17.0.20.1+1	1	none	1203505	402397	0	32	final	1174	0	exhausted

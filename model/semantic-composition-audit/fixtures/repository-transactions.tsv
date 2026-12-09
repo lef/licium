@@ -1,0 +1,5 @@
+transaction_id	transaction_order	sequence	object_id	object_bytes
+BASE	0	1	object-a	bytes-a
+TX-compatible	1	1	object-b	bytes-b
+TX-collision	2	1	object-c	bytes-c
+TX-collision	2	2	object-a	bytes-x

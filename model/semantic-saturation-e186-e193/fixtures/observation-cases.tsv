@@ -1,0 +1,6 @@
+case_id	persist_mode	observation_id	new_bytes	existing_bytes	persistence_available	trigger_select	later_select
+O01	return-only	-	-	-	1	0	0
+O02	audit-root	observation-1	bytes-observation-1	-	1	0	0
+O03	audit-root	observation-2	bytes-observation-2	-	1	0	1
+O04	audit-root	observation-3	bytes-observation-3	-	0	0	0
+O05	audit-root	observation-4	bytes-observation-new	bytes-observation-old	1	0	0

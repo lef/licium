@@ -1,0 +1,4 @@
+transaction_id	side	object_id	representation
+TX00	receiver	object-x	bytes-a
+TX00	incoming	object-x	bytes-b
+TX00	incoming	object-new	bytes-new

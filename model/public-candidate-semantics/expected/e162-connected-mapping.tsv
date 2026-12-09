@@ -1,0 +1,2 @@
+entity_id	predicate	value	semantic_associations	producer_identities	producer_identity_count	binding_refs	binding_ref_count	occurrence_refs	occurrence_count	provenance_refs	provenance_count	protocol_vocabulary_in_core
+lef	authenticated-as	lef	1	adapter-a,adapter-b	2	binding-a,binding-b	2	occurrence-a,occurrence-b	2	provenance-a,provenance-b	2	0

@@ -1,0 +1,8 @@
+command=awk request/status validation
+flatfile-late-head request=flatfile|late-head|none expected=flatfile|late-head|none exit-status=0
+flatfile-early-head request=flatfile|early-head|none expected=flatfile|early-head|none exit-status=0
+flatfile-early-head-latest request=flatfile|early-head|latest expected=flatfile|early-head|latest exit-status=0
+sqlite-late-head request=sqlite|late-head|none expected=sqlite|late-head|none exit-status=0
+sqlite-early-head request=sqlite|early-head|none expected=sqlite|early-head|none exit-status=0
+sqlite-early-head-latest request=sqlite|early-head|latest expected=sqlite|early-head|latest exit-status=0
+verification_exit=0

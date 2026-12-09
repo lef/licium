@@ -1,0 +1,7 @@
+definition	operation	parameter
+def-compose	composition	-
+def-closure	fixed_point	-
+def-active-grant	active-grant	-
+def-unique-color	unique	color
+def-context-select	context-select	soc:
+def-merge	set-union	-

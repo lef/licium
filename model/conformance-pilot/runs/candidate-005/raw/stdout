@@ -1,0 +1,20 @@
+Running: /usr/bin/sh [sh]
+
+language-neutral retained-observation construction boundary
+  maps and checks one complete normal E observation
+
+model-based conformance retained S5 pilot
+  checks both backends and all declared controls
+
+strict pilot record shape controls
+  rejects a missing required root scalar
+  rejects a duplicate scalar with a different value
+  rejects an unknown channel marker
+  rejects superseded expected input
+  rejects a missing final LF
+  rejects an empty record
+
+Finished in 6.69 seconds (user: 2.99s, sys: 6.39s) [time: external-time]
+8 examples, 0 failures
+
+E140_RESOURCE_GUARD_VALID	sid=768389	remaining=0

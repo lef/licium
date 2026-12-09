@@ -1,0 +1,5 @@
+rc:receipt-s5:select	receipt_capability	receipt-s5	requires	select	-	-	-	-	-
+rc:receipt-s5:typed-compare	receipt_capability	receipt-s5	requires	typed-compare	-	-	-	-	-
+rf:receipt-s5	receipt_finding	receipt-s5	finding	ACCEPTED	-	-	-	-	-
+ro:receipt-s5	validator_output	receipt-s5	run	run-receipt-s5	producer	s5-producer	-	-	-
+rs:receipt-s5	receipt_scalar	receipt-s5	definition	def-main	semantics=sem-v1	validator=validator-v1	-	-	shape=identity;result=accepted

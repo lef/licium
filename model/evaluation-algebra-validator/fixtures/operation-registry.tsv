@@ -1,0 +1,19 @@
+filter_selection	semantic	E48	model/experiments/e48-identity-definition/evaluate-selected-relations.sql	select relations admitted by a pinned Definition
+filter_selection	semantic	E49	model/experiments/e49-context-separation/evaluate-context-selected-relations.sql	select relations admitted by a pinned Context binding
+project_relation	semantic	E48	model/experiments/e48-identity-definition/evaluate-selected-values.sql	project selected Values without leaking unselected Values
+project_relation	semantic	E54	model/experiments/e54-result-envelope/evaluate-envelope-field-matrix.sql	project justified Result roles
+compose_relation	semantic	E50	model/experiments/e50-delegation-agency/evaluate-context-satisfied-authority-relations.sql	compose delegation and Context constraints
+compose_relation	semantic	E52	model/experiments/e52-context-delegation-safety/evaluate-context-satisfied-relations.sql	compose conjunctive safety relations
+union_set	semantic	E75	model/six-peer-conflict/expected/e75-final-inventory.tsv	converge delivered immutable inventory as a set
+union_set	semantic	E121	model/protocol-neutral-evidence/expected/e121-convergence.tsv	converge equal semantic associations while retaining Evidence occurrences
+stratified_difference	semantic	E58	model/experiments/e58-revocation-interpretation/evaluate-definition-relative-results.sql	derive a Definition-relative exclusion from pinned facts
+stratified_difference	semantic	E65	model/experiments/e65-executor-equivalence/evaluate-result-differences.sql	detect set difference between executor Results
+typed_compare	semantic	E55	model/experiments/e55-temporal-axes/evaluate-temporal-trust-results.sql	compare typed temporal values under pinned semantics
+typed_compare	semantic	E57	model/experiments/e57-rotation-continuity/evaluate-binding-applicability.sql	compare typed validity intervals
+positive_closure	semantic	E63	model/experiments/e63-dependency-composition/evaluate-dependency-walk.sql	walk finite positive Definition dependencies
+emit_diagnostic	semantic	E51R	model/experiments/e51r-definition-graph/evaluate-result-graph-edges.sql	emit witness-bearing Conflict Result relations
+emit_diagnostic	semantic	E54	model/experiments/e54-result-envelope/evaluate-conflict-evidence.sql	emit typed diagnostics without private Value leakage
+sql_join	mechanism	E52	model/experiments/e52-context-delegation-safety/evaluate-context-satisfied-relations.sql	SQLite join syntax
+sql_union	mechanism	E63	model/experiments/e63-dependency-composition/evaluate-dependency-walk.sql	SQLite union syntax
+posix_sort	mechanism	E124	model/protocol-neutral-evidence/verify.sh	canonical report sorting mechanism
+oidc_pkce	protocol	E119	model/protocol-neutral-evidence/expected/e119-oidc.tsv	upper-layer protocol mechanism

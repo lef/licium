@@ -1,0 +1,12 @@
+history_id	occurrence_id	semantic_value
+direct	direct-a	value-a
+direct	direct-b	value-b
+direct	direct-c	value-c
+left-nested	left-a	value-a
+left-nested	left-b	value-b
+left-nested	left-c	value-c
+left-nested	left-merge	value-a
+right-nested	right-a	value-a
+right-nested	right-b	value-b
+right-nested	right-c	value-c
+right-nested	right-merge	value-c

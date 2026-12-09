@@ -1,0 +1,5 @@
+case_id	backend	submissions	handler_entries	completed_operations	effect_count	duplicate_submissions	resumed_incomplete	status
+F12F	flat-file	2	2	1	1	1	0	COMPLETED_RETRY_IDEMPOTENT
+F12S	sqlite	2	2	1	1	1	0	COMPLETED_RETRY_IDEMPOTENT
+F13F	flat-file	2	2	1	1	1	1	INTERRUPTED_RETRY_RESUMED
+F13S	sqlite	2	2	1	1	1	1	INTERRUPTED_RETRY_RESUMED

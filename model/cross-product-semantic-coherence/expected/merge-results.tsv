@@ -1,0 +1,2 @@
+merge_request_id	outcome	status	merge_result_ref	target_authority_decision_ref	target_semantics_family	target_semantics_object_ref	target_definition_object_ref	target_context_ref	parent_result_refs
+MRG01	merged	EXPLICIT_MERGE_RESULT	result-merge-001	AUTH02	licium-evaluation-semantics	semantics-002-a	definition-v1	ctx-merge-001	result-employee-a-001,result-father-b-001,result-soc-b-001

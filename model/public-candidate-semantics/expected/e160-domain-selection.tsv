@@ -1,0 +1,3 @@
+selected_domain	entity_id	predicate	value	provenance_id
+corp	lef	display-name	Lef	prov-corp-name
+personal	lef	display-name	Lef	prov-personal-name

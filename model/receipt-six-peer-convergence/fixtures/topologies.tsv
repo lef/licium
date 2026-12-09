@@ -1,0 +1,5 @@
+topology	edge_order
+ring	A>B,B>C,C>D,D>E,E>F,F>A
+star	A>B,B>A,A>C,C>A,A>D,D>A,A>E,E>A,A>F,F>A
+asymmetric-strong	A>B,A>D,B>C,C>A,C>F,D>E,E>B,F>D
+

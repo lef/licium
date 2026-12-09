@@ -1,0 +1,4 @@
+context_id	entity_id	purpose	relationship	acting_role	audience	evaluation_instant	authority_domain
+ctx-employee	lef	employment	member	employee	corp-directory	2026-08-11T12:00:00Z	corp
+ctx-father	lef	parenting	father	parent	family-app	2026-08-11T12:00:00Z	family
+ctx-soc	lef	security-operations	operator	incident-commander	soc-console	2026-08-11T12:00:00Z	corp

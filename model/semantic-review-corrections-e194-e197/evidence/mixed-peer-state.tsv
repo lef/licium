@@ -1,0 +1,13 @@
+direction	peer_id	backend	candidate_count	root_count	publication_count	head_count	verified_result_count	observation_occurrence_count	total_occurrence_count	total_provenance_count	inventory_digest
+forward	peer-1	flat-file	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798
+forward	peer-2	flat-file	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798
+forward	peer-3	flat-file	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798
+forward	peer-4	sqlite	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798
+forward	peer-5	sqlite	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798
+forward	peer-6	sqlite	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798
+reverse	peer-1	flat-file	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798
+reverse	peer-2	flat-file	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798
+reverse	peer-3	flat-file	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798
+reverse	peer-4	sqlite	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798
+reverse	peer-5	sqlite	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798
+reverse	peer-6	sqlite	6	8	13	1	1	2	30	30	0366777e6717cd34c58510fe9f36544e78caad7a4dd91b5bf9fee57c1b65a798

@@ -1,0 +1,6 @@
+rule_id	decision_site	input_condition	output_effect
+RULE01	context-exact-selection	source-head-context-equal	emit-source-relation
+RULE02	head-local-retraction	delegation-retracted	emit-retraction-status-only
+RULE03	head-local-delegation	delegation-active	emit-acting-for-relation
+RULE04	explicit-merge	merge-request-with-three-parent-results	emit-new-result-preserve-parents
+RULE05	unsupported-semantics	head-semantics-family-unsupported	emit-typed-status-no-result

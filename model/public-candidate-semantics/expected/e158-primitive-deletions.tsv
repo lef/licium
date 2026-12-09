@@ -1,0 +1,9 @@
+operation_id	candidate_role	positive_case	positive_observation	deletion_mutation	declared_loss	mutated_observation	loss_detected	decision
+composition	primitive	d-agent	agent-valid/accepted/d-agent	DELETE_COMPOSITION	delegated-relation-missing	agent-valid/rejected/DELEGATION_COMPOSITION_MISSING	1	retain
+emit_diagnostic	result-envelope	ctx-missing	ctx-missing/envelope-equal-1	DELETE_DIAGNOSTIC_OPERATOR	no-semantic-observation-lost	ctx-missing/envelope-equal-1	0	do-not-retain-as-primitive
+positive_fixed_point	primitive	d-chain-two-hop	two-hop-valid/accepted/d-chain-two-hop	DELETE_FIXED_POINT	two-hop-relation-missing	two-hop-valid/rejected/DELEGATION_PARENT_INVALID	1	retain
+projection	primitive	ctx-employee	ctx-employee/result-relations-2	DELETE_PROJECTION	selected-value-missing	ctx-employee/result-relations-0	1	retain
+selection	primitive	ctx-father	ctx-father/non-selected-family-note-0	DELETE_SELECTION	non-selected-value-included	ctx-father/non-selected-family-note-1	1	retain
+set_union	primitive	heads-before-merge	before-merge/heads-root-left+root-right	DELETE_SET_UNION	offline-head-missing	before-merge/head-root-left	1	retain
+stratified_difference	primitive	d-retracted	agent-retracted/rejected/DELEGATION_RETRACTED	DELETE_DIFFERENCE	retracted-delegation-included	agent-retracted/accepted/d-retracted	1	retain
+typed_predicate	primitive	d-expired	agent-expired/rejected/DELEGATION_NOT_VALID_AT_INSTANT	DELETE_TYPED_PREDICATE	expired-delegation-included	agent-expired/accepted/d-expired	1	retain

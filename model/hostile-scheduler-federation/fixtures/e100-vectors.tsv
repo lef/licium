@@ -1,0 +1,4 @@
+valid	tf-v1	root-auth-v1	definition-auth-v1	accepted
+definition-mismatch	tf-v1	root-auth-v1	definition-other	typed-failure
+missing-root	tf-v1	root-missing	definition-auth-v1	typed-failure
+stale-trust	tf-v0	root-auth-v1	definition-auth-v1	typed-failure

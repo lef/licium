@@ -1,0 +1,6 @@
+MISMATCH	MODEL	input.attempted
+MISMATCH	MODEL	input.consumed
+MISMATCH	MODEL	result.provenance
+MISMATCH	MODEL	result.selected
+MISMATCH	MODEL	root.attempted
+MISMATCH	S5_PROFILE	result.summary

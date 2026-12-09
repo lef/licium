@@ -1,0 +1,4 @@
+adapter-order	canonical-result	byte-identical
+consumer-checksum	after-adapters	unchanged
+fresh-runs	all-artifacts	byte-identical
+targeted-regressions	e102-e117	green

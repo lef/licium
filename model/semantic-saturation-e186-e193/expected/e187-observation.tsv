@@ -1,0 +1,6 @@
+case_id	outcome_returned	candidate_count	eligible_observation_count	triggering_identity_rows	later_selected_rows	persistence_attempts	recursive_attempts	status
+O01	1	0	0	0	0	0	0	OUTCOME_ONLY
+O02	1	1	1	0	0	1	0	OBSERVATION_PERSISTED
+O03	1	1	1	0	1	1	0	OBSERVATION_SELECTED
+O04	1	0	0	0	0	1	0	OBSERVATION_STORE_UNAVAILABLE
+O05	1	2	0	0	0	1	0	AUDIT_VIEW_REPRESENTATION_COLLISION

@@ -1,0 +1,3 @@
+root_id	object_id	pinned_representation	replayed_representation	status
+root-a	object-x	bytes-a	bytes-a	REPLAYED_EXACT
+root-b	object-x	bytes-b	bytes-b	REPLAYED_EXACT

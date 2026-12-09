@@ -1,0 +1,7 @@
+peer	backend	validator	bindings	capabilities
+A	sqlite	validator-v1	v1/sem-v1,v1/sem-v2,v2/sem-v2	project,select
+B	sqlite	validator-v2	v1/sem-v1,v2/sem-v2	project,select
+C	sqlite	none	v1/sem-v1,v2/sem-v2	project,select
+D	flat	validator-v1	v1/sem-v1,v1/sem-v2,v2/sem-v2	project,select
+E	flat	validator-v2	v1/sem-v1,v2/sem-v2	select
+F	flat	none	v1/sem-v1	project,select

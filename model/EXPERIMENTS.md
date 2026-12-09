@@ -75,25 +75,70 @@ their recorded expected output. It does not say the design is correct.
   `../docs/pair-tuple-spanner-candidate-mapping.*.md`: two documents that the
   pair / tuple tests read. The Spanner mapping is an unverified desk mapping.
 
-## What is copied, and the one change
+## E88–E197: scripts and fixtures as records
 
-The files are copied from the working repository as they were, with one
-exception. `six-peer-conflict/verify-all.sh` contained an absolute path to
-a home directory in two lines. I replaced that prefix with `"$HOME"`.
+The scripts and fixtures of E88 through E197 are here as well. They are the
+record of what Codex ran in the working repository. Unlike E1–E87, they are
+not arranged to start from this repository alone: they expect `shellcheck`,
+`shellspec`, `yash`, `busybox` and a pinned checkout and profile of a shell
+tooling repository that is not part of this one. Read them together with the
+per-batch records in `batches/`.
 
-Some files link to documents that are not in this repository. Those links do
-not resolve.
+- `hostile-scheduler-federation/` (E88–E101)
+- `protocol-neutral-evidence/`, `oidc-evidence-topologies/`,
+  `authentication-evidence-resolution/`, `collision-result-transport/`
+- `receipt-six-peer-convergence/` (E140–E147)
+- `evaluation-algebra-validator/`, `public-candidate-semantics/`,
+  `cross-product-semantic-coherence/`, `semantic-composition-audit/`
+- `core-v1-integration/`, `conformance-pilot/`, `core-modeling-s3/`,
+  `core-modeling-s4/`, `core-modeling-s6/`, `experiment-contract/`
+- `semantic-saturation-e186-e193/`, `semantic-review-corrections-e194-e197/`
+
+## The working records
+
+These are kept because they are the important record of how the work went,
+including the dead ends.
+
+- `reviews/` holds 130 review documents written along the way.
+- `worklogs/` holds 68 work logs.
+- `prepublic-p4-wider/`, `prepublic-p4-wider-2/` and `prepublic-p4-full14/`
+  hold the outputs of the TLC runs before publication. `tlc-runs/` is the
+  summary of the seven scenarios taken from them.
+- `prepublic-agreement/`, `prepublic-literal-bridge/` and
+  `prepublic-multihead/` hold the working records behind the agreement
+  proofs and the multi-head model.
+
+## What is copied, and what was changed
+
+The files are copied from the working repository as they were, with these
+exceptions.
+
+- Absolute paths to a home directory were replaced with `$HOME`, and the
+  name of one private repository with `<private-cs-repo>`. This touches
+  about 350 files, almost all of them outputs of runs.
+- In `semantic-saturation-e186-e193/`, a script and a fixture use a home
+  path as a pattern that must never appear in output. There the path became
+  `/home/example`, and the two matching lines of `EXPECTED-MANIFEST.tsv`
+  were updated to the new checksums.
+- `six-peer-conflict/verify-all.sh` contained an absolute path to a home
+  directory in two lines. I replaced that prefix with `"$HOME"`.
+
+Because of the first change, other checksum lists inside the records
+(`*.sha256`, manifests) can disagree with the files next to them. The lists
+are left as they were recorded.
+
+The records name the working repository, `licium-private`, and files in it
+that are not here. Those links do not resolve.
 
 ## What is not here
 
-- **`verify-all.sh` in the two directories above was not run by me.** It
-  also needs `shellcheck`, `shellspec`, `yash`, `busybox` and a pinned
-  profile from another repository. I ran `verify.sh` and `self-test.sh`
-  only.
-- **The scripts and fixtures of E88–E197 are not included yet.** For E88–E101
-  the first half ran here and the second half stopped on a file that differs
-  from the public copy. E140–E147 needs tools I do not have here. I have not
-  tried the rest. Their per-batch records are in `batches/`.
-- **Large run outputs are not included.** Five working directories hold
-  about 80,000 files and more than 400 MB, mostly outputs of runs, and
+- **`verify-all.sh` in `six-peer-conflict/` and `filesystem-sync-contract/`
+  was not run by me.** It needs the same tools as E88–E197. I ran
+  `verify.sh` and `self-test.sh` only.
+- **The requests to Codex before publication, and what Codex returned round
+  by round, are not included.** Their results are in `tlc-runs/`,
+  `multihead-tlaps/`, `npeer-proofs/`, `multihead-bridge/`,
+  `multihead-liveness/` and `first-reader/`.
+- **Five working directories of large run outputs are not included.** They
+  hold about 80,000 files and more than 400 MB, mostly outputs of runs, and
   thousands of them contain local paths.

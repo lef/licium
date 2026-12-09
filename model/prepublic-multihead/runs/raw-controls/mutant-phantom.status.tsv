@@ -1,0 +1,2 @@
+case	exit	limit_s	elapsed_ms	raw_sha256
+mutant-phantom	12	45	2501	536c4d3ce6e35e327cff50b64656b283489672897956f39d7779b35de5229a33

@@ -1,0 +1,5 @@
+case_id	receipt_ref	definition_ref	required_prior_receipt
+unknown-later-validator	receipt-unknown-later	definition-unknown	receipt-unknown-old
+unknown-old-validator	receipt-unknown-old	definition-unknown	receipt-unknown-old
+v1-historical-after-v2	receipt-v1	definition-v1	receipt-v1
+v2-current	receipt-v2	definition-v2	receipt-v2

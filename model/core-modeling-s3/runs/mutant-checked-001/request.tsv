@@ -1,0 +1,2 @@
+configuration	mutant-checked
+expected_invariant	UseCondition

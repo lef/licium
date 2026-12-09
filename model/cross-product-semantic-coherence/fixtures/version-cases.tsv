@@ -1,0 +1,6 @@
+case_id	authority_input_ref	requested_semantics_family	requested_exact_version	requested_semantics_object_ref	actual_manifest_ref
+VC01	legacy-e156-version-binding	licium-evaluation-semantics	0.0.2	semantics-002-a	model/public-candidate-semantics/VERSION-MANIFEST.tsv
+VC02	AUTH01	licium-evaluation-semantics	0.0.1	semantics-001-a	model/public-candidate-semantics/VERSION-MANIFEST.tsv
+VC03	AUTH02	licium-evaluation-semantics	0.0.2	semantics-002-a	model/public-candidate-semantics/VERSION-MANIFEST.tsv
+VC04	AUTH02	licium-evaluation-semantics	0.0.2	semantics-002-b-undeclared	model/public-candidate-semantics/VERSION-MANIFEST.tsv
+VC05	AUTH03	licium-evaluation-semantics	0.0.2	semantics-002-b-rewrite	model/public-candidate-semantics/VERSION-MANIFEST.tsv

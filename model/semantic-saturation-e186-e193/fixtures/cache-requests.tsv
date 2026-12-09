@@ -1,0 +1,15 @@
+case_id	request_mode	entry_id	cache_present	request_domain	knowledge_cut	definition_ref	profile_ref	context_ref	semantics_ref	authority_decision_ref	receipt_ref	evaluator_semantics	transport
+C01	explicit-old	cache-success	1	domain-a	cut-1	definition-1	profile-1	context-1	semantics-1	authority-accepted	receipt-1	evaluator-1	local
+C02	ambient-current	cache-success	1	domain-a	cut-2	definition-1	profile-1	context-1	semantics-1	authority-accepted	receipt-1	evaluator-1	local
+C03	explicit-old	cache-success	1	domain-a	cut-1	definition-2	profile-1	context-1	semantics-1	authority-accepted	receipt-1	evaluator-1	local
+C04	explicit-old	cache-success	1	domain-a	cut-1	definition-1	profile-2	context-1	semantics-1	authority-accepted	receipt-1	evaluator-1	local
+C05	explicit-old	cache-success	1	domain-a	cut-1	definition-1	profile-1	context-2	semantics-1	authority-accepted	receipt-1	evaluator-1	local
+C06	explicit-old	cache-success	1	domain-a	cut-1	definition-1	profile-1	context-1	semantics-2	authority-accepted	receipt-1	evaluator-1	local
+C07	explicit-old	cache-success	1	domain-a	cut-1	definition-1	profile-1	context-1	semantics-1	authority-rejected	receipt-1	evaluator-1	local
+C08	explicit-old	cache-success	1	domain-a	cut-1	definition-1	profile-1	context-1	semantics-1	authority-accepted	receipt-2	evaluator-1	local
+C09	explicit-old	cache-success	1	domain-a	cut-1	definition-1	profile-1	context-1	semantics-1	authority-accepted	receipt-1	evaluator-2	local
+C10	explicit-old	cache-success	0	domain-a	cut-1	definition-1	profile-1	context-1	semantics-1	authority-accepted	receipt-1	evaluator-1	local
+C11	foreign-evidence	cache-success	1	domain-b	cut-1	definition-1	profile-1	context-1	semantics-1	authority-accepted	receipt-1	evaluator-1	foreign-evidence
+C12	explicit-negative	cache-collision	1	domain-a	cut-collision	definition-1	profile-1	context-1	semantics-1	authority-accepted	receipt-collision	evaluator-1	local
+C13	explicit-new	cache-success	1	domain-a	cut-2	definition-1	profile-1	context-1	semantics-1	authority-accepted	receipt-1	evaluator-1	local
+C14	explicit-negative	cache-collision	0	domain-a	cut-collision	definition-1	profile-1	context-1	semantics-1	authority-accepted	receipt-collision	evaluator-1	local

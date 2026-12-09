@@ -1,0 +1,4 @@
+definition-mismatch	evaluation	typed-failure
+missing-root	evaluation	typed-failure
+stale-trust	ambient-latest	forbidden
+trust-revision	tf-v1	pinned

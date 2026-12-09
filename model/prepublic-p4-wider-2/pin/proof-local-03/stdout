@@ -1,0 +1,22 @@
+(* module "P4LocalSuccess": 218 total obligations *)
+Fatal error: Not enough heap memory to reserve minor heaps
+Aborted
+Fatal error: Not enough heap memory to reserve minor heaps
+Aborted
+(* created new ".tlacache/P4LocalSuccess.tlaps/P4LocalSuccess.thy" *)
+(* fingerprints written in ".tlacache/P4LocalSuccess.tlaps/fingerprints" *)
+(*      operation | time (seconds) *)
+(* ---------------+--------------- *)
+(*        parsing | 0.807343       *)
+(*       analysis | 0.976338       *)
+(*     generation | 0.000000       *)
+(* simplification | 0.013231       *)
+(*     formatting | 0.000000       *)
+(*    interaction | 118.488073     *)
+(*       checking | 0.000003       *)
+(*     fp_loading | 0.000000       *)
+(*      fp_saving | 0.000000       *)
+(*     fp_compute | 0.000000       *)
+(*          other | 0.363026       *)
+(* ---------------+--------------- *)
+(*          total | 120.648021     *)

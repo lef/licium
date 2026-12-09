@@ -1,0 +1,5 @@
+receipt-forged	ACCEPTED
+receipt-future-v1	UNKNOWN_SCHEMA
+receipt-future-v2	ACCEPTED
+receipt-known-v1	ACCEPTED
+receipt-unsupported-v1	UNSUPPORTED_SEMANTICS
