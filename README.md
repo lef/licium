@@ -1,14 +1,62 @@
 # Licium
 
-**Identity as key-value. No User table.**
-Starts small like SQLite. Scales with the backend.
+**Identity as key-value. No User table.**  
+**A git-like identity model.**
+
+Key:Value pairs accumulate and are never rewritten.  
+Like git, each peer holds history and writes independently, and the past and the disagreements are kept as they are.  
+Starts small like SQLite. Designed to scale by changing the backend.
 
 [日本語](README.ja.md)
 
-An ISO standard defines identity in one sentence: "a set of attributes related to an entity."
-A set of attributes is just Key:Value pairs. So I threw away the User table.
+**In one phrase: git for identity.**
+A directory service holds the current values and rewrites them. Licium accumulates pairs and assembles the state each time you look. So you can go back to the past, and disagreements do not disappear.
 
-Then, before writing a single line of the implementation, I poured a very large number of AI-agent tokens into trying to break the design. Nobody normally does this for an identity store.
+## What is this?
+
+An ISO standard defines identity in one sentence: "a set of attributes related to an entity."
+A set of attributes is just Key:Value pairs. So I threw away the User table. Here is everything it stores:
+
+```text
+ID -> { Value, Value, Value, ... }
+```
+
+Put what you know about Alice in as pairs.
+
+```text
+alice -> employee-number:12345
+alice -> department:security-operations
+alice -> work-email:alice@example.com
+alice -> public-key:key-7
+alice -> manager-id:manager-42
+```
+
+No identity is stored. An identity appears when you look through a Definition.
+
+```text
+Employment Definition  ->  employee number, department, relation to manager
+Login Definition       ->  work email, public key
+```
+
+Pairs are never rewritten. They accumulate, and if you know git, the way they accumulate reads almost as it is.
+
+```text
+Object   immutable data holding pairs. Once stored, it never changes
+Root     a snapshot saying "these are all the Objects at this point". It points to its parent Root (a git commit)
+Head     an accepted Root that is not yet anyone's parent (the tip of a git branch)
+
+R1 <- R2 <- R3     Head A
+        ^
+        └-- R4     Head B
+```
+
+R3 and R4 both continue R2, and both are valid tips. Licium does not drop either one. It evaluates with both as input.
+
+Time series have stores shaped for time series. Geodata has stores shaped for geodata. Identity has always bent itself to fit rows in an RDB or a tree in a directory. Licium does the reverse and derives the shape of the storage from the definition of identity.
+
+## Does it hold up?
+
+Before writing a single line of the real implementation (Rust), I poured a very large number of AI-agent tokens into trying to break the design. This is not normally done for an identity store.
 
 - **197 batches of experiments** (shell, SQLite, flat-file), up to 6 peers and 72 delivery schedules.
 - **Exhaustive state search** (TLC). For each fixed scenario, the machine visited every reachable state. The largest one (3 peers, 2 slots each) has 17,585,261 states at depth 35, with zero violations of the checked invariants. All 5 deliberately broken designs were caught.
@@ -29,54 +77,7 @@ sh model/run-reference-slice-tests.sh
 
 If you can break it, please tell me. What I want now is [counterexamples](#counterexamples-please) more than users.
 
-> **Pre-implementation concept release.** The Rust implementation comes next. The order was code experiments first, TLA+ verification later.
-> Much of the experiments, models, proofs and documents was written with LLMs (mainly Codex, also Claude). That is why the claims rest not on what an LLM says but on checks anyone can re-run.
-
-## What is this?
-
-A model of an identity store that holds identity as pairs, not rows or trees. Here is everything it stores:
-
-```text
-ID -> { Value, Value, Value, ... }
-```
-
-There is no User record. Put what you know about Alice in as pairs.
-
-```text
-alice -> employee-number:12345
-alice -> department:security-operations
-alice -> work-email:alice@example.com
-alice -> public-key:key-7
-alice -> manager-id:manager-42
-```
-
-No identity is stored. An identity appears when you look through a Definition.
-
-```text
-Employment Definition  ->  employee number, department, relation to manager
-Login Definition       ->  work email, public key
-```
-
-Time series have stores shaped for time series. Geodata has stores shaped for geodata. Identity has always bent itself to fit rows in an RDB or a tree in LDAP. Licium does the reverse and derives the shape of the storage from the definition of identity.
-
-In familiar terms:
-
-| Familiar term | In Licium |
-|---|---|
-| a user row | ID |
-| an attribute | a Key:Value pair |
-| SCIM schema, claim mapping | Definition |
-| replica | Head |
-
-What it fixes is only the logical shape: pairs. Which backend holds them, and which protocol sits on top, are both kept apart from the model.
-
-```text
-protocol   OIDC, M2M, ...             replaceable
-   |
- model     ID -> Values, Definition   Licium is only this
-   |
-backend    SQLite, flat-file, ...     replaceable
-```
+> **Pre-implementation concept release.** The Rust implementation comes next (see [What comes next](#what-comes-next)). Much of the experiments, models, proofs and documents was written with LLMs (mainly Codex, also Claude), so the claims rest not on what an LLM says but on checks anyone can re-run.
 
 ## What's different
 
@@ -110,25 +111,8 @@ Identity tolerates a delay of seconds (a token usually stays valid for minutes o
       └ disagreement is not erased; it stays as a Conflict, and no winner is picked silently
 ```
 
-<details>
-<summary>Object, Root, Head (if you know git, these read almost as they are)</summary>
-
-```text
-Object   immutable data holding pairs. Once stored, it never changes
-Root     a snapshot saying "these are all the Objects at this point". It points to its parent Root (a git commit)
-Head     an accepted Root that is not yet anyone's parent (the tip of a git branch)
-
-R1 <- R2 <- R3     Head A
-        ^
-        └-- R4     Head B
-```
-
-Because a Root points to its parent, the whole is a graph and not a single line. R3 and R4 both continue R2, and both are valid tips. Licium does not drop either one. The set of Heads (the HeadSet) is the input to evaluation, as it is.
-
-</details>
-
-- **Even the schema is data.** A Definition, and a Definition about Definitions, live in the same store, with no special meta hierarchy. So an evaluation can pin which Definition it looked through, and a later schema change never silently reinterprets a past result.
-- **Convergence is not assumed.** While checking distribution with git and jj as references, not only multi-master but also **multi-head** without convergence came into view. Heads stay plural, and the set of Heads is the input to evaluation.
+- **Even the schema is data.** The definition of "what an employee number is" goes in as the same kind of pair as the employee number itself. So a change to a definition stays in the history, and an evaluation can pin which Definition it looked through. A later schema change never silently reinterprets a past result.
+- **Convergence is not assumed.** When two sites write different things about the same person, neither overwrites the other. Both are kept side by side, and both are input when you look (multi-head).
 - **Pairs are the shape the cloud knows best how to scale.** DynamoDB, Bigtable and FoundationDB are key-value stores, and Spanner and CockroachDB are built on a key-value layer. Licium is a model and not an engine, so I expect the same model to grow by changing the backend (it has not yet run on a distributed key-value store).
 
 ### 2. Then I tried to break it, before any implementation
@@ -150,7 +134,13 @@ One person could do this much because AI agents (mainly Codex) burned a very lar
 
 - The design settled by the experiments was rewritten in mathematics (TLA+), not in code.
 - The normal case of one fixed scenario (2 peers, 2 slots each, one claim) was explored exhaustively with TLC: 203,441 states generated, 68,041 distinct, with no violation of the checked invariants and no deadlock.
-- The scenario was then widened: the same Root arriving twice and three times (98,369 and 128,697), one more row (335,037), 3 slots (402,397), and 3 peers (382,509 with 1 slot each; 17,585,261 at depth 35 with 2 slots each). Each was explored to the end with no violation. The run records are in [`model/tlc-runs/`](model/tlc-runs/).
+- The scenario was then widened, and each one was explored to the end with no violation. The run records are in [`model/tlc-runs/`](model/tlc-runs/).
+  - the same Root arriving twice: **98,369 states**
+  - the same Root arriving three times: **128,697 states**
+  - one more row: **335,037 states**
+  - 3 slots: **402,397 states**
+  - 3 peers, 1 slot each: **382,509 states**
+  - 3 peers, 2 slots each: **17,585,261 states, depth 35**
 - The two 3-peer runs, however, finished by resuming from a checkpoint. In the 17,585,261-state run the JVM crashed on JDK 17 (cause unknown), and the rest was run on JDK 21. For these two, the raw output is not in the repository, only the receipts. All of this is from one machine.
 - Five configurations with a deliberately injected defect each produced a counterexample.
 - Proofs were written for 4 modules and 8 theorems, and TLAPS checked all 417 proof obligations. TLC fixes a scenario and counts through its states one by one. A proof covers what lies outside that: it holds however many steps a behaviour takes. What these proofs cover is conditional safety on a fixed small model (2 peers, 4 slots).
@@ -204,17 +194,66 @@ Other findings:
 - **Stay loosely coupled to protocols.** The Licium core does not know OIDC. A protocol sits on a replaceable adapter. SAML and other protocols should fit the same boundary, but that has not been tried yet.
 - **Explain afterwards.** Pin which Roots, which Definition and which inputs were used, and the evaluation reproduces. If an input is missing, it stops and never returns a plausible answer.
 
+In familiar terms:
+
+| Familiar term | In Licium |
+|---|---|
+| a user row | ID |
+| an attribute | a Key:Value pair |
+| SCIM schema, claim mapping | Definition |
+
+What it fixes is only the logical shape: pairs. Which backend holds them, and which protocol sits on top, are both kept apart from the model.
+
+```text
+protocol   OIDC, M2M, ...             replaceable
+   |
+ model     ID -> Values, Definition   Licium is only this
+   |
+backend    SQLite, flat-file, ...     replaceable
+```
+
 The reference implementation today is not a product prototype. It confirms that the concept runs, and it stays as a comparison oracle after the Rust implementation exists.
+
+## Where is this going?
+
+This section is not about results. It is about what kind of model this is, and where it leads.
+
+**At the top I called this git for identity.** To be exact, the reference point is jj (Jujutsu), the generation after git. git cannot move on until a conflict is resolved. jj can hold a conflict inside the history as it is. That is what Licium follows.
+
+Directory services stand on a view of the world that goes back to X.500. There is a tree whose shape a schema decides, and it holds the current values and rewrites them. Licium accumulates pairs and never rewrites them. A schema is made of the same pairs. Disagreement is kept, not erased. State is not something stored. It is the result of looking at certain Heads through a certain Definition. A directory service does keep a record of changes, but there is no operation that takes the state at an arbitrary past point back out of it (only partial means, such as restoring a deleted object or restoring from a backup). It is close to a shared folder with no version control and only a change log. Licium brings version control to identity. Any point in the history that is kept can be taken out. And there is no single central truth: each peer holds its own history, and peers exchange it. The smallness follows SQLite. The way data is held follows git and jj.
+
+I expect the following to come out of that.
+
+- **Conventions move from server internals into data.** Directory services can talk to each other because everyone shares the same protocol and a fixed schema. The Licium store does not know what `cn` is. A schema for people, a SCIM schema and an OIDC claim set all become Definitions that can be distributed and versioned. git does not know programming languages either.
+- **A directory becomes one view, not the store.** From the same pairs you can lay out an LDAP-shaped tree, a relation graph and an HR roster side by side. LDAP becomes a bridge to the world so far, though not a thin one (see below).
+- **Organisations become able to hold identity data together.** X.500 included a distributed directory across organisations in its design, but that never spread. In practice, synchronising directories across organisations has hardly ever worked. What worked was federation, which passes a claim at the moment of login, guest accounts created on the other side, one-way provisioning, and a one-off migration at a merger. With a store that can exchange history, a merger, a secondment or an outsourcing contract, where both sides believe they are right, can be held as Heads standing side by side, with neither overwriting the other.
+- **Schema migration goes away.** Old pairs stay correct under the old Definition, and a new Definition reads both. When a schema changes later, past results are not silently reinterpreted.
+- **Time becomes an ordinary operation.** "What were the permissions that day?", "why is this the value?" and "undo" are basic operations of the store, not auditing added afterwards.
+- **It fits a world where writers are not only human administrators.** Agents, devices and remote sites each write, and meet later. Identity tolerates seconds of delay, so that is enough.
+
+Something is given up in exchange: the simplicity of answering "the value is X" at once, and the comfort that everyone sees the same shape. The store carries no interoperability. Conventions of Definitions and views win it back, and that is where the design work lies from here. A protocol such as LDAP, which shows the shape of the data itself to its client, will not get away with a thin adapter the way OIDC did. I see that less as a flaw than as a difference of generation.
+
+If pairs accumulate and are never rewritten, will this grow without bound? That question is expected, and it has been thought about. The reference point here is restic / rustic, the backup tools. Because data is immutable and uniquely determined, old history can be packed together and moved to cheap, slow storage (cold). What stays at hand is what the current evaluation needs, plus an index that can be rebuilt. When the past is needed, it is fetched from cold. Moving to cold is not discarding. What gets removed is only what was explicitly decided not to be kept from some point on. What to keep (retention) and actually removing what was decided not to be kept (prune) are designed as two sides of one decision. A request to erase personal data is handled inside that same decision. When it collides with a duty to keep records for audit, the collision is shown as a conflict, not silently settled one way. Being able to tell that an object is absent, as absent, is the footing for this. This is a design direction. It has not been built or tested.
+
+### What comes next
+
+What exists today is the model and a throwaway reference implementation (shell and SQLite) that checks it. The real implementation will be written in Rust, and has not been started.
+
+1. **Now.** Publish the concept and collect counterexamples. This is the cheapest time to fix the design, before the implementation.
+2. **Next.** Write the core in Rust. Rust is chosen so that types keep "a value that has passed the checks so far" from being mistaken for one that has not. The first step replaces only one part of the reference implementation with Rust and compares it against the rest using the same checks. The shell code will not be translated line by line.
+3. **After that.** A backend on a distributed Key:Value store, an adapter per protocol, and directory-shaped views. Moving old history to cold storage, and retention, are built here too.
+
+No dates are set.
 
 ## What has not been checked yet
 
-Full disclosure: every weakness I know of, and everything not yet checked, is listed here. This is where feedback is most wanted.
+This is where feedback is most wanted.
 
 - The proofs in the package start from a given set of Roots. How Heads are determined is proved only for two fixed shapes, not for DAGs of arbitrary shape and not for arbitrary Definitions.
 - The multi-head model and the agreement proofs are connected only conditionally. Having the same Heads is not enough. That one correctly realises the other (a refinement) is not shown.
 - That everything eventually reaches everyone and lines up was only checked with TLC, with 2 peers and under weak fairness. It is not proved. Nor is it a guarantee that a network delivers.
 - The TLC results are per fixed scenario. Nothing larger than 3 peers with 2 slots each has been exhausted.
-- A pin is fixed as a label inside the model. Whether a request for a different pin gives the same is unconfirmed.
+- A pin (the specification that fixes which inputs an evaluation uses) is fixed as a label inside the model. Whether a request for a different pin gives the same is unconfirmed.
 - The proofs are about the model, not about a Rust implementation that does not exist yet. The correspondence between model and implementation is not shown.
 - How to express a Conflict between Heads that never converge, and the default result under a Conflict, are undecided.
 - How to express uniqueness constraints (no two people with the same email, for example) is undecided.
@@ -225,7 +264,7 @@ Full disclosure: every weakness I know of, and everything not yet checked, is li
 
 From here on this is expectation, not result.
 
-**It should run on a distributed key-value store.** At its centre the model asks three things of a backend: insert an immutable Object without collision, read a pinned Root consistently, and update Current conditionally. The demand is small enough that a reference slice made of a POSIX shell and `sqlite3` passes its checks in a few seconds. Mapped on paper against Spanner's documented capabilities, they look sufficient. That is unverified on a real instance, and nothing about speed has been measured. The judge will be the same black-box checks that scored 83/83 on SQLite.
+**It should run on a distributed key-value store.** At its centre the model asks three things of a backend: insert an immutable Object without collision, read a pinned Root consistently, and update Current (the marker that points at the present tips) conditionally. The demand is small enough that a reference slice made of a POSIX shell and `sqlite3` passes its checks in a few seconds. Mapped on paper against Spanner's documented capabilities, they look sufficient. That is unverified on a real instance, and nothing about speed has been measured. The judge will be the same black-box checks that scored 83/83 on SQLite.
 
 **The ground for showing Conflict is already there.** Heads standing side by side are not, by themselves, a Conflict. A Conflict is a result of evaluation, and it can be kept as ordinary data together with its grounds. What remains undecided is its representation and the default result.
 

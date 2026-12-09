@@ -1,14 +1,62 @@
 # Licium
 
-**Identity as key-value. No User table.**
-SQLite のように小さく始められ、backend を替えればスケールします。
+**Identity as key-value. No User table.**  
+**A git-like identity model.**
+
+Key:Value の対を積み上げて、書き換えません。  
+git のように、peer それぞれが履歴を持って独立に書き、過去も食い違いもそのまま持ちます。  
+SQLite のように小さく始められ、backend を替えてスケールさせる設計です。
 
 [English](README.md)
 
-identity の定義は、ISO の規格に一文で書いてあります。「entity に関連する属性の集合」。
-集合なら、Key:Value の対で書けます。だから User table を捨てました。
+**ひとことで言えば、identity の git です。**
+directory service は、いまの値を持ち、それを書き換えます。Licium は対を積み上げ、見るたびに状態を組み立てます。だから過去に戻れて、食い違いも消えません。
 
-そして実装を一行も書く前に、AI agent に大量の token を注ぎ込んで、この設計を壊しにいきました。identity store の設計に、ふつうここまではしません。
+## これは何？
+
+identity の定義は、ISO の規格に一文で書いてあります。「entity に関連する属性の集合」。
+集合なら、Key:Value の対で書けます。だから User table を捨てました。保存するのはこれだけです。
+
+```text
+ID -> { Value, Value, Value, ... }
+```
+
+Alice について知っていることを、対で入れます。
+
+```text
+alice -> employee-number:12345
+alice -> department:security-operations
+alice -> work-email:alice@example.com
+alice -> public-key:key-7
+alice -> manager-id:manager-42
+```
+
+identity は保存されていません。Definition で見たときに現れます。
+
+```text
+Employment Definition  ->  社員番号、部署、上司との関係
+Login Definition       ->  勤務先メール、公開鍵
+```
+
+対は書き換えずに積み上げます。積み上げ方は、git を知っていればほぼそのまま読めます。
+
+```text
+Object   対を入れた、不変の data です。一度入れたら変わりません
+Root     「この時点の Object はこれで全部」という snapshot です。親の Root を指します（git の commit）
+Head     受理された Root のうち、まだ誰の親にもなっていない先端です（git の branch の先端）
+
+R1 <- R2 <- R3     head A
+        ^
+        └-- R4     head B
+```
+
+R3 と R4 はどちらも R2 の続きで、どちらも正しい先端です。Licium はここで片方を捨てず、両方を材料にして評価します。
+
+時系列には時系列の store があり、地理には地理の store があります。identity はずっと、RDB の行や directory の木に自分を合わせてきました。Licium は逆に、identity の定義から storage の形を決めます。
+
+## 本当に成り立つの？
+
+本物の実装（Rust）を一行も書く前に、AI agent に大量の token を注ぎ込んで、この設計を壊しにいきました。identity store の設計に、ふつうここまではしません。
 
 - **197 batch の実験**（shell、SQLite、flat-file）。6 peer、72 通りの配送順まで。
 - **取りうる状態の総当たり**（TLC）。場面を固定して、到達できる状態を機械が全部たどりました。いちばん大きい場面（3 peer、各 2 slot）は 17,585,261 状態、深さ 35 で、検査した不変条件への違反はゼロでした。わざと壊した 5 つの設計はすべて捕まえました。
@@ -29,54 +77,7 @@ sh model/run-reference-slice-tests.sh
 
 壊せたら、ぜひ教えてください。いま欲しいのは利用者よりも[反例](#反例をください)です。
 
-> **Pre-implementation concept release.** Rust の実装はこの次に来ます。順番は、code の実験が先、TLA+ による検証が後です。
-> 実験、model、証明、文書の多くは LLM（主に Codex、Claude も）と一緒に書きました。だから主張は LLM の言葉ではなく、誰でも再実行できる検査に預けています。
-
-## これは何？
-
-identity を、行でも木でもなく、対で持つ store の model です。保存するのはこれだけです。
-
-```text
-ID -> { Value, Value, Value, ... }
-```
-
-User という record はありません。Alice について知っていることを、対で入れます。
-
-```text
-alice -> employee-number:12345
-alice -> department:security-operations
-alice -> work-email:alice@example.com
-alice -> public-key:key-7
-alice -> manager-id:manager-42
-```
-
-identity は保存されていません。Definition で見たときに現れます。
-
-```text
-Employment Definition  ->  社員番号、部署、上司との関係
-Login Definition       ->  勤務先メール、公開鍵
-```
-
-時系列には時系列の store があり、地理には地理の store があります。identity はずっと、RDB の行や LDAP の木に自分を合わせてきました。Licium は逆に、identity の定義から storage の形を決めます。
-
-いつもの言葉に置き換えると、こうなります。
-
-| いつもの言葉 | Licium では |
-|---|---|
-| user の行 | ID |
-| 属性 | Key:Value の対 |
-| SCIM schema、claim mapping | Definition |
-| replica | Head |
-
-決めるのは「対である」という論理の形までです。それをどの backend に置くかも、上にどの protocol を載せるかも、model からは切り離してあります。
-
-```text
-protocol   OIDC、M2M、...            差し替えられます
-   |
- model     ID -> Values、Definition   Licium はここだけです
-   |
-backend    SQLite、flat-file、...     差し替えられます
-```
+> **Pre-implementation concept release.** Rust の実装はこの次に来ます（[このあとの予定](#このあとの予定)）。実験、model、証明、文書の多くは LLM（主に Codex、Claude も）と一緒に書いたので、主張は LLM の言葉ではなく、誰でも再実行できる検査に預けています。
 
 ## 何がすごいの？
 
@@ -110,25 +111,8 @@ identity は秒単位の遅れを許します（token もふつう数分〜数�
       └ 食い違いは消えずに Conflict として残り、勝者は黙って選ばれません
 ```
 
-<details>
-<summary>Object、Root、Head（git を知っていればほぼそのまま読めます）</summary>
-
-```text
-Object   対を入れた、不変の data です。一度入れたら変わりません
-Root     「この時点の Object はこれで全部」という snapshot です。親の Root を指します（git の commit）
-Head     受理された Root のうち、まだ誰の親にもなっていない先端です（git の branch の先端）
-
-R1 <- R2 <- R3     head A
-        ^
-        └-- R4     head B
-```
-
-Root が親を指すので、全体は一本の列ではなく graph になります。R3 と R4 はどちらも R2 の続きで、どちらも正しい先端です。Licium はここで片方を捨てず、head の集合をそのまま評価の入力にします。
-
-</details>
-
-- **schema さえ data です。** Definition も、Definition についての Definition も同じ store に入り、特別な meta の階層はありません。だから評価は「どの Definition で見たか」まで固定でき、あとで schema が変わっても、過去の結果が黙って読み替えられることはありません。
-- **収束を前提にしません。** git と jj を参考に分散の検証をしていくと、multi-master だけでなく、収束なしの **multi-head** も視野に入りました。head が複数のまま、その集合を入力にして評価します。
+- **schema さえ data です。** 「社員番号とは何か」という定義も、社員番号そのものと同じ対として入っています。だから定義の変更も履歴に残り、評価は「どの Definition で見たか」まで固定できます。あとで schema が変わっても、過去の結果が黙って読み替えられることはありません。
+- **収束を前提にしません。** 二つの拠点が同じ人について違うことを書いても、どちらかで上書きしません。両方を並べたまま持ち、見るときに両方を材料にします（multi-head）。
 - **対は、クラウドが最もよくスケールさせ方を知っている形です。** DynamoDB、Bigtable、FoundationDB はもちろん、Spanner や CockroachDB も Key:Value の層の上に建っています。Licium は engine ではなく model なので、backend を替えれば同じ model がそのまま大きくなると見込んでいます（分散 KVS の上ではまだ動かしていません）。
 
 ### 2. それを、実装の前に壊しにいきました
@@ -150,7 +134,13 @@ Root が親を指すので、全体は一本の列ではなく graph になり�
 
 - 実験で固めた設計を、code ではなく数学の言葉（TLA+）で書き直しました。
 - 固定した一つの場面（2 peer、各 2 slot、claim 一つ）の正常系を、TLC で尽くしました。生成 203,441、distinct 68,041 で、検査した不変条件への違反も deadlock もありませんでした。
-- そこから場面を広げました。同じ Root が二度、三度届く場面（98,369 と 128,697）、行を一つ足した場面（335,037）、3 slot の場面（402,397）、3 peer の場面（各 1 slot で 382,509、各 2 slot で 17,585,261、深さ 35）です。どれも最後まで尽くし、違反はありませんでした。実行記録は [`model/tlc-runs/`](model/tlc-runs/) にあります。
+- そこから場面を広げ、どれも最後まで尽くしました。違反はありませんでした。実行記録は [`model/tlc-runs/`](model/tlc-runs/) にあります。
+  - 同じ Root が二度届く場面: **98,369 状態**
+  - 同じ Root が三度届く場面: **128,697 状態**
+  - 行を一つ足した場面: **335,037 状態**
+  - 3 slot の場面: **402,397 状態**
+  - 3 peer、各 1 slot の場面: **382,509 状態**
+  - 3 peer、各 2 slot の場面: **17,585,261 状態、深さ 35**
 - ただし 3 peer の二つは、途中の checkpoint から再開して終えたものです。17,585,261 状態の方は JDK 17 で JVM が落ち（原因は分かっていません）、JDK 21 に替えて続きを走らせました。この二つは生の出力が repository に無く、受領記録だけです。どれも一台の機械での結果です。
 - わざと欠陥を入れた設計を 5 構成つくると、すべてで反例が出ました。
 - 4 モジュール、8 定理の証明を書き、TLAPS が 417 の proof obligation をすべて検査しました。TLC は場面を固定して、状態を一つずつ数え尽くします。証明はその外側、つまり何手続いても成り立つことを示します。対象は固定した小さな model（2 peer、4 slot）上の条件付きの安全性です。
@@ -204,17 +194,66 @@ TLA+ は、AWS が S3 や DynamoDB の設計を確かめるのに使ったこと
 - **protocol とは疎結合です。** Licium の core は OIDC を知りません。protocol は差し替えられる adapter の上に載ります。SAML などほかの protocol も同じ境界に載るはずですが、まだ試していません。
 - **あとから説明できます。** どの Root を、どの Definition で、どの入力で見たかを固定すれば、評価は再現します。入力が欠けていれば、もっともらしい答えを返さずに止まります。
 
+いつもの言葉に置き換えると、こうなります。
+
+| いつもの言葉 | Licium では |
+|---|---|
+| user の行 | ID |
+| 属性 | Key:Value の対 |
+| SCIM schema、claim mapping | Definition |
+
+決めるのは「対である」という論理の形までです。それをどの backend に置くかも、上にどの protocol を載せるかも、model からは切り離してあります。
+
+```text
+protocol   OIDC、M2M、...            差し替えられます
+   |
+ model     ID -> Values、Definition   Licium はここだけです
+   |
+backend    SQLite、flat-file、...     差し替えられます
+```
+
 いまある参照実装は製品の試作ではなく、コンセプトが動くことの確認です。Rust 実装ができたあとも、比較の oracle として残します。
+
+## どこへ向かうの？
+
+ここは確かめた結果ではなく、この model がどういうもので、どこへ向かうのかの話です。
+
+**冒頭で「identity の git」と書きました。** 正確には、手本は git の次の世代にあたる jj（Jujutsu）です。git は食い違いを解くまで先へ進めませんが、jj は食い違いを履歴の中にそのまま持てます。Licium が倣ったのはそこです。
+
+directory service は、X.500 から続く世界観の上にあります。schema が形を決める木があり、いまの値を持ち、書き換えます。Licium は、対を積み上げて書き換えません。schema も同じ対です。食い違いは消さずに持ちます。状態は保存されているものではなく、「どの Head を、どの Definition で見たか」の結果です。directory service にも変更の記録は残りますが、そこから過去の任意の時点の状態を取り出す操作はありません（消した object を戻す、backup から戻す、といった部分的な手段があるだけです）。version 管理のない共有 folder に、変更の log だけがあるのに近い形です。Licium は identity に version 管理を持ち込みます。残している履歴なら、どの時点も取り出せます。しかも中央に一つの正があるのではなく、peer がそれぞれ履歴を持ち、交換します。小ささは SQLite に、data の持ち方は git と jj に倣っています。
+
+そこから、次のことが起きると考えています。
+
+- **「お決まり」は、server の作り込みから data に移ります。** directory service が互いに話せるのは、同じ protocol と、決まった schema を全員が共有しているからです。Licium の store は `cn` が何かを知りません。人の schema も、SCIM の schema も、OIDC の claim も、配って版を管理できる Definition になります。git が programming 言語を知らないのと同じです。
+- **directory は、store ではなく view の一つになります。** 同じ対から、LDAP の形の木も、関係の graph も、人事の名簿も、並べて出せます。LDAP は、これまでの世界との橋になります。ただし薄い橋ではありません（下に書きます）。
+- **組織のあいだで、identity の data を持ち合えるようになります。** X.500 は組織をまたぐ分散 directory を設計に含んでいましたが、広まりませんでした。実際には、組織をまたいで directory を同期することは、ほとんどできていませんでした。できていたのは、login の瞬間に主張を渡す federation、相手側に作る guest の account、片方向の provisioning、そして合併のときの一度きりの移行です。履歴を交換できる store なら、合併、出向、委託のように「双方が自分を正しいと思っている」状況を、どちらかの上書きにせず、並んだ Head として持てます。
+- **schema の移行が要らなくなります。** 古い対は古い Definition のまま正しく、新しい Definition は両方を読みます。あとから schema が変わっても、過去の結果は黙って読み替えられません。
+- **時間が、普通の操作になります。** 「あの日の権限は何だったか」「なぜこの値なのか」「取り消す」は、あとから足す監査ではなく、store の基本の操作です。
+- **書き手が人間の管理者だけではない世界に合います。** agent、device、離れた拠点がそれぞれ書き、あとで出会います。identity は秒単位の遅れを許すので、それで足ります。
+
+代わりに手放すものもあります。「値は X です」と即答できる単純さと、全員が同じ形を見ているという安心です。store は相互運用性を持ちません。それを取り戻すのは Definition と view の慣習で、そこがこれからの設計の中心になります。LDAP のように data の形そのものを相手に見せる protocol は、OIDC のような薄い adapter では済まないはずです。それは欠点というより、世代の違いだと考えています。
+
+積み上げて書き換えないなら、際限なく大きくなるのでは、という疑問は当然出ます。ここは考えてあります。手本は backup の restic / rustic です。data は不変で一意に定まるので、古い履歴はまとめて固め、安くて遅い置き場（cold）に移せます。手元に置くのは、いまの評価に要る分と、作り直せる index だけです。過去が要るときは、cold から取り出します。cold に移すのは、捨てることではありません。消すのは、「ここから先は残さない」と明示して決めた物だけです。何を残すか（retention）と、残さないと決めた物を実際に消すこと（prune）は、同じ一つの判断の表と裏として設計します。個人の data を消してほしいという要求も、この判断の中で扱います。監査のために残す義務とぶつかるときは、黙ってどちらかに倒さず、衝突として見せます。どの object が手元に無いのかを「無い」と分かることが、その土台です。設計の方針であって、まだ作っても試してもいません。
+
+### このあとの予定
+
+いまあるのは model と、それを確かめる使い捨ての参照実装（shell と SQLite）です。本物の実装は、これから Rust で書きます。
+
+1. **いま。** コンセプトを公開して、反例を集めます。実装の前に設計を直せる、いちばん安い時期です。
+2. **次。** Rust で core を書きます。Rust を選ぶのは、型で「ここまでの検査を通った値」と「まだ通っていない値」を取り違えないようにするためです。最初は参照実装の一部分だけを Rust に置き換え、残りの参照実装と同じ検査で比べます。shell の code を一行ずつ移すことはしません。
+3. **その先。** 分散した Key:Value store の backend、protocol ごとの adapter、directory の形の view に進みます。古い履歴を cold に移す仕組みと retention も、ここで作ります。
+
+日付は決めていません。
 
 ## まだ確かめていないこと
 
-full disclosure の方針です。分かっている弱点と、まだ確かめていないことは、ここに全部書きます。いちばん意見の欲しいところです。
+いちばん意見の欲しいところです。
 
 - 配布物の証明は、与えられた Root の集合から始まります。Head の決まり方は、固定した二つの形でだけ証明しました。任意の形の DAG と、任意の Definition では証明していません。
 - multi-head の model と合意の証明は、条件付きでしかつながっていません。Head が同じというだけでは足りません。片方がもう片方を正しく実現していること（refinement）は示していません。
 - いずれ全員に届いて揃うことは、2 peer と弱公平性の仮定の下で、TLC で確かめただけです。証明はしていません。network が届けてくれることの保証でもありません。
 - TLC の結果は、固定した場面ごとのものです。3 peer・各 2 slot より大きい場面は尽くしていません。
-- pin は、model の中では名札として固定しています。別の pin の要求でも同じになるかは未確認です。
+- pin（評価に使う入力を固定する指定）は、model の中では名札として固定しています。別の pin の要求でも同じになるかは未確認です。
 - 証明の対象は model であり、まだ無い Rust 実装ではありません。model と実装の対応は示していません。
 - 収束しない Head の Conflict をどう表すか、Conflict のときの default result をどうするかは未決です。
 - 一意性の制約（同じメールを二人に持たせない、など）をどう表すかは未決です。
@@ -225,7 +264,7 @@ full disclosure の方針です。分かっている弱点と、まだ確かめ�
 
 ここからは結果ではなく、見込みです。
 
-**分散 KVS の上でも動くはずです。** model が backend に求めることの中心は三つです。不変の Object を衝突なく入れること、固定した Root を一貫して読むこと、Current を条件付きで更新すること。POSIX shell と `sqlite3` だけの参照 slice がその検査を数秒で通すくらい、要求は小さいです。Spanner の文書化された機能に机上で対応づけると足りそうに見えます。ただし実機では未検証で、速度についても何も測っていません。判定には、SQLite で 83/83 だったのと同じ black-box 検査を使います。
+**分散 KVS の上でも動くはずです。** model が backend に求めることの中心は三つです。不変の Object を衝突なく入れること、固定した Root を一貫して読むこと、Current（いまの先端を指す印）を条件付きで更新すること。POSIX shell と `sqlite3` だけの参照 slice がその検査を数秒で通すくらい、要求は小さいです。Spanner の文書化された機能に机上で対応づけると足りそうに見えます。ただし実機では未検証で、速度についても何も測っていません。判定には、SQLite で 83/83 だったのと同じ black-box 検査を使います。
 
 **Conflict の見せ方も、土台はできています。** head が並んでいること自体は Conflict ではありません。Conflict は評価の結果で、根拠つきの普通の data として残せます。未決なのは、その表現と default result です。
 
