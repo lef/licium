@@ -1,0 +1,15 @@
+case	module	exit	invariants	last_action	generated	distinct	queued	depth
+H-root-D	P4Candidate	12	NoMissingRootWitness	Resolve	206	109	72	5
+H-root-E	P4Candidate	12	NoMissingRootWitness	Resolve	206	109	72	5
+H-member-D	P4Candidate	12	NoMissingMemberWitness	Resolve	592	272	160	6
+H-member-E	P4Candidate	12	NoMissingMemberWitness	Resolve	603	280	166	6
+H-complete-pair	P4Candidate	12	NoCompletePairWitness	Use	52577	19022	6008	14
+H-retry-pair	P4Candidate	12	NoRetryPairWitness	Use	185255	62775	4945	20
+H-duplicate-partial	P4Candidate	12	NoPartialDuplicateWitness	DuplicateRoot	30	25	19	3
+H-duplicate-complete	P4Candidate	12	NoCompleteDuplicateWitness	DuplicateRoot	140	83	57	4
+M-global-D	P4Candidate	12	DoneRequiresCompleteLocalResolve	Use	1350	562	289	7
+M-global-E	P4Candidate	12	DoneRequiresCompleteLocalResolve	Use	1350	562	289	7
+M-partial-D	P4Candidate	12	DoneRequiresCompleteLocalResolve	Use	1350	562	289	7
+M-partial-E	P4Candidate	12	DoneRequiresCompleteLocalResolve	Use	1350	562	289	7
+M-partial-arrival-before-Use	P4Candidate	12	NoPartialArrivalBeforeUseWitness	Use	2646	1052	487	8
+N	P4Judge	0	NormalSafety,NormalTerminalOutput	-	203441	68041	0	24

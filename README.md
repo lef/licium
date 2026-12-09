@@ -1,475 +1,281 @@
----
-Type: README
-Updated: 2026-08-07T11:47:00+09:00
-Status: discussion-draft
-Tags: licium, digital-identity, authentication, repository, evaluation, sqlite
-Description: A minimal substrate and executable reference model for composing digital identities from values and relations.
----
-
 # Licium
 
-[English](#english) | [日本語](#日本語)
+**Identity as key-value. No User table.**
+Starts small like SQLite. Scales with the backend.
 
-Start here／はじめに:
-[Concept Guide](docs/CONCEPT-GUIDE.md) |
-[コンセプトガイド](docs/CONCEPT-GUIDE.ja.md)
+[日本語](README.ja.md)
 
-## English
+An ISO standard defines identity in one sentence: "a set of attributes related to an entity."
+A set of attributes is just Key:Value pairs. So I threw away the User table.
 
-> Identity emerges from values and relations.
+Then, before writing a single line of the implementation, I poured a very large number of AI-agent tokens into trying to break the design. Nobody normally does this for an identity store.
 
-Licium explores a deliberately small substrate for composing Digital Identity:
-multivalued ID–Value associations below directories, protocols, and
-application-specific identity objects.
+- **197 batches of experiments** (shell, SQLite, flat-file), up to 6 peers and 72 delivery schedules.
+- **Exhaustive state search** (TLC). Every normal-case state of a small fixed scenario, 68,041 of them, was visited, and all 5 deliberately broken designs were caught.
+- **Formal proof** (TLAPS). 4 modules, 8 theorems, and all 417 proof obligations machine-checked.
+
+The most surprising thing it found:
+
+> **A peer missing one input row returned the same answer, byte for byte, as a healthy peer.**
+> It borrowed the missing row from elsewhere and arrived at the same 89 bytes. A test that looks only at output passes it. Licium stops it.
+
+You can check it in 30 seconds. It needs only a POSIX shell and `sqlite3`, and takes under 4 seconds here.
+
+```sh
+git clone https://github.com/lef/licium && cd licium
+sh model/run-reference-slice-tests.sh
+# 6 reference-slice targeted tests and 25 negative identities passed
+```
+
+If you can break it, please tell me. What I want now is [counterexamples](#counterexamples-please) more than users.
+
+> **Pre-implementation concept release.** The Rust implementation comes next. The order was code experiments first, TLA+ verification later.
+> Much of the experiments, models, proofs and documents was written with LLMs (mainly Codex, also Claude). That is why the claims rest not on what an LLM says but on checks anyone can re-run.
+
+## What is this?
+
+A model of an identity store that holds identity as pairs, not rows or trees. Here is everything it stores:
 
 ```text
 ID -> { Value, Value, Value, ... }
 ```
 
-A Digital Identity is not an Entity or a permanent user entry. It is a
-purpose-specific set of values and relations derived from explicitly pinned
-Source data.
+There is no User record. Put what you know about Alice in as pairs.
 
 ```text
-Source data at a pinned knowledge cut
-    -> complete Repository state / Root
-    -> Definition / Profile / Context evaluation
-    -> derived Identity values and relations
-    -> optional materialized projection
+alice -> employee-number:12345
+alice -> department:security-operations
+alice -> work-email:alice@example.com
+alice -> public-key:key-7
+alice -> manager-id:manager-42
 ```
 
-Directory, LDAP, GraphQL, SCIM, OIDC, SAML, authorization systems, and
-credentials may consume or project this data. They are not mandatory
-primitives in the minimal substrate.
-
-New to Licium? Start with [the concept guide](docs/CONCEPT-GUIDE.md) or its
-[Japanese version](docs/CONCEPT-GUIDE.ja.md). It explains the model through one
-Alice example before the contract and evidence documents introduce their
-precise boundaries.
-
-### Current status
-
-Licium is a design and model-validation project, not a stable specification or
-production-ready IdP.
-
-What exists:
-
-- public-facing design summaries;
-- a disposable SQLite and POSIX-shell reference slice;
-- fixed expected outputs and negative mutations for that slice.
-- a finite runnable Protocol Integration Proof sample.
-
-What does not exist:
-
-- Rust source or a Cargo workspace;
-- a production service;
-- a real Spanner adapter or conformance result;
-- production OIDC, SAML, LDAP, or SCIM servers;
-- a completed authentication or authorization product.
-
-### Protocol Integration Proof — finite runnable sample
-
-- A disposable finite Protocol Integration Proof is implemented and included
-  in this repository tree. Its technical presence does not record
-  repository-specific review or authorization state.
-- The sample runs an Authorization Code + S256 PKCE loopback flow with pinned
-  `oidc-provider` 9.11.1, a replaceable adapter, and exact SQLite and
-  flat-file／POSIX providers.
-- The engine owns protocol flow, sessions, tokens, and signing. The test RP
-  owns its verifier, state, nonce, and token validation. Licium supplies a
-  protocol-neutral authentication request, pinned evaluation, subject
-  decision, and selected Identity projection.
-- The aggregate runner binds 63 suites: 43 positive／boundary verifiers and 20
-  negative self-tests. Static closure covers 71 shell files and 15
-  project-authored ESM files.
-- Dependencies are not vendored. Reproduction requires exact Node v22.22.2
-  and retrieves the pinned npm dependency graph from `package-lock.json`.
-- The runtime uses loopback `127.0.0.1:56100`; `127.0.0.1:56101` is only a
-  redirect identifier and needs no listener.
-- This remains a synthetic, disposable, non-production slice. It does not make
-  Licium a production IdP, put OIDC into Licium Core, certify OIDC or security,
-  establish arbitrary-backend portability, or implement Spanner or Rust.
-- [Read the proof summary](docs/PROTOCOL-INTEGRATION-PROOF.md) or
-  [run the sample](model/protocol-integration-proof/README.md).
-- Artifact review, local preparation, commit review, and push authorization are
-  external operational records. Inclusion of these bytes grants no standing
-  authorization for a later repository mutation or push.
-
-### Roadmap — from disposable proof to a typed provider
-
-- Treat this finite integration as the pre-Rust toy IdP vertical slice for
-  learning the boundary, not as source code to translate line by line.
-- Keep the pinned generic OIDC engine and protocol-facing adapter outside
-  Licium Core. Licium continues to expose a protocol-neutral backend contract.
-- In the first Rust milestone, replace exactly one protocol-neutral provider
-  while leaving the OIDC engine and protocol-facing adapter unchanged.
-- Keep the SQLite and flat-file／POSIX providers as comparison oracles and add
-  the Rust provider as a third implementation of the same bounded contract.
-- This Roadmap does not select a stable Core API, arbitrary-backend support,
-  Spanner, an async runtime, an ORM, a transport, or a production IdP design.
-
-### SQLite reference conformance update
-
-The exact test-only `sqlite-reference-v0` tuple later recorded 83/83 `PASS` in
-two fresh isolated sealed sessions. BC01--BC12 and the overall report were
-`PASS`; `FAIL`, `UNTESTED`, `UNAVAILABLE`, and `INVALID` were all zero. This
-result is limited to the recorded implementation, adapter, profile, SQLite
-runtime, configuration, and tested SUT revision
-`630adfd92cee8ce19249f401b6238e5261a4b33d`.
-
-The accepted result also passed current-source closure, session binding,
-evidence sealing, 19 run self-test controls, 6 session self-test controls, and
-an independent exact-report review with disposition `ACCEPTED`. This
-609-file reviewer package includes the complete 472-file SQLite replay source
-used to generate a fresh full session.
-
-Publication still has distinct states: technical acceptance, project-owner
-artifact countersign, sibling local preparation, local-commit review, and
-public-push authorization. Before sibling local preparation, the project owner
-must countersign the exact manifest, all 609 rights/data rows, the material-claim
-inventory, and the safety exceptions. That countersign permits only the bound
-local preparation; it does not authorize a public push. Public push requires a
-later, separate project-owner authorization after local-commit review.
-
-Read [SQLite Backend Conformance v0 Result](docs/SQLITE-CONFORMANCE.md). It
-separates the quick static integrity check of a compact 47-file evidence
-reference from multi-hour fresh runtime and negative self-tests; the static
-reference is not a standalone sealed session or a substitute for a fresh full
-gate.
-
-Reviewers are invited to inspect the exact tuple, evidence boundary, and
-reproduction instructions, and to report reproducible counterexamples or
-claims that exceed the stated boundary. This is not SQLite product or
-production-service certification, and Spanner remains `UNTESTED`.
-Technical review does not authorize a public push. Public GitHub publication
-requires separate explicit project-owner authorization.
-
-### Review this candidate
-
-The Repository／Evaluation lifecycle boundary and its backend-independent
-conformance questions are now concrete enough for external review.
-
-Feedback is especially useful on:
-
-- whether Root, Publication, Head, Result, Effect, View, and Observation remain
-  cleanly separated;
-- whether the candidate claims stay within the included evidence;
-- whether the Backend Conformance observations are independent of SQLite;
-- which Identity Definition, Context, delegation, and lineage semantics are
-  still missing.
-
-The shortest review path is:
+No identity is stored. An identity appears when you look through a Definition.
 
 ```text
-README
-  -> Candidate Core Contract
-  -> Candidate Backend Conformance Contract
-  -> Evidence Map / executable reference slice
+Employment Definition  ->  employee number, department, relation to manager
+Login Definition       ->  work email, public key
 ```
 
-The candidate contracts are proposed requirements. The included executable
-evidence remains E67–E72; predecessor evidence and E73R are not bundled.
+Time series have stores shaped for time series. Geodata has stores shaped for geodata. Identity has always bent itself to fit rows in an RDB or a tree in LDAP. Licium does the reverse and derives the shape of the storage from the definition of identity.
 
-### Executable evidence
+In familiar terms:
 
-The included E67–E72 reference slice connects one small lifecycle:
+| Familiar term | In Licium |
+|---|---|
+| a user row | ID |
+| an attribute | a Key:Value pair |
+| SCIM schema, claim mapping | Definition |
+| replica | Head |
+
+What it fixes is only the logical shape: pairs. Which backend holds them, and which protocol sits on top, are both kept apart from the model.
 
 ```text
-Pair ingest
-  -> complete Root
-  -> accepted Publication / Head
-  -> pinned Evaluation
-  -> Result
-  -> optional Repository Effect + Decision Observation
-  -> View
-  -> restart / historical replay / explanation
+protocol   OIDC, M2M, ...             replaceable
+   |
+ model     ID -> Values, Definition   Licium is only this
+   |
+backend    SQLite, flat-file, ...     replaceable
 ```
 
-Requirements are a POSIX shell, common Unix utilities, and `sqlite3`.
+## What's different
+
+**It trusts one sentence of a definition, and then tried to break it by machine before any implementation.**
+
+### 1. The only starting point is one sentence from ISO
+
+> a set of attributes related to an entity (ISO/IEC 24760-1)
+
+Whether it is a person, a service or a machine, its identity is the collection of what is known about it. **A set of attributes can be written as Key:Value pairs, as it is.** This is not a clever invention. Anyone who reads the definition can see it. Licium simply takes it literally.
 
 ```text
-sh model/run-reference-slice-tests.sh
+An identity is a set of attributes
+  └ a set of attributes = Key:Value pairs, so ID -> Values is stored exactly as it is
+      ├ the User table becomes unnecessary
+      ├ people and non-people (services, workloads, devices) all go in as the same shape
+      ├ the way of looking (Definition) and the schema become ordinary data in the same store
+      └ it is pairs, so it does not care which backend
 ```
 
-The successful aggregate covers six targeted experiments, 30 targeted
-relations, and 25 negative identities. See the
-[reproduction guide](model/README.md) and
-[evidence map](docs/EVIDENCE.md).
-
-### What the evidence does not prove
-
-The reference slice does not establish production durability, distributed
-consensus, external-effect atomicity, performance, cryptographic trust,
-authorization correctness, real Spanner conformance, a final Rust API, or a
-final storage schema. SQLite tables are a disposable realization, not the
-Licium Core or a wire format.
-
-### Read next
-
-- [Concept guide](docs/CONCEPT-GUIDE.md) /
-  [日本語](docs/CONCEPT-GUIDE.ja.md)
-- [Current design](docs/DESIGN.md) /
-  [日本語](docs/DESIGN.ja.md)
-- [Model boundary](docs/MODEL.md) /
-  [日本語](docs/MODEL.ja.md)
-- [Evidence and non-conclusions](docs/EVIDENCE.md) /
-  [日本語](docs/EVIDENCE.ja.md)
-- [Candidate Repository / Evaluation Lifecycle Core Contract](docs/CORE-CONTRACT.md) /
-  [日本語](docs/CORE-CONTRACT.ja.md)
-- [Candidate Backend Conformance Contract](docs/BACKEND-CONFORMANCE.md) /
-  [日本語](docs/BACKEND-CONFORMANCE.ja.md)
-- [Public Sample Policy](docs/PUBLIC-SAMPLES.md) /
-  [日本語](docs/PUBLIC-SAMPLES.ja.md)
-- [Reference slice in English](docs/REFERENCE-SLICE.en.md)
-- [Reference slice in Japanese](docs/REFERENCE-SLICE.ja.md)
-- [Comparisons with Zanzibar, Macaroons, and related systems](docs/references/identity-authorization-systems.md) /
-  [日本語](docs/references/identity-authorization-systems.ja.md)
-- [Reproduction guide](model/README.md) /
-  [日本語](model/README.ja.md)
-
-The two superseded historical records are already written primarily in
-Japanese and remain at their original paths:
-[Identity Generation Hypothesis](docs/identity-generation-hypothesis.md) and
-[Licium Minimal Data Model](docs/licium-minimal-data-model.md).
-
-### Open questions
-
-- the exact Pair／Tuple boundary between physical storage and semantic data;
-- which logical objects require stable lineage identifiers;
-- final Definition, Profile, Context, delegation, and Grant semantics;
-- distributed publication and convergence;
-- archive capacity, legal erasure, and an explicit destructive protocol;
-- Rust type boundaries and backend capability contracts;
-- production SQLite deployment behavior and real Spanner adapter conformance
-  and performance.
-
-### License
-
-MIT License. See [LICENSE](LICENSE).
-
-## 日本語
-
-> アイデンティティは、値と関係から立ち現れる。
-
-Liciumは、デジタルアイデンティティを構成するための、意図的に小さい基盤を
-探究しています。Directory、protocol、application固有のidentity objectより下に
-位置する、多値のID–Value associationが出発点です。
+I like distributed systems and have spent a long time looking at how different implementations model them (jj for version control, restic / rustic for backup, and others). Designing the distribution of this store with that eye, two things became clear.
 
 ```text
-ID -> { Value, Value, Value, ... }
+An Object is immutable and uniquely determined
+  └ so not everyone needs to have synced everything (as in a backup repository)
+      └ what is missing is known to be missing, and evaluation stops and never returns a plausible answer
+
+Identity tolerates a delay of seconds (a token usually stays valid for minutes or hours anyway)
+  └ so agreement on every write can be dropped
+      ├ several Heads (the tips of writing, like the tip of a git branch) can write independently
+      └ disagreement is not erased; it stays as a Conflict, and no winner is picked silently
 ```
 
-デジタルアイデンティティはEntityそのものでも、永続的なuser entryでも
-ありません。明示的に固定されたSource dataから導出される、目的別の値と関係の
-集合です。
+<details>
+<summary>Object, Root, Head (if you know git, these read almost as they are)</summary>
 
 ```text
-固定されたknowledge cut上のSource data
-    -> 完全なRepository state / Root
-    -> Definition / Profile / Context evaluation
-    -> 導出されたIdentityの値と関係
-    -> 任意のmaterialized projection
+Object   immutable data holding pairs. Once stored, it never changes
+Root     a snapshot saying "these are all the Objects at this point". It points to its parent Root (a git commit)
+Head     an accepted Root that is not yet anyone's parent (the tip of a git branch)
+
+R1 <- R2 <- R3     Head A
+        ^
+        └-- R4     Head B
 ```
 
-Directory、LDAP、GraphQL、SCIM、OIDC、SAML、authorization system、credentialは、
-このdataを利用またはprojectionできます。これらはminimal substrateの必須
-primitiveではありません。
+Because a Root points to its parent, the whole is a graph and not a single line. R3 and R4 both continue R2, and both are valid tips. Licium does not drop either one. The set of Heads (the HeadSet) is the input to evaluation, as it is.
 
-Liciumを初めて読む場合は、まず
-[コンセプトガイド](docs/CONCEPT-GUIDE.ja.md)または
-[English version](docs/CONCEPT-GUIDE.md)を参照してください。一つのAliceの例から
-modelを説明し、その後にcontractとevidence文書が正確な境界を示します。
+</details>
 
-### 現在の状態
+- **Even the schema is data.** A Definition, and a Definition about Definitions, live in the same store, with no special meta hierarchy. So an evaluation can pin which Definition it looked through, and a later schema change never silently reinterprets a past result.
+- **Convergence is not assumed.** While checking distribution with git and jj as references, not only multi-master but also **multi-head** without convergence came into view. Heads stay plural, and the set of Heads is the input to evaluation.
+- **Pairs are the shape the cloud knows best how to scale.** DynamoDB, Bigtable and FoundationDB are key-value stores, and Spanner and CockroachDB are built on a key-value layer. Licium is a model and not an engine, so I expect the same model to grow by changing the backend (it has not yet run on a distributed key-value store).
 
-Liciumは設計とmodel-validationのprojectであり、stable specificationでも
-production-ready IdPでもありません。
+### 2. Then I tried to break it, before any implementation
 
-存在するもの:
+The cleaner a story is, the more it deserves suspicion. I love SQLite, and I want Licium to be something like it. SQLite earned its trust with far more [tests](https://www.sqlite.org/testing.html) than it has code. Licium is nowhere near that yet. Still, facing the same direction, I decided to try to break the design before implementing it.
 
-- 公開用の設計summary;
-- 使い捨てる前提のSQLite／POSIX shell reference slice;
-- reference sliceに対する固定expected outputとnegative mutation。
-- finite runnable Protocol Integration Proof sample。
+One person could do this much because AI agents (mainly Codex) burned a very large number of tokens running experiments and checks over and over. This is also a record of how far design verification goes when AI is poured into it.
 
-存在しないもの:
+**First, by running things (experiments).**
 
-- Rust sourceまたはCargo workspace;
-- production service;
-- 実際のSpanner adapterまたはconformance result;
-- production OIDC、SAML、LDAP、SCIM server;
-- 完成したauthentication／authorization product。
+- Executable experiments were stacked up as batches numbered E1 through E197. Each batch records its acceptance criteria, its results and what it does not establish. These per-batch records are not in this repository yet. They will be published in stages.
+- Distribution was exercised with 6 peers, 72 schedules and adversarial delivery orders.
+- Every pair and triple over 64 graphs (64² and 64³ cases) was searched for counterexamples.
+- Two providers were built: one on SQLite, and an independent one on flat-file/POSIX.
+- A real OIDC engine (`oidc-provider`) was connected through an adapter, and 63 suites were run. OIDC and signed machine-to-machine (M2M) authentication were carried on the same core.
 
-### Protocol Integration Proof — 有限のrunnable sample
+**Then the design itself was checked by machine.**
 
-- 使い捨てのfinite Protocol Integration Proofを実装し、このrepository treeへ
-  含めた。技術的な存在はrepository固有のreview／authorization stateを記録しない。
-- sampleは、固定した`oidc-provider` 9.11.1、交換可能なadapter、exact SQLite／
-  flat-file／POSIX providersを使い、Authorization Code + S256 PKCEのloopback
-  flowを実行する。
-- engineがprotocol flow、session、token、署名を所有する。test RPがverifier、
-  state、nonce、token validationを所有する。Liciumはprotocol-neutralな
-  authentication request、pinned evaluation、subject decision、selected Identity
-  projectionを供給する。
-- aggregate runnerは63 suitesを固定する。43のpositive／boundary verifierと20の
-  negative self-testである。static closureは71 shell filesと15 project-authored
-  ESM filesをcoverする。
-- dependencyはvendorしない。再現にはexact Node v22.22.2が必要で、
-  `package-lock.json`から固定npm dependency graphを取得する。
-- runtimeはloopback `127.0.0.1:56100`を使う。`127.0.0.1:56101`はredirect
-  identifierだけで、listenerは不要である。
-- これはsynthetic、disposable、non-productionのsliceである。Liciumをproduction
-  IdPにせず、OIDCをLicium Coreへ入れず、OIDC／security certification、任意backend
-  portability、Spanner／Rust implementationを確立しない。
-- [proof summaryを読む](docs/PROTOCOL-INTEGRATION-PROOF.ja.md)、
-  または[sampleを実行する](model/protocol-integration-proof/README.ja.md)。
-- artifact review、local preparation、commit review、push authorizationはartifact
-  外のoperational recordである。このbytesの存在は、後続repository mutation／push
-  へのstanding authorizationを与えない。
+- The design settled by the experiments was rewritten in mathematics (TLA+), not in code.
+- The normal case of one fixed scenario (2 peers, 2 slots each, one claim) was explored exhaustively with TLC: 203,441 states generated, 68,041 distinct, with no violation of the checked invariants. A scenario with duplicates (98,369 distinct) was also exhausted.
+- Five configurations with a deliberately injected defect each produced a counterexample.
+- A multi-head model was also exhausted with TLC (2 peers, 4 Root branches, 3 Publication branches). When the set that arrived is the same, the evaluation is the same regardless of arrival order. This part is not proved yet.
+- Proofs were written for 4 modules and 8 theorems, and TLAPS checked all 417 proof obligations. The proofs hold for behaviours of any length. But what they cover is conditional safety on a fixed small model (2 peers, 4 slots), not a generalisation over the number of peers or the size of the data.
+- The proofs are not vacuous. All 8 theorems have a concrete case meeting their premises, and all 24 variants with a deliberately broken conclusion failed to prove.
+- A first-time reader was given only the package and reproduced the proofs offline, in 105 seconds on Linux ARM64. The TLAPS build used then can no longer be downloaded from the same URL, because upstream replaced it.
+- The conditions for reproducing were then re-examined. The proofs are unchanged, and TLAPS is run with `--stretch 4`. Without it, a run on a busy machine can fail on a time limit inside TLAPS itself. On Linux x86_64, one script starting from an empty directory closed all four proofs and rejected a copy with one false line inserted (about 5 minutes in all). That script is [`model/reproduce-tlaps.sh`](model/reproduce-tlaps.sh).
+- On one Linux ARM64 machine, 158 of 160 runs closed. No run left a proof unproved. In the other 2, TLAPS itself ended abnormally, unrelated to the proofs. The cause is not known. When that happens, run it again.
+- Some things are not shown yet. The TLAPS build available today is a rolling release whose contents change, so it is not known whether the next build will pass. The script cannot pin the contents, so it records the sha256 of the archive and the TLAPS version it actually ran. Other operating systems and the stable TLAPS 1.5.0 were not tried.
 
-### Roadmap — 使い捨てproofからtyped providerへ
+Proof attempts that fell short, and a batch that attacked and corrected its own evidence, were kept in the record.
 
-- このfinite integrationを、source codeの逐語移植対象ではなく、境界を学習する
-  Rust前のtoy IdP vertical sliceとして扱う。
-- 固定した汎用OIDC engineとprotocol-facing adapterをLicium Core外に保つ。Liciumは
-  引き続きprotocol-neutral backend contractを公開する。
-- 最初のRust milestoneではOIDC engineとprotocol-facing adapterを変更せず、
-  protocol-neutral provider一個だけを置換する。
-- SQLite／flat-file／POSIX providersをcomparison oraclesとして保持し、同じbounded
-  contractの第三implementationとしてRust providerを追加する。
-- このRoadmapはstable Core API、任意backend support、Spanner、async runtime、
-  ORM、transport、production IdP designを選択しない。
+<details>
+<summary>What TLA+, TLC and TLAPS are</summary>
 
-### SQLite reference conformance update
+One suite of design verification tools started by Leslie Lamport: one language, and two tools that check what is written in it.
 
-Backend Conformance v0 requirementsは、その後exact test-only
-`sqlite-reference-v0` tupleで実行された。二つのfresh isolated sealed sessionで
-83/83、BC01--BC12、overall reportは`PASS`、`FAIL`、`UNTESTED`、`UNAVAILABLE`、
-`INVALID`はすべて0だった。このresultは記録されたimplementation、adapter、profile、
-SQLite runtime、configuration、tested SUT revision
-`630adfd92cee8ce19249f401b6238e5261a4b33d`に限られる。
+- **TLA+** is the language, for writing the design of a system in mathematics. It describes not code but which states the system can be in and how they change.
+- **TLC** is the model checker. A machine visits every state the design can reach and looks for a path to something that must never happen. What it checks is a finitely bounded range.
+- **TLAPS** is the proof checker. A machine checks a human-written proof step by step. It covers only the properties a proof was written for, on that model.
 
-accepted resultはcurrent-source closure、session binding、evidence sealing、
-19 run self-test controls、6 session self-test controls、independent exact-report
-reviewの`ACCEPTED`もPASSした。この609-file reviewer packageはfresh full sessionを
-生成するための完全な472-file SQLite replay sourceを含む。
+TLA+ is known for AWS having used it to check the designs of S3 and DynamoDB ([How Amazon Web Services Uses Formal Methods](https://cacm.acm.org/magazines/2015/4/184701-how-amazon-web-services-uses-formal-methods/fulltext)). That does not mean Licium has reached the same level of assurance as AWS.
 
-publicationにはtechnical acceptance、project-owner artifact countersign、
-sibling local preparation、local-commit review、public-push authorizationという
-別々のstateがある。sibling local preparationの前に、project ownerはexact manifest、
-609件すべてのrights／data row、material-claim inventory、safety exceptionを
-countersignしなければならない。このcountersignが許可するのはbindingされたlocal
-preparationだけであり、public pushはauthorizeしない。public pushにはlocal-commit
-review後の、project ownerによる別の明示的なauthorizationが必要である。
+</details>
 
-[SQLite Backend Conformance v0 Result](docs/SQLITE-CONFORMANCE.ja.md)は、compactな
-47-file evidence referenceのquick static integrity checkとmulti-hour fresh runtime／
-negative self-testを分けて説明する。static referenceはstandalone sealed sessionでも
-fresh full gateの代用でもない。
+### 3. Trying to break it found something
 
-reviewerはexact tuple、evidence boundary、reproduction instructionsを検査し、再現可能な
-counterexampleまたは明記したboundaryを越えるclaimを報告してほしい。これはSQLite
-product一般またはproduction serviceのcertificationではなく、Spannerは`UNTESTED`のままである。
-technical reviewはpublic pushをauthorizeしない。public GitHubへの公開には、project
-ownerによる別の明示的な許可が必要である。
+**The same output is not evidence of having reached it for the same reason.**
 
-### CandidateへのReview
+A peer missing one input row can borrow that row from elsewhere and return the same 89 bytes, byte for byte, as a healthy peer. In IdP terms, it is like a lagging replica that happens to assemble the right claims. A test that looks only at output passes it. The Licium model pins which inputs an answer was built from, so it stops this as a failure.
 
-Repository／Evaluation lifecycleの境界とbackend-independentなconformanceの問いが、
-external review可能な具体性を持つ段階になりました。
+Other findings:
 
-特に次のfeedbackを求めています。
+- Merging Objects closed under set union. A union of identity results does not hold in general, so the design re-evaluates after merge.
+- When the same set of Heads was evaluated through two Definitions, only one produced a Conflict. A Conflict is a result of evaluation, not a storage failure.
+- OIDC and M2M both arrived at the same identity information, and both pieces of evidence were kept.
 
-- Root、Publication、Head、Result、Effect、View、Observationの分離が明確か;
-- candidate claimsが同梱evidenceの範囲を越えていないか;
-- Backend Conformanceの観測がSQLiteから独立しているか;
-- Identity Definition、Context、delegation、lineage semanticsに何が不足するか。
+## What can it do?
 
-最短のreview path:
+- **Hold any kind of identity in the same shape.** A person, an NHI (non-human identity), a workload (SPIFFE ID), a device. All of them go in as pairs.
+- **Yield a different identity per purpose from the same entity.** The employment view and the login view come from the same pairs through different Definitions.
+- **Let several Heads write independently.** There is no agreement on every write.
+- **Swap the backend.** OIDC Authorization Code + PKCE completed on both SQLite and flat-file. The 83 black-box checks were run on SQLite (83/83).
+- **Stay loosely coupled to protocols.** The Licium core does not know OIDC. A protocol sits on a replaceable adapter. SAML and other protocols should fit the same boundary, but that has not been tried yet.
+- **Explain afterwards.** Pin which Roots, which Definition and which inputs were used, and the evaluation reproduces. If an input is missing, it stops and never returns a plausible answer.
+
+The reference implementation today is not a product prototype. It confirms that the concept runs, and it stays as a comparison oracle after the Rust implementation exists.
+
+## What has not been checked yet
+
+Nothing is hidden. This is where feedback is most wanted.
+
+- The proofs start from a given set of Roots. How that set is determined (computing the HeadSet, accepting a Publication) is covered only by TLC and experiments, not inside the proofs.
+- TLC confirmed that when the set that arrived is the same, the evaluation does not depend on arrival order. That everything eventually reaches everyone, or convergence, is not checked yet.
+- Exploration of 3 peers, 3 slots and added rows has not finished.
+- The proofs are only on a fixed small model. Whether a different pin gives the same is unconfirmed.
+- The proofs are about the model, not about a Rust implementation that does not exist yet.
+- How to express a Conflict between Heads that never converge, and the default result under a Conflict, are undecided.
+- How to express uniqueness constraints (no two people with the same email, for example) is undecided.
+- Migration from LDAP, AD or SCIM has not been considered.
+- There is no result on a distributed key-value store yet.
+
+### Why I still think it will work
+
+From here on this is expectation, not result.
+
+**It should run on a distributed key-value store.** At its centre the model asks three things of a backend: insert an immutable Object without collision, read a pinned Root consistently, and update Current conditionally. The demand is small enough that a reference slice made of a POSIX shell and `sqlite3` passes its checks in a few seconds. Mapped on paper against Spanner's documented capabilities, they look sufficient. That is unverified on a real instance, and nothing about speed has been measured. The judge will be the same black-box checks that scored 83/83 on SQLite.
+
+**The ground for showing Conflict is already there.** Heads standing side by side are not, by themselves, a Conflict. A Conflict is a result of evaluation, and it can be kept as ordinary data together with its grounds. What remains undecided is its representation and the default result.
+
+## Counterexamples, please
+
+Now, before the design is fixed in Rust, is the last cheap moment for anyone to influence it.
+If you can show a case where this model breaks, please open an issue. Anything that pokes at "What has not been checked yet" above is especially welcome.
+
+## Further reading
+
+The repo is laid out like this. Reading from the top takes you from the concept down to the evidence.
 
 ```text
-README
-  -> Candidate Core Contract
-  -> Candidate Backend Conformance Contract
-  -> Evidence Map / executable reference slice
+README.md        this document
+docs/            things to read
+model/           things to run (POSIX shell and sqlite3)
+evidence/        records of what was run
 ```
 
-candidate contractsは提案中のrequirementsです。同梱するexecutable evidenceは
-E67–E72のままであり、predecessor evidenceとE73Rは含みません。
+**docs/** starts with these three.
 
-### 実行可能なevidence
+- [Concept guide](docs/CONCEPT-GUIDE.md): the ideas, in order. Read this first.
+- [Model](docs/MODEL.md): definitions of ID, Value, Definition, Root, Head and the rest.
+- [Core contract](docs/CORE-CONTRACT.md): the list of what the model promises to keep.
 
-収録されたE67–E72 reference sliceは、一つの小さなlifecycleを接続します。
+Behind them is the support.
 
-```text
-Pair ingest
-  -> complete Root
-  -> accepted Publication / Head
-  -> pinned Evaluation
-  -> Result
-  -> optional Repository Effect + Decision Observation
-  -> View
-  -> restart / historical replay / explanation
-```
+- [Evidence](docs/EVIDENCE.md): which experiment supports which claim, and what cannot be claimed.
+- [Backend conformance](docs/BACKEND-CONFORMANCE.md) and [SQLite conformance](docs/SQLITE-CONFORMANCE.md): the checks asked of a backend, and the results on SQLite.
+- [OIDC sample](docs/PROTOCOL-INTEGRATION-PROOF.md): the record of carrying a real OIDC engine.
+- [Reference slice](docs/REFERENCE-SLICE.en.md): what the part you can run locally covers.
 
-必要なのはPOSIX shell、一般的なUnix utility、`sqlite3`です。
+**model/** is the executable reference.
 
-```text
-sh model/run-reference-slice-tests.sh
-```
+- `run-reference-slice-tests.sh`: the entry point for the 30-second check at the top.
+- `reference-slice/` and `tdd/`: the reference slice itself and its tests.
+- `backend-conformance-v0/`: the black-box checks for a backend.
+- `protocol-integration-proof/`: the OIDC adapter and its checks.
 
-aggregateの成功は、6個のtargeted experiment、30個のtargeted relation、25個の
-negative identityを対象とします。詳細は
-[再現手順](model/README.ja.md)と
-[evidence map](docs/EVIDENCE.ja.md)を参照してください。
+**evidence/** holds the run results themselves (currently the SQLite reference run).
 
-### このevidenceが証明しないもの
+**model/tla/** is the package holding the TLA+ models, the 14 TLC configurations and the TLAPS proofs. It is placed here as it was frozen, unmodified.
 
-reference sliceは、production durability、distributed consensus、external-effect
-atomicity、performance、cryptographic trust、authorization correctness、実際の
-Spanner conformance、最終的なRust API、最終的なstorage schemaを確立しません。
-SQLite tableは使い捨てのrealizationであり、Licium Coreでもwire formatでも
-ありません。
+- To check the TLAPS proofs yourself, run this on Linux x86_64. TLAPS is fetched from the upstream release.
 
-### 次に読む文書
+  ```sh
+  sh model/reproduce-tlaps.sh model/tla/successor/tlaps/proofs /tmp/licium-tlaps
+  ```
 
-- [コンセプトガイド](docs/CONCEPT-GUIDE.ja.md) /
-  [English](docs/CONCEPT-GUIDE.md)
-- [現在の設計](docs/DESIGN.ja.md) /
-  [English](docs/DESIGN.md)
-- [Model boundary](docs/MODEL.ja.md) /
-  [English](docs/MODEL.md)
-- [Evidenceと非結論](docs/EVIDENCE.ja.md) /
-  [English](docs/EVIDENCE.md)
-- [Repository／Evaluation Lifecycle Core Contract候補](docs/CORE-CONTRACT.ja.md) /
-  [English](docs/CORE-CONTRACT.md)
-- [Backend Conformance Contract候補](docs/BACKEND-CONFORMANCE.ja.md) /
-  [English](docs/BACKEND-CONFORMANCE.md)
-- [Public Sample Policy](docs/PUBLIC-SAMPLES.ja.md) /
-  [English](docs/PUBLIC-SAMPLES.md)
-- [Reference slice日本語版](docs/REFERENCE-SLICE.ja.md)
-- [Reference slice English version](docs/REFERENCE-SLICE.en.md)
-- [Zanzibar、Macaroons、関連systemとの比較](docs/references/identity-authorization-systems.ja.md) /
-  [English](docs/references/identity-authorization-systems.md)
-- [再現手順](model/README.ja.md) /
-  [English](model/README.md)
+- `successor/tlaps/run.sh` inside the package is a record of the procedure at the time it was frozen. It expects the TLAPS build of that time, which can no longer be downloaded, so it does not run as is today.
+- The TLC run records and the record of the first-time reader's reproduction are not in this repository yet. They will be published in stages.
 
-supersededとなった次の二つのhistorical recordは、もともと主に日本語で書かれており、
-元のpathに保存されています:
-[Identity Generation Hypothesis](docs/identity-generation-hypothesis.md)、
-[Licium Minimal Data Model](docs/licium-minimal-data-model.md)。
+## What this draws on
 
-### 未決事項
+None of this was thought up from nothing. The ideas are borrowed from the following.
 
-- physical storageとsemantic dataの間の正確なPair／Tuple境界;
-- stable lineage identifierを必要とするlogical object;
-- 最終的なDefinition、Profile、Context、delegation、Grant semantics;
-- distributed publicationとconvergence;
-- archive capacity、legal erasure、明示的なdestructive protocol;
-- Rust type boundaryとbackend capability contract;
-- production SQLite deploymentのbehavior、real Spanner adapterのconformanceと
-  performance。
+- **ISO/IEC 24760-1**: the definition of identity. "A set of attributes related to an entity" was made into a model as it is.
+- **[jj](https://github.com/jj-vcs/jj)** (version control): treating a conflict as first-class data and not as a failure. Allowing several unnamed heads (an idea from Mercurial).
+- **[restic](https://restic.net/) / [rustic](https://rustic.cli.rs/)** (backup): a repository made of immutable data and a rebuildable index, and detecting a missing object as missing.
+- **git**: seeing history as a graph of commits and branch tips.
+- **[SQLite](https://www.sqlite.org/testing.html)**: starting small, and earning trust through tests.
+- **TLA+ / TLC / TLAPS** (Leslie Lamport and others): checking the design itself, before any implementation.
 
-### License
-
-MIT Licenseです。[LICENSE](LICENSE)を参照してください。
+MIT License
