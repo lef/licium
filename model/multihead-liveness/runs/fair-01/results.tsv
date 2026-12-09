@@ -1,0 +1,14 @@
+case	exit	wall_s	limit_s	disposition
+versions-fair2	0	405	240	exhausted
+published-fair2	0	157	240	exhausted
+versions-fork2	0	8	240	exhausted
+published-fork2	0	3	240	exhausted
+versions-witness2	12	4	240	plural-witness
+published-witness2	12	4	240	plural-witness
+versions-unfair2	13	4	240	liveness-counterexample
+published-unfair2	13	5	240	liveness-counterexample
+versions-blocked2	13	3	240	liveness-counterexample
+published-blocked2	13	4	240	liveness-counterexample
+versions-fair3	0	165	180	exhausted
+published-fair3	124	181	180	timeout
+versions-fair4	124	181	180	timeout

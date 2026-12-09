@@ -1,0 +1,12 @@
+bwrap --unshare-all --die-with-parent --new-session --hostname licium-toy-trace \
+  --cap-drop ALL --ro-bind /usr /usr --symlink usr/bin /bin --symlink usr/lib /lib \
+  --ro-bind /etc /etc --proc /proc --dev /dev --tmpfs /tmp \
+  --ro-bind "$cache" /tool --bind "$out" /work --chdir /work --clearenv \
+  --setenv PATH /usr/bin:/bin --setenv LC_ALL C --setenv LANG C --setenv TZ UTC \
+  --setenv HOME /tmp --setenv TMPDIR /tmp \
+  /usr/bin/timeout --kill-after=5s 120s /tool/jre/bin/java \
+    -XX:+UseSerialGC -XX:ActiveProcessorCount=1 -Xms32m -Xmx256m -Xss4m \
+    -cp /tool/tla2tools-1.7.4.jar tlc2.TLC -workers 1 -seed 1 -fp 0 \
+    -metadir states -config TraceCheck.cfg TraceCheck.tla
+tool-location=default licium-tlc-s3 cache
+jar-sha256=936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88

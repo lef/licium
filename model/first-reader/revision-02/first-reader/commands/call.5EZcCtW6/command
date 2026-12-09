@@ -1,0 +1,1 @@
+cd /out && set -eu && sha256sum -c SHA256SUMS >/dev/null && out=$(mktemp -d /out/quick.XXXXXX) && echo QUICK_OUT=$out && sh readback/run.sh "$out/readback" && cat "$out/readback/results.tsv" && cmp "$out/readback/healthy-d.stdout" "$out/readback/borrowed-u-e.stdout" && printf "readback: borrowed-u-e: borrowed identity mismatch:%s\\n" " " | cmp - "$out/readback/malformed.stderr"

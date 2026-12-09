@@ -1,0 +1,43 @@
+File "./BridgeProof.tla", line 50, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Branches,
+                  NEW CONSTANT Peers,
+                  NEW CONSTANT Base,
+                  NEW CONSTANT Merge,
+                  NEW CONSTANT Foreign,
+                  NEW CONSTANT Ghost,
+                  NEW CONSTANT Grant,
+                  NEW CONSTANT Retract,
+                  NEW CONSTANT SplitEvidence,
+                  NEW VARIABLE inbox,
+                  NEW VARIABLE firstBranch,
+                  NEW VARIABLE result,
+                  NEW VARIABLE replay,
+                  SameCutAgreement ==
+                    \A p, q \in Peers :
+                       inbox[p] = inbox[q] => result[p] = result[q],
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  Joint ==
+                    \A p, q \in Peers, s, t \in P!Slots :
+                       \A l, k, c, z :
+                          inbox[p] = inbox[q] /\ Admitted(result[p]) /\ c = z
+                          => (/\ Admitted(result[q])
+                              /\ Encoded(result[p]).rootIds
+                                 = P!RequestBody(s).rootIds
+                              /\ Encoded(result[q]).rootOrder
+                                 = P!RequestBody(t).rootOrder
+                              /\ EqualInputs
+                                   (Wrap(result[p], s, l, c),
+                                   Wrap(result[q], t, k, z))),
+                  SameWrapped ,
+                  FixtureEncoding ,
+                  SMT 
+           PROVE  SameCutAgreement => Joint
+File "./BridgeProof.tla", line 1, character 1 to line 53, character 4:
+[ERROR]: 1/31 obligations failed.
+There were backend errors processing module `"BridgeProof"`.

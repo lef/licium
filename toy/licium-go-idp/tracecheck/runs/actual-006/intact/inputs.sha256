@@ -1,0 +1,6 @@
+4743fc3551a8155112f44748f68c5d0ca98f015d0ef373243aa11596e670908b  toy/licium-go-idp/tracecheck/run.sh
+c9ff2ab7c162028f713506c7ef132196d811d1047241667f5920e35d4819d805  toy/licium-go-idp/tracecheck/check-trace.sh
+cd2fd55f7d859197c6a4d2c1db47aa77e1490ebdf902c7819ef258bf38a6b8e0  toy/licium-go-idp/tracecheck/trace2tla.jq
+667ec4020273648b0a6194583ffa7938e5f2545e3259255f0e0ad18b692439b0  toy/licium-go-idp/tracecheck/TraceCheck.tla
+8be66cf96a3d88c26d66fe4d28f07c7134bdfafccdb92f0f9cd0d6b97bce35b1  toy/licium-go-idp/tracecheck/TraceCheck.cfg
+055680c31adce54c7051fdb543402a9be557b668335e3eedbab8550831cd5a8a  toy/licium-go-idp/tracecheck/source.sha256

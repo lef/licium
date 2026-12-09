@@ -1,0 +1,258 @@
+File "./P4EffectiveCut.tla", line 35, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  Output(a) ==
+                    /\ a.resultPresent = TRUE /\ a.status = 0
+                       /\ a.stderr = ""
+                    /\ a.resultRelation
+                       = ProjectConflictRows(a.consumedMemberRows)
+                    /\ a.stdout = SerializeConflictRows(a.resultRelation),
+                  Agree(a, b) ==
+                    /\ CompleteLocalConsumption(a)
+                       /\ CompleteLocalConsumption(b)
+                    /\ a.consumedRootRows = b.consumedRootRows
+                    /\ a.consumedMemberRows = b.consumedMemberRows
+                    /\ a.consumedMemberIds = b.consumedMemberIds
+                    /\ a.resultPresent = TRUE /\ b.resultPresent = TRUE
+                    /\ a.resultRelation = b.resultRelation
+                       /\ a.stdout = b.stdout
+                    /\ a.status = 0 /\ b.status = 0 /\ a.stderr = ""
+                       /\ b.stderr = "",
+                  NEW CONSTANT RightCase,
+                  NEW CONSTANT RightFault,
+                  NEW CONSTANT RightTarget,
+                  NEW CONSTANT RightDup,
+                  NEW VARIABLE rRowsD,
+                  NEW VARIABLE rRowsE,
+                  NEW VARIABLE rClaim,
+                  NEW VARIABLE rTrace,
+                  NEW VARIABLE rD1,
+                  NEW VARIABLE rD2,
+                  NEW VARIABLE rE1,
+                  NEW VARIABLE rE2,
+                  NEW VARIABLE rSD1,
+                  NEW VARIABLE rSD2,
+                  NEW VARIABLE rSE1,
+                  NEW VARIABLE rSE2,
+                  NEW VARIABLE rDuD,
+                  NEW VARIABLE rDuE,
+                  NEW VARIABLE rArrival,
+                  EqualEffectiveInputs
+                    (a, b) ==
+                    /\ SemanticRequest(a) = SemanticRequest(b)
+                    /\ SourceScan(a).rootRows = SourceScan(b).rootRows
+                    /\ SelectedSource(a) = SelectedSource(b),
+                  NEW CONSTANT a,
+                  NEW CONSTANT b,
+                  CompleteLocalConsumption(a) ,
+                  CompleteLocalConsumption(b) ,
+                  Output(a) ,
+                  Output(b) ,
+                  EqualEffectiveInputs(a, b) ,
+                  ActualNamedRows ,
+                  SMT 
+           PROVE  Agree(a, b)
+File "./P4EffectiveCut.tla", line 30, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  CompleteLocalConsumption
+                    (a) ==
+                    IF a.localAtResolveRows = NoRecord
+                      THEN FALSE
+                      ELSE LET scan ==
+                                 ScanLocal
+                                   (a.localAtResolveRows,
+                                   a.request.rootOrder)
+                           IN  IF scan.missingRoot # NoRecord
+                                 THEN FALSE
+                                 ELSE 
+                                   /\ scan.memberIds
+                                   \subseteq 
+                                   RowIds(a.localAtResolveRows)
+                                   /\ a.localMissingMembers = {}
+                                   /\ a.consumedRootRows
+                                   = scan.resolvedRootRows
+                                   /\ a.consumedMemberRows
+                                   = RowsForIds
+                                   (a.localAtResolveRows, 
+                                   scan.memberIds)
+                                   /\ a.consumedMemberIds
+                                   = RowIds(a.consumedMemberRows),
+                  NEW CONSTANT RightCase,
+                  NEW CONSTANT RightFault,
+                  NEW CONSTANT RightTarget,
+                  NEW CONSTANT RightDup,
+                  NEW VARIABLE rRowsD,
+                  NEW VARIABLE rRowsE,
+                  NEW VARIABLE rClaim,
+                  NEW VARIABLE rTrace,
+                  NEW VARIABLE rD1,
+                  NEW VARIABLE rD2,
+                  NEW VARIABLE rE1,
+                  NEW VARIABLE rE2,
+                  NEW VARIABLE rSD1,
+                  NEW VARIABLE rSD2,
+                  NEW VARIABLE rSE1,
+                  NEW VARIABLE rSE2,
+                  NEW VARIABLE rDuD,
+                  NEW VARIABLE rDuE,
+                  NEW VARIABLE rArrival,
+                  SourceScan(a) ==
+                    ScanLocal(a.localAtResolveRows, a.request.rootOrder),
+                  SelectedSource(a) ==
+                    RowsForIds(a.localAtResolveRows, SourceScan(a).memberIds),
+                  NEW CONSTANT a,
+                  CompleteLocalConsumption(a) ,
+                  PhysicalRoots ,
+                  SMT 
+           PROVE  LET sc == SourceScan(a)
+                  IN  /\ a.consumedRootRows
+                         = {sc.rootRows.rootD, sc.rootRows.rootE}
+                      /\ a.consumedMemberRows = SelectedSource(a)
+                      /\ a.consumedMemberIds = RowIds(a.consumedMemberRows)
+File "./P4EffectiveCut.tla", line 23, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  ScanLocal(rows, order) ==
+                    LET rd == CheckedRoot(rows, order[1])
+                        re ==
+                          IF rd = NoRecord
+                            THEN NoRecord
+                            ELSE CheckedRoot(rows, order[2])
+                        md ==
+                          IF rd = NoRecord
+                            THEN NoRecord
+                            ELSE ParseMembers(rd)
+                        me ==
+                          IF re = NoRecord
+                            THEN NoRecord
+                            ELSE ParseMembers(re)
+                        absentRoot ==
+                          IF rd = NoRecord
+                            THEN order[1]
+                            ELSE IF re = NoRecord THEN order[2] ELSE NoRecord
+                    IN  [rootOrder |-> IF rd = NoRecord
+                                   THEN <<>>
+                                   ELSE 
+                                   IF re = NoRecord
+                                   THEN <<order[1]>>
+                                   ELSE order,
+                         rootRows |-> [rootD |-> rd, rootE |-> re],
+                         rootMembers |-> [rootD |-> md, rootE |-> me],
+                         missingRoot |-> absentRoot,
+                         resolvedRootRows |-> IF absentRoot = NoRecord
+                                   THEN {rd, re}
+                                   ELSE NoRecord,
+                         resolvedMembers |-> IF absentRoot = NoRecord
+                                   THEN [rootD |-> md, rootE |-> me]
+                                   ELSE NoRecord,
+                         memberIds |-> IF absentRoot = NoRecord
+                                   THEN md \cup me
+                                   ELSE NoRecord],
+                  NEW CONSTANT RightCase,
+                  NEW CONSTANT RightFault,
+                  NEW CONSTANT RightTarget,
+                  NEW CONSTANT RightDup,
+                  NEW VARIABLE rRowsD,
+                  NEW VARIABLE rRowsE,
+                  NEW VARIABLE rClaim,
+                  NEW VARIABLE rTrace,
+                  NEW VARIABLE rD1,
+                  NEW VARIABLE rD2,
+                  NEW VARIABLE rE1,
+                  NEW VARIABLE rE2,
+                  NEW VARIABLE rSD1,
+                  NEW VARIABLE rSD2,
+                  NEW VARIABLE rSE1,
+                  NEW VARIABLE rSE2,
+                  NEW VARIABLE rDuD,
+                  NEW VARIABLE rDuE,
+                  NEW VARIABLE rArrival,
+                  NEW CONSTANT l,
+                  NEW CONSTANT o,
+                  ScanLocal(l, o).missingRoot = NoRecord ,
+                  SMT 
+           PROVE  LET sc == ScanLocal(l, o)
+                  IN  sc.resolvedRootRows
+                      = {sc.rootRows.rootD, sc.rootRows.rootE}
+File "./P4EffectiveCut.tla", line 1, character 1 to line 58, character 77:
+[ERROR]: 3/43 obligations failed.
+There were backend errors processing module `"P4EffectiveCut"`.

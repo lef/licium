@@ -1,0 +1,1 @@
+cd /out/successor && sed -n "1,240p" README.md && sed -n "1,220p" tlaps/README.md

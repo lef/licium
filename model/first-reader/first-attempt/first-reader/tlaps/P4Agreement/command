@@ -1,0 +1,1 @@
+timeout --kill-after=5s 120s /out/proof-reader/proof-tools/tlaps/bin/tlapm --strict --threads 1 --nofp --timing --cache-dir .tlacache P4Agreement.tla

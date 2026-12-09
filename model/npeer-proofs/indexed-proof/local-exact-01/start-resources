@@ -1,0 +1,7 @@
+MemAvailable:    6769104 kB
+/proc/pressure/cpu
+some avg10=0.59 avg60=0.37 avg300=0.37 total=18236124
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+/proc/pressure/memory
+some avg10=0.00 avg60=0.00 avg300=0.00 total=0
+full avg10=0.00 avg60=0.00 avg300=0.00 total=0

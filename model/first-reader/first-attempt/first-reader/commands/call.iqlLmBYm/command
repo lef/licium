@@ -1,0 +1,1 @@
+ls -la /out/tmp.SsaRD43YIj; find /out/tmp.SsaRD43YIj -maxdepth 2 -type f -printf "%p %s\n"

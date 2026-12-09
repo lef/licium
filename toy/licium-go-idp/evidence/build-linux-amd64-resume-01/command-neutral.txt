@@ -1,0 +1,1 @@
+From the artifact directory: file -b idp; sha256sum idp; go version -m ./idp

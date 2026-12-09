@@ -1,0 +1,5 @@
+QUICK_OUT=/out/quick.GsrVhq
+PASS saved healthy D/E and borrowed-u-e readback; equal 89 bytes alone rejected
+healthy-d	local=10	borrowed=none	consumed=2-roots+7-members	status=0	stdout=89
+healthy-e	local=10	borrowed=none	consumed=2-roots+7-members	status=0	stdout=89
+borrowed-u-e	local=9	borrowed=u-e	consumed=2-roots+7-members	status=0	stdout=89

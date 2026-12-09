@@ -1,0 +1,10 @@
+Executable "cvc4" not found in this PATH:
+/out/proof-tools/tlaps/lib/tlapm/backends/bin:/usr/bin:/bin
+Executable "yices" not found in this PATH:
+/out/proof-tools/tlaps/lib/tlapm/backends/bin:/usr/bin:/bin
+Executable "veriT" not found in this PATH:
+/out/proof-tools/tlaps/lib/tlapm/backends/bin:/usr/bin:/bin
+Executable "SPASS" not found in this PATH:
+/out/proof-tools/tlaps/lib/tlapm/backends/bin:/usr/bin:/bin
+Executable "zipperposition" not found in this PATH:
+/out/proof-tools/tlaps/lib/tlapm/backends/bin:/usr/bin:/bin

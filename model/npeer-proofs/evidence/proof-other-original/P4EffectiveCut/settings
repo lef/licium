@@ -1,0 +1,2 @@
+wall-limit-seconds=120
+tlapm --strict --threads 1 --nofp --timing --cache-dir .tlacache  P4EffectiveCut.tla

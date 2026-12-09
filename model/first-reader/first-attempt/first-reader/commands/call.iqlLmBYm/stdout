@@ -1,0 +1,17 @@
+total 0
+drwx------ 5 1000 1000 100 Dec  2 05:06 .
+drwxr-xr-x 6 1000 1000 200 Dec  2 05:06 ..
+drwxr-xr-x 2 1000 1000 180 Dec  2 05:06 readback
+drwx------ 8 1000 1000 220 Dec  2 05:07 tlc
+drwx------ 4 1000 1000 100 Dec  2 05:06 tools
+/out/tmp.SsaRD43YIj/tlc/results.tsv 363
+/out/tmp.SsaRD43YIj/tlc/tlc-jar.sha256 65
+/out/tmp.SsaRD43YIj/tlc/java-version.txt 193
+/out/tmp.SsaRD43YIj/tools/tlc.jar 2274532
+/out/tmp.SsaRD43YIj/readback/malformed.stderr 53
+/out/tmp.SsaRD43YIj/readback/malformed.report 0
+/out/tmp.SsaRD43YIj/readback/malformed.attempt 31487
+/out/tmp.SsaRD43YIj/readback/borrowed-u-e.stdout 89
+/out/tmp.SsaRD43YIj/readback/healthy-e.stdout 89
+/out/tmp.SsaRD43YIj/readback/healthy-d.stdout 89
+/out/tmp.SsaRD43YIj/readback/results.tsv 238

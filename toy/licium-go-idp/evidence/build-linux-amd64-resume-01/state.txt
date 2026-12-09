@@ -1,0 +1,1 @@
+linux/amd64 cross-build succeeded (exit 0); static x86-64 ELF. Digest and normalized module/build metadata are retained in this directory. The raw command.txt and file.txt retain the temporary output path and are excluded from the checkpoint.

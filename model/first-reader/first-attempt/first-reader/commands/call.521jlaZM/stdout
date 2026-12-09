@@ -1,0 +1,52 @@
+case	actual_exit	invariants	last_action	generated	distinct	queued	depth
+H-root-D	12	NoMissingRootWitness	Resolve	206	109	72	5
+H-root-E	12	NoMissingRootWitness	Resolve	206	109	72	5
+H-member-D	12	NoMissingMemberWitness	Resolve	592	272	160	6
+H-member-E	12	NoMissingMemberWitness	Resolve	603	280	166	6
+H-complete-pair	12	NoCompletePairWitness	Use	52577	19022	6008	14
+/out/tmp.SsaRD43YIj/tlc/H-member-D/model/P4Judge.tla 3191
+/out/tmp.SsaRD43YIj/tlc/H-member-D/stderr 0
+/out/tmp.SsaRD43YIj/tlc/H-member-D/stdout 87351
+/out/tmp.SsaRD43YIj/tlc/H-member-E/exit 3
+/out/tmp.SsaRD43YIj/tlc/H-member-E/model/H-member-E.cfg 276
+/out/tmp.SsaRD43YIj/tlc/H-member-E/model/P4Candidate.tla 26617
+/out/tmp.SsaRD43YIj/tlc/H-member-E/model/P4Expected.tla 5311
+/out/tmp.SsaRD43YIj/tlc/H-member-E/model/P4Inputs.tla 6369
+/out/tmp.SsaRD43YIj/tlc/H-member-E/model/P4Judge.tla 3191
+/out/tmp.SsaRD43YIj/tlc/H-member-E/stderr 0
+/out/tmp.SsaRD43YIj/tlc/H-member-E/stdout 87329
+/out/tmp.SsaRD43YIj/tlc/H-retry-pair/model/H-retry-pair.cfg 289
+/out/tmp.SsaRD43YIj/tlc/H-retry-pair/model/P4Candidate.tla 26617
+/out/tmp.SsaRD43YIj/tlc/H-retry-pair/model/P4Expected.tla 5311
+/out/tmp.SsaRD43YIj/tlc/H-retry-pair/model/P4Inputs.tla 6369
+/out/tmp.SsaRD43YIj/tlc/H-retry-pair/model/P4Judge.tla 3191
+/out/tmp.SsaRD43YIj/tlc/H-retry-pair/stderr 0
+/out/tmp.SsaRD43YIj/tlc/H-retry-pair/stdout 1347
+/out/tmp.SsaRD43YIj/tlc/H-retry-pair/tmp/FiniteSets.tla 1693
+/out/tmp.SsaRD43YIj/tlc/H-retry-pair/tmp/Naturals.tla 2047
+/out/tmp.SsaRD43YIj/tlc/H-retry-pair/tmp/Sequences.tla 3990
+/out/tmp.SsaRD43YIj/tlc/H-root-D/exit 3
+/out/tmp.SsaRD43YIj/tlc/H-root-D/model/H-root-D.cfg 272
+/out/tmp.SsaRD43YIj/tlc/H-root-D/model/P4Candidate.tla 26617
+/out/tmp.SsaRD43YIj/tlc/H-root-D/model/P4Expected.tla 5311
+/out/tmp.SsaRD43YIj/tlc/H-root-D/model/P4Inputs.tla 6369
+/out/tmp.SsaRD43YIj/tlc/H-root-D/model/P4Judge.tla 3191
+/out/tmp.SsaRD43YIj/tlc/H-root-D/stderr 0
+/out/tmp.SsaRD43YIj/tlc/H-root-D/stdout 65420
+/out/tmp.SsaRD43YIj/tlc/H-root-E/exit 3
+/out/tmp.SsaRD43YIj/tlc/H-root-E/model/H-root-E.cfg 272
+/out/tmp.SsaRD43YIj/tlc/H-root-E/model/P4Candidate.tla 26617
+/out/tmp.SsaRD43YIj/tlc/H-root-E/model/P4Expected.tla 5311
+/out/tmp.SsaRD43YIj/tlc/H-root-E/model/P4Inputs.tla 6369
+/out/tmp.SsaRD43YIj/tlc/H-root-E/model/P4Judge.tla 3191
+/out/tmp.SsaRD43YIj/tlc/H-root-E/stderr 0
+/out/tmp.SsaRD43YIj/tlc/H-root-E/stdout 64500
+/out/tmp.SsaRD43YIj/tlc/java-version.txt 193
+/out/tmp.SsaRD43YIj/tlc/results.tsv 363
+/out/tmp.SsaRD43YIj/tlc/tlc-jar.sha256 65
+total 2224
+drwx------ 4 1000 1000     100 Dec  2 05:06 .
+drwx------ 5 1000 1000     100 Dec  2 05:06 ..
+drwx------ 2 1000 1000      80 Dec  2 05:06 downloads
+drwx------ 6 1000 1000     160 Dec  2 05:06 jre
+-rw------- 1 1000 1000 2274532 Dec  2 05:06 tlc.jar

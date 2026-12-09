@@ -11,8 +11,8 @@ A set of attributes is just Key:Value pairs. So I threw away the User table.
 Then, before writing a single line of the implementation, I poured a very large number of AI-agent tokens into trying to break the design. Nobody normally does this for an identity store.
 
 - **197 batches of experiments** (shell, SQLite, flat-file), up to 6 peers and 72 delivery schedules.
-- **Exhaustive state search** (TLC). Every normal-case state of a small fixed scenario, 68,041 of them, was visited, and all 5 deliberately broken designs were caught.
-- **Formal proof** (TLAPS). 4 modules, 8 theorems, and all 417 proof obligations machine-checked.
+- **Exhaustive state search** (TLC). For each fixed scenario, the machine visited every reachable state. The largest one (3 peers, 2 slots each) has 17,585,261 states at depth 35, with zero violations of the checked invariants. All 5 deliberately broken designs were caught.
+- **Formal proof** (TLAPS). 4 modules, 8 theorems, and all 417 proof obligations machine-checked. After that, proofs for the multi-head rules and proofs that do not fix the number of peers were added.
 
 The most surprising thing it found:
 
@@ -139,23 +139,33 @@ One person could do this much because AI agents (mainly Codex) burned a very lar
 
 **First, by running things (experiments).**
 
-- Executable experiments were stacked up as batches numbered E1 through E197. Each batch records its acceptance criteria, its results and what it does not establish. These per-batch records are not in this repository yet. They will be published in stages.
+- Executable experiments were stacked up as batches numbered E1 through E197. Each batch records its acceptance criteria, its results and what it does not establish. These per-batch records are now in [`model/batches/`](model/batches/) (plans, acceptance criteria, results and audits, 158 files). This is where most of the trial and error is visible. Most of the test scripts and fixtures are not included yet.
 - Distribution was exercised with 6 peers, 72 schedules and adversarial delivery orders.
 - Every pair and triple over 64 graphs (64² and 64³ cases) was searched for counterexamples.
 - Two providers were built: one on SQLite, and an independent one on flat-file/POSIX.
 - A real OIDC engine (`oidc-provider`) was connected through an adapter, and 63 suites were run. OIDC and signed machine-to-machine (M2M) authentication were carried on the same core.
+- A small OIDC IdP was also built with Go and SQLite (using the ZITADEL library). Two OPs, each with its own SQLite, were given the same changes in opposite orders and returned the same subject and claims. A separately recorded trace of 16 operations was accepted by TLC, and 3 deliberately altered traces were rejected (this covers only one of the two multi-head rules). No OIDC conformance suite was run. The code is in [`toy/licium-go-idp/`](toy/licium-go-idp/).
 
 **Then the design itself was checked by machine.**
 
 - The design settled by the experiments was rewritten in mathematics (TLA+), not in code.
-- The normal case of one fixed scenario (2 peers, 2 slots each, one claim) was explored exhaustively with TLC: 203,441 states generated, 68,041 distinct, with no violation of the checked invariants. A scenario with duplicates (98,369 distinct) was also exhausted.
+- The normal case of one fixed scenario (2 peers, 2 slots each, one claim) was explored exhaustively with TLC: 203,441 states generated, 68,041 distinct, with no violation of the checked invariants and no deadlock.
+- The scenario was then widened: the same Root arriving twice and three times (98,369 and 128,697), one more row (335,037), 3 slots (402,397), and 3 peers (382,509 with 1 slot each; 17,585,261 at depth 35 with 2 slots each). Each was explored to the end with no violation. The run records are in [`model/tlc-runs/`](model/tlc-runs/).
+- The two 3-peer runs, however, finished by resuming from a checkpoint. In the 17,585,261-state run the JVM crashed on JDK 17 (cause unknown), and the rest was run on JDK 21. For these two, the raw output is not in the repository, only the receipts. All of this is from one machine.
 - Five configurations with a deliberately injected defect each produced a counterexample.
-- A multi-head model was also exhausted with TLC (2 peers, 4 Root branches, 3 Publication branches). When the set that arrived is the same, the evaluation is the same regardless of arrival order. This part is not proved yet.
-- Proofs were written for 4 modules and 8 theorems, and TLAPS checked all 417 proof obligations. The proofs hold for behaviours of any length. But what they cover is conditional safety on a fixed small model (2 peers, 4 slots), not a generalisation over the number of peers or the size of the data.
+- Proofs were written for 4 modules and 8 theorems, and TLAPS checked all 417 proof obligations. TLC fixes a scenario and counts through its states one by one. A proof covers what lies outside that: it holds however many steps a behaviour takes. What these proofs cover is conditional safety on a fixed small model (2 peers, 4 slots).
 - The proofs are not vacuous. All 8 theorems have a concrete case meeting their premises, and all 24 variants with a deliberately broken conclusion failed to prove.
-- A first-time reader was given only the package and reproduced the proofs offline, in 105 seconds on Linux ARM64. The TLAPS build used then can no longer be downloaded from the same URL, because upstream replaced it.
+- A first-time reader was given only the package and reproduced the proofs offline, in 105 seconds on Linux ARM64. The records are in [`model/first-reader/`](model/first-reader/). The TLAPS build used then can no longer be downloaded from the same URL, because upstream replaced it.
 - The conditions for reproducing were then re-examined. The proofs are unchanged, and TLAPS is run with `--stretch 4`. Without it, a run on a busy machine can fail on a time limit inside TLAPS itself. On Linux x86_64, one script starting from an empty directory closed all four proofs and rejected a copy with one false line inserted (about 5 minutes in all). That script is [`model/reproduce-tlaps.sh`](model/reproduce-tlaps.sh).
 - On one Linux ARM64 machine, 158 of 160 runs closed. No run left a proof unproved. In the other 2, TLAPS itself ended abnormally, unrelated to the proofs. The cause is not known. When that happens, run it again.
+
+**Before publishing, the gaps were worked on.**
+
+- Two multi-head rules (what to do when there is more than one Head) were modelled in a fixed shape: N branches from one Base, one Merge, and one foreign Root. They were exhausted with TLC (2 peers, up to 4 Root branches and 3 Publication branches) and then proved with TLAPS (86 and 94 proof obligations). The number of peers and the number of branches may be any finite number. When the received set is the same, the evaluation is the same; receiving something again does not change the result; and a Head that was not received is never reported. All 36 variants with a premise removed or the conclusion broken failed to prove. The models and proofs are in [`model/multihead-tlaps/`](model/multihead-tlaps/). This is not a proof about DAGs of arbitrary shape.
+- The agreement proofs were extended so that the number of peers and slots is not fixed (43 proof obligations for the same history, 70 for independent histories). They hold for any two peers in any finite configuration that meets the fixture conditions. What is arbitrary is the peer and slot index; the fixture rows and the command stay fixed, and three recursive definitions are treated without unfolding them.
+- Whether the multi-head model connects to the agreement proofs was also examined. Having the same Heads is not enough to give the premise of the agreement proofs (the same inputs). There is a counterexample. The connection was proved only when the mapping of Root names, the row inventory and the applied claim are supplied separately (31 proof obligations).
+- Whether things eventually line up (liveness) was checked with TLC. With 2 peers, a fixed set to send, and the assumption that what should be delivered is eventually delivered (weak fairness), the results eventually agree and stay agreed. Without the assumption, there are counterexamples. This is a TLC check, not a proof.
+- The records for the other three are in the repository too: the proofs that do not fix the number of peers in [`model/npeer-proofs/`](model/npeer-proofs/), the bridge in [`model/multihead-bridge/`](model/multihead-bridge/), and liveness in [`model/multihead-liveness/`](model/multihead-liveness/). The two sets of proofs were run again on Linux x86_64 and the same numbers of proof obligations closed. The liveness TLC runs were not re-run.
 - Some things are not shown yet. The TLAPS build available today is a rolling release whose contents change, so it is not known whether the next build will pass. The script cannot pin the contents, so it records the sha256 of the archive and the TLAPS version it actually ran. Other operating systems and the stable TLAPS 1.5.0 were not tried.
 
 Proof attempts that fell short, and a batch that attacked and corrected its own evidence, were kept in the record.
@@ -198,13 +208,14 @@ The reference implementation today is not a product prototype. It confirms that 
 
 ## What has not been checked yet
 
-Nothing is hidden. This is where feedback is most wanted.
+Full disclosure: every weakness I know of, and everything not yet checked, is listed here. This is where feedback is most wanted.
 
-- The proofs start from a given set of Roots. How that set is determined (computing the HeadSet, accepting a Publication) is covered only by TLC and experiments, not inside the proofs.
-- TLC confirmed that when the set that arrived is the same, the evaluation does not depend on arrival order. That everything eventually reaches everyone, or convergence, is not checked yet.
-- Exploration of 3 peers, 3 slots and added rows has not finished.
-- The proofs are only on a fixed small model. Whether a different pin gives the same is unconfirmed.
-- The proofs are about the model, not about a Rust implementation that does not exist yet.
+- The proofs in the package start from a given set of Roots. How Heads are determined is proved only for two fixed shapes, not for DAGs of arbitrary shape and not for arbitrary Definitions.
+- The multi-head model and the agreement proofs are connected only conditionally. Having the same Heads is not enough. That one correctly realises the other (a refinement) is not shown.
+- That everything eventually reaches everyone and lines up was only checked with TLC, with 2 peers and under weak fairness. It is not proved. Nor is it a guarantee that a network delivers.
+- The TLC results are per fixed scenario. Nothing larger than 3 peers with 2 slots each has been exhausted.
+- A pin is fixed as a label inside the model. Whether a request for a different pin gives the same is unconfirmed.
+- The proofs are about the model, not about a Rust implementation that does not exist yet. The correspondence between model and implementation is not shown.
 - How to express a Conflict between Heads that never converge, and the default result under a Conflict, are undecided.
 - How to express uniqueness constraints (no two people with the same email, for example) is undecided.
 - Migration from LDAP, AD or SCIM has not been considered.
@@ -265,7 +276,24 @@ Behind them is the support.
   ```
 
 - `successor/tlaps/run.sh` inside the package is a record of the procedure at the time it was frozen. It expects the TLAPS build of that time, which can no longer be downloaded, so it does not run as is today.
-- The TLC run records and the record of the first-time reader's reproduction are not in this repository yet. They will be published in stages.
+
+**model/tlc-runs/** holds the TLC run records: the configurations, outputs and receipts for seven scenarios.
+
+**model/multihead-tlaps/** holds the models and proofs for the two multi-head rules.
+
+**model/batches/** holds the per-batch records from E1 through E197.
+
+**toy/licium-go-idp/** is the small OIDC IdP built with Go and SQLite. It is a verification toy, not something to use in production.
+
+**model/npeer-proofs/** holds the records of the agreement proofs that do not fix the number of peers.
+
+**model/multihead-bridge/** holds the records of the conditional bridge between the multi-head model and the agreement proofs.
+
+**model/multihead-liveness/** holds the records of the TLC liveness checks.
+
+**model/first-reader/** holds the records of the first-time reader's reproductions, including the first one, which did not fully succeed.
+
+These four are copied as they were in the working repository. Links in them that point outside their own directory do not resolve here.
 
 ## What this draws on
 

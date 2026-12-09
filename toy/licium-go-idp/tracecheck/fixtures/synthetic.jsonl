@@ -1,0 +1,8 @@
+{"store":"D","op":"receive","event":{"kind":"root","id":1},"result":{"heads":[1],"basis":[1],"rows":[],"strict":"incomplete","compatible":"incomplete","conflictWitness":[]}}
+{"store":"E","op":"receive","event":{"kind":"root","id":2},"result":{"heads":[2],"basis":[2],"rows":[],"strict":"incomplete","compatible":"incomplete","conflictWitness":[]}}
+{"store":"D","op":"receive","event":{"kind":"root","id":2},"result":{"heads":[1,2],"basis":[1,2],"rows":[],"strict":"incomplete","compatible":"incomplete","conflictWitness":[]}}
+{"store":"E","op":"receive","event":{"kind":"root","id":1},"result":{"heads":[1,2],"basis":[1,2],"rows":[],"strict":"incomplete","compatible":"incomplete","conflictWitness":[]}}
+{"store":"D","op":"receive","event":{"kind":"fact","id":1},"result":{"heads":[1,2],"basis":[1,2],"rows":[],"strict":"incomplete","compatible":"incomplete","conflictWitness":[]}}
+{"store":"D","op":"receive","event":{"kind":"fact","id":2},"result":{"heads":[1,2],"basis":[1,2],"rows":[[1,1],[2,2]],"strict":"conflict","compatible":"complete","conflictWitness":[[1,2]]}}
+{"store":"D","op":"receive","event":{"kind":"root","id":1},"result":{"heads":[1,2],"basis":[1,2],"rows":[[1,1],[2,2]],"strict":"conflict","compatible":"complete","conflictWitness":[[1,2]]}}
+{"store":"D","op":"evaluate","result":{"heads":[1,2],"basis":[1,2],"rows":[[1,1],[2,2]],"strict":"conflict","compatible":"complete","conflictWitness":[[1,2]]}}

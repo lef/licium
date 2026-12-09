@@ -1,0 +1,1 @@
+cd /out/successor && set -eu && sha256sum -c SHA256SUMS >/dev/null && time sh setup.sh tlaps-successor /out/proof-tools

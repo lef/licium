@@ -1,0 +1,11 @@
+1:(* module "P4LocalSuccessN": 258 total obligations *)
+1:File "./P4LocalSuccessN.tla", line 320, characters 56-57:
+2:[ERROR]: Could not prove or check:
+34:File "./P4LocalSuccessN.tla", line 319, characters 34-35:
+35:[ERROR]: Could not prove or check:
+65:File "./P4LocalSuccessN.tla", line 318, characters 27-28:
+66:[ERROR]: Could not prove or check:
+105:File "./P4LocalSuccessN.tla", line 321, characters 13-14:
+106:[ERROR]: Could not prove or check:
+139:File "./P4LocalSuccessN.tla", line 1, character 1 to line 337, character 80:
+140:[ERROR]: 4/256 obligations failed.

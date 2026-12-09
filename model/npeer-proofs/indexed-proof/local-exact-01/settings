@@ -1,0 +1,5 @@
+module=P4LocalSuccessN
+dialect=exact
+wall-limit-seconds=120
+bwrap --unshare-net; fresh scratch and cache; pinned tool
+tlapm --strict --threads 1 --nofp --timing --cache-dir .tlacache P4LocalSuccessN.tla

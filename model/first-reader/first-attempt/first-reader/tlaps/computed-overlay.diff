@@ -1,0 +1,32 @@
+--- P4Inputs.original
++++ P4Inputs.overlay
+@@ -67,7 +67 @@
+-RECURSIVE CommaTokens(_, _)
+-CommaTokens(text, token) ==
+-  IF Len(text) = 0 THEN {token}
+-  ELSE LET tail == SubSeq(text, 2, Len(text))
+-       IN IF SubSeq(text, 1, 1) = ","
+-          THEN {token} \cup CommaTokens(tail, "")
+-          ELSE CommaTokens(tail, token \o SubSeq(text, 1, 1))
++CONSTANT CommaTokens(_, _)
+@@ -81,8 +75 @@
+-RECURSIVE AsciiLess(_, _)
+-AsciiLess(left, right) ==
+-  IF Len(left) = 0 THEN Len(right) > 0
+-  ELSE IF Len(right) = 0 THEN FALSE
+-  ELSE IF SubSeq(left, 1, 1) # SubSeq(right, 1, 1)
+-       THEN CharRank(SubSeq(left, 1, 1)) < CharRank(SubSeq(right, 1, 1))
+-  ELSE AsciiLess(SubSeq(left, 2, Len(left)),
+-                 SubSeq(right, 2, Len(right)))
++CONSTANT AsciiLess(_, _)
+@@ -92,9 +79 @@
+-RECURSIVE SerializeConflictRows(_)
+-SerializeConflictRows(rows) ==
+-  IF rows = {} THEN ""
+-  ELSE LET first ==
+-             CHOOSE row \in rows :
+-               \A other \in rows :
+-                 ~AsciiLess(FormatConflictRow(other), FormatConflictRow(row))
+-       IN FormatConflictRow(first) \o "\n"
+-          \o SerializeConflictRows(rows \ {first})
++CONSTANT SerializeConflictRows(_)

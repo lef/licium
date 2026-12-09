@@ -1,0 +1,83 @@
+File "./P4RecordedOutputsN.tla", line 98, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  Next ==
+                    Issue
+                    \/ (\E s \in Slots :
+                           Open(s) \/ Apply(s) \/ Resolve(s) \/ Use(s))
+                    \/ (\E p \in Peers :
+                           DuplicateRoot(p)
+                           \/ (\E row \in ReceiveRows(p) : ReceiveNew(p, row)))
+                    \/ Quiesce,
+                  OutputInv == AttemptDomain /\ OutputSlots,
+                  PassiveObligation ==
+                    Issue
+                    \/ (\E p \in Peers :
+                           DuplicateRoot(p)
+                           \/ (\E row \in ReceiveRows(p) : ReceiveNew(p, row)))
+                    \/ Quiesce \/ UNCHANGED vars => 
+                    UNCHANGED attempts,
+                  ActiveAt(s) == Open(s) \/ Apply(s) \/ Resolve(s) \/ Use(s),
+                  <1>7 ,
+                  <1>2 ,
+                  Passive ,
+                  SMT 
+           PROVE  OutputSlots'
+File "./P4RecordedOutputsN.tla", line 96, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  OutputInv == AttemptDomain /\ OutputSlots,
+                  AttemptStep ,
+                  SMT 
+           PROVE  AttemptDomain'
+File "./P4RecordedOutputsN.tla", line 1, character 1 to line 137, character 77:
+[ERROR]: 2/122 obligations failed.
+There were backend errors processing module `"P4RecordedOutputsN"`.

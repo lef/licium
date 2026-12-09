@@ -1,0 +1,7 @@
+1:(* module "P4IndependentAgreementN": 65 total obligations *)
+1:File "./P4IndependentAgreementN.tla", line 59, characters 3-4:
+2:[ERROR]: Could not prove or check:
+76:File "./P4IndependentAgreementN.tla", line 49, characters 3-4:
+77:[ERROR]: Could not prove or check:
+220:File "./P4IndependentAgreementN.tla", line 1, character 1 to line 118, character 77:
+221:[ERROR]: 2/65 obligations failed.

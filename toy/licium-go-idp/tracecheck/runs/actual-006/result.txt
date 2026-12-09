@@ -1,0 +1,1 @@
+intact=pass wrong-result=deadlock phantom-head=deadlock event-swap=deadlock malformed-extra=reject malformed-duplicate=reject

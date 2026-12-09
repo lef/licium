@@ -1,0 +1,1 @@
+sha256sum /out/candidate.tar.gz && tar -xzf /out/candidate.tar.gz -C /out && find /out -maxdepth 2 -type f -print

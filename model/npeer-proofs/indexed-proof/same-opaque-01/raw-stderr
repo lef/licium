@@ -1,0 +1,223 @@
+File "./P4SameHistoryAgreementN.tla", line 83, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  NEW CONSTANT p \in Peers,
+                  NEW CONSTANT q \in Peers,
+                  NEW CONSTANT s \in Slots,
+                  NEW CONSTANT t \in Slots,
+                  NEW CONSTANT a,
+                  NEW CONSTANT b,
+                  EffectiveComparison ,
+                  SMT 
+           PROVE  CompleteLocalConsumption(a) /\ Output(a)
+                  /\ CompleteLocalConsumption(b) /\ 
+                  Output(b) => Agree(a, b)
+File "./P4SameHistoryAgreementN.tla", line 80, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  NEW CONSTANT p \in Peers,
+                  NEW CONSTANT q \in Peers,
+                  NEW CONSTANT s \in Slots,
+                  NEW CONSTANT t \in Slots,
+                  NEW CONSTANT a,
+                  NEW CONSTANT b,
+                  ObservedDoneAt ,
+                  SMT 
+           PROVE  SeenDone(t, b) => CompleteLocalConsumption(b) /\ Output(b)
+File "./P4SameHistoryAgreementN.tla", line 78, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  NEW CONSTANT p \in Peers,
+                  NEW CONSTANT q \in Peers,
+                  NEW CONSTANT s \in Slots,
+                  NEW CONSTANT t \in Slots,
+                  NEW CONSTANT a,
+                  NEW CONSTANT b,
+                  ObservedDoneAt ,
+                  SMT 
+           PROVE  SeenDone(s, a) => CompleteLocalConsumption(a) /\ Output(a)
+File "./P4SameHistoryAgreementN.tla", line 66, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  NEW CONSTANT p \in Peers,
+                  NEW CONSTANT q \in Peers,
+                  NEW CONSTANT s \in Slots,
+                  NEW CONSTANT t \in Slots,
+                  NEW CONSTANT a,
+                  NEW CONSTANT b,
+                  SnapshotComparison ,
+                  SMT 
+           PROVE  CompleteLocalConsumption(a) /\ Output(a)
+                  /\ CompleteLocalConsumption(b) /\ 
+                  Output(b) => Agree(a, b)
+File "./P4SameHistoryAgreementN.tla", line 63, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  NEW CONSTANT p \in Peers,
+                  NEW CONSTANT q \in Peers,
+                  NEW CONSTANT s \in Slots,
+                  NEW CONSTANT t \in Slots,
+                  NEW CONSTANT a,
+                  NEW CONSTANT b,
+                  ObservedDoneAt ,
+                  SMT 
+           PROVE  SeenDone(t, b) => CompleteLocalConsumption(b) /\ Output(b)
+File "./P4SameHistoryAgreementN.tla", line 61, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  NEW CONSTANT p \in Peers,
+                  NEW CONSTANT q \in Peers,
+                  NEW CONSTANT s \in Slots,
+                  NEW CONSTANT t \in Slots,
+                  NEW CONSTANT a,
+                  NEW CONSTANT b,
+                  ObservedDoneAt ,
+                  SMT 
+           PROVE  SeenDone(s, a) => CompleteLocalConsumption(a) /\ Output(a)
+File "./P4SameHistoryAgreementN.tla", line 1, character 1 to line 86, character 77:
+[ERROR]: 6/43 obligations failed.
+There were backend errors processing module `"P4SameHistoryAgreementN"`.

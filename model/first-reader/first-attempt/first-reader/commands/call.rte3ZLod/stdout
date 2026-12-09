@@ -1,0 +1,13 @@
+PASS saved healthy D/E and borrowed-u-e readback; equal 89 bytes alone rejected
+healthy-d	local=10	borrowed=none	consumed=2-roots+7-members	status=0	stdout=89
+healthy-e	local=10	borrowed=none	consumed=2-roots+7-members	status=0	stdout=89
+borrowed-u-e	local=9	borrowed=u-e	consumed=2-roots+7-members	status=0	stdout=89
+RECEIPT_DIR=/out/tmp.SsaRD43YIj
+total 52
+-rw-r--r-- 1 1000 1000    89 Dec  2 05:06 borrowed-u-e.stdout
+-rw-r--r-- 1 1000 1000    89 Dec  2 05:06 healthy-d.stdout
+-rw-r--r-- 1 1000 1000    89 Dec  2 05:06 healthy-e.stdout
+-rw-r--r-- 1 1000 1000 31487 Dec  2 05:06 malformed.attempt
+-rw-r--r-- 1 1000 1000     0 Dec  2 05:06 malformed.report
+-rw-r--r-- 1 1000 1000    53 Dec  2 05:06 malformed.stderr
+-rw-r--r-- 1 1000 1000   238 Dec  2 05:06 results.tsv

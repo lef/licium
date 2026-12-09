@@ -1,0 +1,15 @@
+1:(* module "P4SameHistoryAgreementN": 43 total obligations *)
+1:File "./P4SameHistoryAgreementN.tla", line 83, characters 3-4:
+2:[ERROR]: Could not prove or check:
+39:File "./P4SameHistoryAgreementN.tla", line 80, characters 3-4:
+40:[ERROR]: Could not prove or check:
+75:File "./P4SameHistoryAgreementN.tla", line 78, characters 3-4:
+76:[ERROR]: Could not prove or check:
+111:File "./P4SameHistoryAgreementN.tla", line 66, characters 3-4:
+112:[ERROR]: Could not prove or check:
+149:File "./P4SameHistoryAgreementN.tla", line 63, characters 3-4:
+150:[ERROR]: Could not prove or check:
+185:File "./P4SameHistoryAgreementN.tla", line 61, characters 3-4:
+186:[ERROR]: Could not prove or check:
+221:File "./P4SameHistoryAgreementN.tla", line 1, character 1 to line 86, character 77:
+222:[ERROR]: 6/43 obligations failed.

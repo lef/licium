@@ -1,0 +1,1 @@
+sha256sum /tmp/candidate.tar.gz && tar -tzf /tmp/candidate.tar.gz | head -50

@@ -1,0 +1,1 @@
+set -eu; out=/out/proof-reader; mkdir "$out"; cd successor; date -u +START=%FT%TZ; sha256sum -c SHA256SUMS >/dev/null; sh setup.sh tlaps-successor "$out/proof-tools"; date -u +SETUP_DONE=%FT%TZ; TLAPM="$out/proof-tools/tlaps/bin/tlapm" sh tlaps/run.sh "$out/proof" successor; date -u +FINISH=%FT%TZ; cat "$out/proof/results.tsv"; echo PROOF_RECEIPTS=$out/proof

@@ -1,0 +1,3 @@
+wall-limit-seconds=120
+tlapm --strict --threads 1 --nofp --timing --cache-dir .tlacache P4LocalSuccess.tla
+fresh scratch; fresh .tlacache; bwrap unshare-net; fixed source and tool pins

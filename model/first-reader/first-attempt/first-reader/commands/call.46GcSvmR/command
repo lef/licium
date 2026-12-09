@@ -1,0 +1,1 @@
+find /out/proof-reader/proof -maxdepth 3 -type f -printf "%p %s\n" | sort; cat /out/proof-reader/proof/results.tsv 2>/dev/null || true; for f in /out/proof-reader/proof/P4Agreement/exit /out/proof-reader/proof/P4Agreement/stdout /out/proof-reader/proof/P4Agreement/stderr; do test ! -f "$f" || { echo ====\$f; sed -n "1,160p" "$f"; }; done

@@ -1,0 +1,65 @@
+File "./BridgeProof.tla", line 27, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Branches,
+                  NEW CONSTANT Peers,
+                  NEW CONSTANT Base,
+                  NEW CONSTANT Merge,
+                  NEW CONSTANT Foreign,
+                  NEW CONSTANT Ghost,
+                  NEW CONSTANT Grant,
+                  NEW CONSTANT Retract,
+                  NEW CONSTANT SplitEvidence,
+                  NEW VARIABLE inbox,
+                  NEW VARIABLE firstBranch,
+                  NEW VARIABLE result,
+                  NEW VARIABLE replay,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  P!SuppliedRootOrder == <<"r-d", "r-e">>,
+                  P!SuppliedRootIds == {"r-d", "r-e"},
+                  P!RequestBody(s) ==
+                    [peer |-> P!SlotPeer(s), 
+                     slot |-> s, claimId |-> P!ClaimBody.id,
+                     command |-> P!ClaimBody.command,
+                     semanticProfile |-> P!ClaimBody.semanticProfile,
+                     checkedDefinitionRows |-> P!ClaimBody.checkedDefinitionRows,
+                     implementationSourcePins |-> P!ClaimBody.implementationSourcePins,
+                     checkerAssumption |-> P!ClaimBody.checkerAssumption,
+                     rootOrder |-> P!SuppliedRootOrder,
+                     rootIds |-> P!SuppliedRootIds,
+                     pinText |-> P!SuppliedPinText],
+                  Supported(v) == v.heads \subseteq {G, R},
+                  Encoded(v) ==
+                    IF ~Supported(v)
+                      THEN [kind |-> "unmapped", heads |-> v.heads]
+                      ELSE LET ids ==
+                                 (IF G \in v.heads THEN {"r-d"} ELSE {})
+                                 \cup (
+                                 IF R \in v.heads THEN {"r-e"} ELSE {})
+                               order ==
+                                 IF G \in v.heads
+                                   THEN 
+                                   IF R \in v.heads
+                                   THEN <<"r-d", "r-e">>
+                                   ELSE <<"r-d">>
+                                   ELSE 
+                                   IF R \in v.heads
+                                   THEN <<"r-e">>
+                                   ELSE <<>>
+                           IN  [kind |-> "roots", 
+                                rootIds |-> ids, 
+                                rootOrder |-> order],
+                  Admitted(v) == v.heads = {G, R},
+                  SMT 
+           PROVE  \A v, s :
+                     Admitted(v)
+                     => (/\ Encoded(v).kind = "roots"
+                         /\ Encoded(v).rootIds = P!RequestBody(s).rootIds
+                         /\ Encoded(v).rootOrder = P!RequestBody(s).rootOrder)
+File "./BridgeProof.tla", line 1, character 1 to line 47, character 4:
+[ERROR]: 1/18 obligations failed.
+There were backend errors processing module `"BridgeProof"`.

@@ -1,0 +1,4 @@
+3aceb8308f6e10cf241d237b5d490f744d3546f5223015096759e14371c2ef5e  model/prepublic-multihead-liveness/extended/run.sh
+77457cb9a765258961736a64de0b8b3069928ac249949869ebb74792437f6563  model/prepublic-multihead-liveness/source/Delivery.tla
+2d973ad45d9bcce8735d4629a1bc500e8edda3fe15e2da6847925ce629c3f2c6  model/prepublic-multihead-liveness/source/MultiHead.tla
+c756e8674e4c63f5939e41dd52a34c4e0758deeed250e4cffcf950574910274e  model/prepublic-multihead-liveness/source/cfg/published-fair3.cfg

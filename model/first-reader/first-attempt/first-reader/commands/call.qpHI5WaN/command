@@ -1,0 +1,1 @@
+tar -xzf /tmp/candidate.tar.gz -C /out && sha256sum /tmp/candidate.tar.gz && sed -n "1,240p" README.md

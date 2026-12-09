@@ -1,0 +1,19 @@
+TLAPS: all four targets passed; logs and results: /out/proof
+proof_elapsed_seconds=105
+module	generated	proved	exit
+P4LocalSuccess	218	217	0
+P4Agreement	111	111	0
+P4IndependentHistories	46	46	0
+P4EffectiveCut	43	43	0
+P4LocalSuccess stdout-lines=18
+P4LocalSuccess stderr-lines=2
+P4LocalSuccess exit=0
+P4Agreement stdout-lines=18
+P4Agreement stderr-lines=2
+P4Agreement exit=0
+P4IndependentHistories stdout-lines=18
+P4IndependentHistories stderr-lines=2
+P4IndependentHistories exit=0
+P4EffectiveCut stdout-lines=18
+P4EffectiveCut stderr-lines=2
+P4EffectiveCut exit=0

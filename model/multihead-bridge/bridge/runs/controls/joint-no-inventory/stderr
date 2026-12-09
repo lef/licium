@@ -1,0 +1,28 @@
+File "./Control.tla", line 10, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Branches,
+                  NEW CONSTANT Peers,
+                  NEW CONSTANT Base,
+                  NEW CONSTANT Merge,
+                  NEW CONSTANT Foreign,
+                  NEW CONSTANT Ghost,
+                  NEW CONSTANT Grant,
+                  NEW CONSTANT Retract,
+                  NEW CONSTANT SplitEvidence,
+                  NEW VARIABLE inbox,
+                  NEW VARIABLE firstBranch,
+                  NEW VARIABLE result,
+                  NEW VARIABLE replay,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  JoinedState ,
+                  SameCuts ,
+                  PTL 
+           PROVE  Spec => []ChangedJoint
+File "./Control.tla", line 1, character 1 to line 11, character 4:
+[ERROR]: 1/4 obligations failed.
+There were backend errors processing module `"Control"`.

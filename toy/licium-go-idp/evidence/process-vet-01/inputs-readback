@@ -1,0 +1,11 @@
+go.mod: OK
+go.sum: OK
+adapter/engine_keys.go: OK
+adapter/engine_keys_test.go: OK
+adapter/storage.go: OK
+adapter/storage_test.go: OK
+cmd/main.go: OK
+cmd/main_test.go: OK
+cmd/process_e2e_test.go: OK
+store/store.go: OK
+store/store_test.go: OK

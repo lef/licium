@@ -1,0 +1,121 @@
+/out/proof-reader/proof/P4Agreement/command 150
+/out/proof-reader/proof/P4Agreement/end.utc 21
+/out/proof-reader/proof/P4Agreement/exit 3
+/out/proof-reader/proof/P4Agreement/start.utc 21
+/out/proof-reader/proof/P4Agreement/stderr 3450
+/out/proof-reader/proof/P4Agreement/stdout 757
+/out/proof-reader/proof/P4LocalSuccess/command 153
+/out/proof-reader/proof/P4LocalSuccess/end.utc 21
+/out/proof-reader/proof/P4LocalSuccess/exit 2
+/out/proof-reader/proof/P4LocalSuccess/start.utc 21
+/out/proof-reader/proof/P4LocalSuccess/stderr 112
+/out/proof-reader/proof/P4LocalSuccess/stdout 769
+/out/proof-reader/proof/computed-overlay.diff 1182
+/out/proof-reader/proof/config 2662
+/out/proof-reader/proof/config.stderr 588
+/out/proof-reader/proof/diff.stderr 0
+/out/proof-reader/proof/library-path 53
+/out/proof-reader/proof/library-path.stderr 0
+/out/proof-reader/proof/profile 10
+/out/proof-reader/proof/results.tsv 54
+/out/proof-reader/proof/source-check.log 235
+/out/proof-reader/proof/tool-check.log 254
+/out/proof-reader/proof/version 8
+/out/proof-reader/proof/version.stderr 0
+module	generated	proved	exit
+P4LocalSuccess	218	217	0
+====$f
+10
+====$f
+(* module "P4Agreement": 111 total obligations *)
+(* created new ".tlacache/P4Agreement.tlaps/P4Agreement.thy" *)
+(* fingerprints written in ".tlacache/P4Agreement.tlaps/fingerprints" *)
+(*      operation | time (seconds) *)
+(* ---------------+--------------- *)
+(*        parsing | 0.283549       *)
+(*       analysis | 0.726326       *)
+(*     generation | 0.000000       *)
+(* simplification | 0.000387       *)
+(*     formatting | 0.000000       *)
+(*    interaction | 28.900938      *)
+(*       checking | 0.000003       *)
+(*     fp_loading | 0.000000       *)
+(*      fp_saving | 0.000000       *)
+(*     fp_compute | 0.000000       *)
+(*          other | 0.048396       *)
+(* ---------------+--------------- *)
+(*          total | 29.959607      *)
+====$f
+File "./P4Agreement.tla", line 30, characters 27-28:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  UnusedAttempt ==
+                    [phase |-> "unused", 
+                     reason |-> NoRecord, 
+                     request |-> NoRecord,
+                     availabilityAtOpenRows |-> NoRecord,
+                     availabilityAtOpenIds |-> NoRecord,
+                     appliedClaim |-> NoRecord,
+                     localAtResolveRows |-> NoRecord,
+                     localAtResolveIds |-> NoRecord,
+                     checkedRootOrder |-> NoRecord,
+                     checkedRootRows |-> NoRecord,
+                     checkedRootMembers |-> NoRecord,
+                     missingRoot |-> NoRecord, 
+                     resolvedRootRows |-> NoRecord,
+                     resolvedMembers |-> NoRecord,
+                     resolvedMemberIds |-> NoRecord,
+                     localHeldMemberRows |-> NoRecord,
+                     localHeldMemberIds |-> NoRecord,
+                     localMissingMembers |-> NoRecord,
+                     heldMemberRows |-> NoRecord, 
+                     heldMemberIds |-> NoRecord,
+                     remoteAtResolveRows |-> NoRecord,
+                     remoteAtResolveIds |-> NoRecord,
+                     borrowedRows |-> NoRecord, 
+                     borrowedIds |-> NoRecord, 
+                     consumedRootRows |-> NoRecord,
+                     consumedMemberRows |-> NoRecord,
+                     consumedMemberIds |-> NoRecord, 
+                     resultPresent |-> FALSE, 
+                     resultInput |-> NoRecord, 
+                     resultRelation |-> NoRecord, 
+                     stdout |-> NoRecord, 
+                     stderr |-> NoRecord, 
+                     status |-> NoRecord, 
+                     receiptBeforeUse |-> NoRecord],
+                  OutKeys ==
+                    {"phase", "consumedMemberRows", "resultRelation",
+                     "stdout", "resultPresent", "status", "stderr"},
+                  Well(a) == OutKeys \subseteq DOMAIN a,
+                  SMTT(20) 
+           PROVE  Well(UnusedAttempt)
+File "./P4Agreement.tla", line 1, character 1 to line 154, character 77:
+[ERROR]: 1/111 obligations failed.
+There were backend errors processing module `"P4Agreement"`.

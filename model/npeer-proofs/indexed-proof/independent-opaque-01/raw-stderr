@@ -1,0 +1,222 @@
+File "./P4IndependentAgreementN.tla", line 59, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  FixtureShape ==
+                    /\ IsFiniteSet(Peers) /\ IsFiniteSet(Slots)
+                    /\ StartsD \subseteq Peers
+                    /\ DeliveryPeer \in [Peers -> Peers]
+                    /\ \A p \in Peers :
+                          (p \in StartsD) # (DeliveryPeer[p] \in StartsD)
+                    /\ SlotOwner \in [Slots -> Peers]
+                    /\ SlotIndex \in [Slots -> 1..Cardinality(Slots)]
+                    /\ \A s, t \in Slots :
+                          SlotOwner[s] = SlotOwner[t]
+                          /\ SlotIndex[s] = SlotIndex[t] => 
+                          s = t
+                    /\ \A s \in Slots :
+                          SlotIndex[s] > 1
+                          => (\E t \in Slots :
+                                 SlotOwner[s] = SlotOwner[t]
+                                 /\ 
+                                 SlotIndex[s] = SlotIndex[t] + 1),
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  NEW CONSTANT RightCase,
+                  NEW CONSTANT RightFault,
+                  NEW CONSTANT RightTarget,
+                  NEW CONSTANT RightDup,
+                  NEW VARIABLE rInventory,
+                  NEW VARIABLE rAttempts,
+                  NEW VARIABLE rSeals,
+                  NEW VARIABLE rSeen,
+                  NEW VARIABLE rClaim,
+                  NEW VARIABLE rTrace,
+                  NEW VARIABLE rArrival,
+                  Right!FixtureShape ==
+                    /\ Right!IsFiniteSet(Peers) /\ Right!IsFiniteSet(Slots)
+                    /\ StartsD \subseteq Peers
+                    /\ DeliveryPeer \in [Peers -> Peers]
+                    /\ \A p \in Peers :
+                          (p \in StartsD) # (DeliveryPeer[p] \in StartsD)
+                    /\ SlotOwner \in [Slots -> Peers]
+                    /\ SlotIndex \in [Slots -> 1..Right!Cardinality(Slots)]
+                    /\ \A s, t \in Slots :
+                          SlotOwner[s] = SlotOwner[t]
+                          /\ SlotIndex[s] = SlotIndex[t] => 
+                          s = t
+                    /\ \A s \in Slots :
+                          SlotIndex[s] > 1
+                          => (\E t \in Slots :
+                                 SlotOwner[s] = SlotOwner[t]
+                                 /\ 
+                                 SlotIndex[s] = SlotIndex[t] + 1)
+           PROVE  Right!FixtureShape = FixtureShape
+File "./P4IndependentAgreementN.tla", line 49, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  RowDefCompatible ==
+                    <<"def-compatible", "definition", "-", "-", "-", "-",
+                      "-", "-", "-", "compatible">>,
+                  RowDefResolution ==
+                    <<"def-resolution", "definition", "-", "-", "-", "-",
+                      "-", "-", "-", "resolution-choice">>,
+                  RowDefStrict ==
+                    <<"def-strict", "definition", "-", "-", "-", "-", "-",
+                      "-", "-", "grant-retract">>,
+                  RowDefUnique ==
+                    <<"def-unique", "definition", "-", "-", "-", "-", "-",
+                      "-", "-", "unique-login">>,
+                  RowG0 ==
+                    <<"g0", "fact", "alice", "role", "admin", "line-role",
+                      "-", "-", "-", "-">>,
+                  RowR0 ==
+                    <<"r0", "root", "authority", "-", "-", "-", "-", "-",
+                      "def-compatible,def-resolution,def-strict,def-unique,g0",
+                      "-">>,
+                  RowRD ==
+                    <<"r-d", "root", "authority", "-", "-", "-", "-", "r0",
+                      "def-compatible,def-resolution,def-strict,def-unique,g0,u-d",
+                      "-">>,
+                  RowUD ==
+                    <<"u-d", "fact", "Alice", "login", "alice",
+                      "line-login-a", "-", "-", "-", "-">>,
+                  RowRE ==
+                    <<"r-e", "root", "authority", "-", "-", "-", "-", "r0",
+                      "def-compatible,def-resolution,def-strict,def-unique,g0,u-e",
+                      "-">>,
+                  RowUE ==
+                    <<"u-e", "fact", "Bob", "login", "alice", "line-login-b",
+                      "-", "-", "-", "-">>,
+                  CheckedDefinitionRows ==
+                    {RowDefCompatible, RowDefResolution, RowDefStrict,
+                     RowDefUnique},
+                  BaseRows == CheckedDefinitionRows \cup {RowG0, RowR0},
+                  InitialRowsD == BaseRows \cup {RowRD, RowUD},
+                  InitialRowsE == BaseRows \cup {RowRE, RowUE},
+                  InitialRows(p) ==
+                    IF p \in StartsD THEN InitialRowsD ELSE InitialRowsE,
+                  RemoteRootRow(p) == IF p \in StartsD THEN RowRE ELSE RowRD,
+                  RemoteFactRow(p) == IF p \in StartsD THEN RowUE ELSE RowUD,
+                  ReceiveRows(p) == {RemoteRootRow(p), RemoteFactRow(p)},
+                  InventoryDomain(p) ==
+                    {InitialRows(p) \cup extra :
+                       extra \in SUBSET ReceiveRows(p)},
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  NEW CONSTANT RightCase,
+                  NEW CONSTANT RightFault,
+                  NEW CONSTANT RightTarget,
+                  NEW CONSTANT RightDup,
+                  NEW VARIABLE rInventory,
+                  NEW VARIABLE rAttempts,
+                  NEW VARIABLE rSeals,
+                  NEW VARIABLE rSeen,
+                  NEW VARIABLE rClaim,
+                  NEW VARIABLE rTrace,
+                  NEW VARIABLE rArrival,
+                  Right!RowDefCompatible ==
+                    <<"def-compatible", "definition", "-", "-", "-", "-",
+                      "-", "-", "-", "compatible">>,
+                  Right!RowDefResolution ==
+                    <<"def-resolution", "definition", "-", "-", "-", "-",
+                      "-", "-", "-", "resolution-choice">>,
+                  Right!RowDefStrict ==
+                    <<"def-strict", "definition", "-", "-", "-", "-", "-",
+                      "-", "-", "grant-retract">>,
+                  Right!RowDefUnique ==
+                    <<"def-unique", "definition", "-", "-", "-", "-", "-",
+                      "-", "-", "unique-login">>,
+                  Right!RowG0 ==
+                    <<"g0", "fact", "alice", "role", "admin", "line-role",
+                      "-", "-", "-", "-">>,
+                  Right!RowR0 ==
+                    <<"r0", "root", "authority", "-", "-", "-", "-", "-",
+                      "def-compatible,def-resolution,def-strict,def-unique,g0",
+                      "-">>,
+                  Right!RowRD ==
+                    <<"r-d", "root", "authority", "-", "-", "-", "-", "r0",
+                      "def-compatible,def-resolution,def-strict,def-unique,g0,u-d",
+                      "-">>,
+                  Right!RowUD ==
+                    <<"u-d", "fact", "Alice", "login", "alice",
+                      "line-login-a", "-", "-", "-", "-">>,
+                  Right!RowRE ==
+                    <<"r-e", "root", "authority", "-", "-", "-", "-", "r0",
+                      "def-compatible,def-resolution,def-strict,def-unique,g0,u-e",
+                      "-">>,
+                  Right!RowUE ==
+                    <<"u-e", "fact", "Bob", "login", "alice", "line-login-b",
+                      "-", "-", "-", "-">>,
+                  Right!CheckedDefinitionRows ==
+                    {Right!RowDefCompatible, Right!RowDefResolution,
+                     Right!RowDefStrict, Right!RowDefUnique},
+                  Right!BaseRows ==
+                    Right!CheckedDefinitionRows
+                    \cup {Right!RowG0, Right!RowR0},
+                  Right!InitialRowsD ==
+                    Right!BaseRows \cup {Right!RowRD, Right!RowUD},
+                  Right!InitialRowsE ==
+                    Right!BaseRows \cup {Right!RowRE, Right!RowUE},
+                  Right!InitialRows(p) ==
+                    IF p \in StartsD
+                      THEN Right!InitialRowsD
+                      ELSE Right!InitialRowsE,
+                  Right!RemoteRootRow
+                    (p) == IF p \in StartsD THEN Right!RowRE ELSE Right!RowRD,
+                  Right!RemoteFactRow
+                    (p) == IF p \in StartsD THEN Right!RowUE ELSE Right!RowUD,
+                  Right!ReceiveRows(p) ==
+                    {Right!RemoteRootRow(p), Right!RemoteFactRow(p)},
+                  Right!InventoryDomain
+                    (p) ==
+                    {Right!InitialRows(p) \cup extra :
+                       extra \in SUBSET Right!ReceiveRows(p)},
+                  SMT 
+           PROVE  \A p : Right!InventoryDomain(p) = InventoryDomain(p)
+File "./P4IndependentAgreementN.tla", line 1, character 1 to line 118, character 77:
+[ERROR]: 2/65 obligations failed.
+There were backend errors processing module `"P4IndependentAgreementN"`.

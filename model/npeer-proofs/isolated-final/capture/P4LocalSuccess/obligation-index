@@ -1,0 +1,3 @@
+1:(* module "P4LocalSuccess": 218 total obligations *)
+1:File "./P4LocalSuccess.tla", line 1, character 1 to line 308, character 80:
+2:[INFO]: All 217 obligations proved.

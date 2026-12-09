@@ -1,0 +1,95 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Warning: Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 0 and seed 1 with 1 worker on 1 cores with 371MB heap and 64MB offheap memory [pid: 3] (Linux 6.18.58.1-microsoft-standard-WSL2 aarch64, Eclipse Adoptium 17.0.20.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /model/Delivery.tla
+Parsing file /model/MultiHead.tla
+Parsing file /work/Naturals.tla
+Parsing file /work/FiniteSets.tla
+Parsing file /work/Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module MultiHead
+Semantic processing of module Delivery
+Starting... (2026-12-05 05:44:03)
+Implied-temporal checking--satisfiability problem has 1 branches.
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-05 05:44:03.
+Progress(3) at 2026-12-05 05:44:06: 42 states generated (42 s/min), 29 distinct states found (29 ds/min), 27 states left on queue.
+Checking temporal properties for the current state space with 1013 total distinct states at (2026-12-05 05:45:07)
+Finished checking temporal properties in 00s at 2026-12-05 05:45:07
+Progress(6) at 2026-12-05 05:45:07: 19,611 states generated (19,569 s/min), 3,728 distinct states found (3,699 ds/min), 2,714 states left on queue.
+Checking temporal properties for the current state space with 2018 total distinct states at (2026-12-05 05:46:07)
+Finished checking temporal properties in 00s at 2026-12-05 05:46:08
+Progress(6) at 2026-12-05 05:46:08: 38,933 states generated (19,322 s/min), 6,415 distinct states found (2,687 ds/min), 4,396 states left on queue.
+Checking temporal properties for the current state space with 3201 total distinct states at (2026-12-05 05:47:08)
+Finished checking temporal properties in 00s at 2026-12-05 05:47:08
+Progress(7) at 2026-12-05 05:47:08: 60,961 states generated (22,028 s/min), 9,254 distinct states found (2,839 ds/min), 6,052 states left on queue.
+Checking temporal properties for the current state space with 4460 total distinct states at (2026-12-05 05:48:08)
+Finished checking temporal properties in 00s at 2026-12-05 05:48:08
+Progress(7) at 2026-12-05 05:48:09: 84,428 states generated (23,467 s/min), 12,025 distinct states found (2,771 ds/min), 7,564 states left on queue.
+Checking temporal properties for the current state space with 6009 total distinct states at (2026-12-05 05:49:09)
+Finished checking temporal properties in 00s at 2026-12-05 05:49:10
+Progress(7) at 2026-12-05 05:49:10: 113,467 states generated (29,039 s/min), 14,951 distinct states found (2,926 ds/min), 8,941 states left on queue.
+Checking temporal properties for the current state space with 8102 total distinct states at (2026-12-05 05:50:10)
+Finished checking temporal properties in 01s at 2026-12-05 05:50:11
+Progress(8) at 2026-12-05 05:50:11: 152,143 states generated (38,676 s/min), 18,612 distinct states found (3,661 ds/min), 10,509 states left on queue.
+Checking temporal properties for the current state space with 10457 total distinct states at (2026-12-05 05:51:11)
+Finished checking temporal properties in 00s at 2026-12-05 05:51:12
+Progress(8) at 2026-12-05 05:51:12: 193,814 states generated (41,671 s/min), 22,480 distinct states found (3,868 ds/min), 12,022 states left on queue.
+Checking temporal properties for the current state space with 12926 total distinct states at (2026-12-05 05:52:12)
+Finished checking temporal properties in 00s at 2026-12-05 05:52:12
+Progress(8) at 2026-12-05 05:52:12: 239,744 states generated (45,930 s/min), 26,667 distinct states found (4,187 ds/min), 13,740 states left on queue.
+Checking temporal properties for the current state space with 15402 total distinct states at (2026-12-05 05:53:12)
+Finished checking temporal properties in 00s at 2026-12-05 05:53:12
+Progress(8) at 2026-12-05 05:53:12: 284,815 states generated (45,071 s/min), 29,979 distinct states found (3,312 ds/min), 14,576 states left on queue.
+Checking temporal properties for the current state space with 18608 total distinct states at (2026-12-05 05:54:13)
+Finished checking temporal properties in 01s at 2026-12-05 05:54:14
+Progress(9) at 2026-12-05 05:54:14: 342,051 states generated (57,236 s/min), 34,491 distinct states found (4,512 ds/min), 15,882 states left on queue.
+Checking temporal properties for the current state space with 21992 total distinct states at (2026-12-05 05:55:14)
+Finished checking temporal properties in 01s at 2026-12-05 05:55:15
+Progress(9) at 2026-12-05 05:55:15: 400,214 states generated (58,163 s/min), 38,941 distinct states found (4,450 ds/min), 16,948 states left on queue.
+Checking temporal properties for the current state space with 25339 total distinct states at (2026-12-05 05:56:15)
+Finished checking temporal properties in 01s at 2026-12-05 05:56:17
+Progress(9) at 2026-12-05 05:56:17: 460,665 states generated (60,451 s/min), 43,240 distinct states found (4,299 ds/min), 17,900 states left on queue.
+Checking temporal properties for the current state space with 28577 total distinct states at (2026-12-05 05:57:17)
+Finished checking temporal properties in 00s at 2026-12-05 05:57:17
+Progress(9) at 2026-12-05 05:57:17: 518,011 states generated (57,346 s/min), 46,592 distinct states found (3,352 ds/min), 18,014 states left on queue.
+Checking temporal properties for the current state space with 32660 total distinct states at (2026-12-05 05:58:17)
+Finished checking temporal properties in 01s at 2026-12-05 05:58:19
+Progress(10) at 2026-12-05 05:58:19: 589,597 states generated (71,586 s/min), 51,035 distinct states found (4,443 ds/min), 18,374 states left on queue.
+Checking temporal properties for the current state space with 36823 total distinct states at (2026-12-05 05:59:19)
+Finished checking temporal properties in 01s at 2026-12-05 05:59:21
+Progress(10) at 2026-12-05 05:59:21: 659,969 states generated (70,372 s/min), 55,419 distinct states found (4,384 ds/min), 18,595 states left on queue.
+Checking temporal properties for the current state space with 41371 total distinct states at (2026-12-05 06:00:21)
+Finished checking temporal properties in 01s at 2026-12-05 06:00:22
+Progress(10) at 2026-12-05 06:00:22: 738,260 states generated (78,291 s/min), 59,695 distinct states found (4,276 ds/min), 18,323 states left on queue.
+Checking temporal properties for the current state space with 45541 total distinct states at (2026-12-05 06:01:22)
+Finished checking temporal properties in 02s at 2026-12-05 06:01:24
+Progress(10) at 2026-12-05 06:01:24: 811,834 states generated (73,574 s/min), 63,207 distinct states found (3,512 ds/min), 17,665 states left on queue.
+Progress(11) at 2026-12-05 06:02:24: 883,847 states generated (72,013 s/min), 66,582 distinct states found (3,375 ds/min), 16,815 states left on queue.
+Checking temporal properties for the current state space with 56090 total distinct states at (2026-12-05 06:03:24)
+Finished checking temporal properties in 02s at 2026-12-05 06:03:27
+Progress(11) at 2026-12-05 06:03:27: 988,289 states generated (104,442 s/min), 71,563 distinct states found (4,981 ds/min), 15,472 states left on queue.
+Checking temporal properties for the current state space with 62612 total distinct states at (2026-12-05 06:04:27)
+Finished checking temporal properties in 03s at 2026-12-05 06:04:30
+Progress(11) at 2026-12-05 06:04:30: 1,099,673 states generated (111,384 s/min), 75,799 distinct states found (4,236 ds/min), 13,186 states left on queue.
+Checking temporal properties for the current state space with 70186 total distinct states at (2026-12-05 06:05:30)
+Finished checking temporal properties in 02s at 2026-12-05 06:05:33
+Progress(12) at 2026-12-05 06:05:33: 1,223,633 states generated (123,960 s/min), 80,382 distinct states found (4,583 ds/min), 10,195 states left on queue.
+Checking temporal properties for the current state space with 79900 total distinct states at (2026-12-05 06:06:33)
+Finished checking temporal properties in 03s at 2026-12-05 06:06:37
+Progress(13) at 2026-12-05 06:06:37: 1,381,055 states generated (157,422 s/min), 84,767 distinct states found (4,385 ds/min), 4,866 states left on queue.
+Progress(16) at 2026-12-05 06:07:03: 1,484,268 states generated, 86,527 distinct states found, 0 states left on queue.
+Checking temporal properties for the complete state space with 86527 total distinct states at (2026-12-05 06:07:03)
+Finished checking temporal properties in 02s at 2026-12-05 06:07:06
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 6.6E-9
+  based on the actual fingerprints:  val = 1.9E-10
+1484268 states generated, 86527 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 16.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 14 and the 95th percentile is 4).
+Finished in 23min 05s at (2026-12-05 06:07:06)

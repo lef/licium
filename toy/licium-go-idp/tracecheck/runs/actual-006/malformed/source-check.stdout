@@ -1,0 +1,3 @@
+model/prepublic-multihead/MultiHead.tla: OK
+toy/licium-go-idp/tracecheck/TraceCheck.tla: OK
+toy/licium-go-idp/tracecheck/TraceCheck.cfg: OK

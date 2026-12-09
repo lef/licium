@@ -1,0 +1,157 @@
+File "./P4LocalSuccessN.tla", line 315, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  Attempt(s) == attempts[s],
+                  Next ==
+                    Issue
+                    \/ (\E s \in Slots :
+                           Open(s) \/ Apply(s) \/ Resolve(s) \/ Use(s))
+                    \/ (\E p \in Peers :
+                           DuplicateRoot(p)
+                           \/ (\E row \in ReceiveRows(p) : ReceiveNew(p, row)))
+                    \/ Quiesce,
+                  PassiveObligation ==
+                    Issue
+                    \/ (\E p \in Peers :
+                           DuplicateRoot(p)
+                           \/ (\E row \in ReceiveRows(p) : ReceiveNew(p, row)))
+                    \/ Quiesce \/ UNCHANGED vars => 
+                    UNCHANGED attempts,
+                  AllGood == \A s \in Slots : Good(Attempt(s)),
+                  OpenApplyGood ,
+                  ResolveGood ,
+                  UseGood ,
+                  Writes ,
+                  OtherWrite ,
+                  Passive ,
+                  SMT 
+           PROVE  NormalPremises /\ LocalInventory /\ AttemptDomain
+                  /\ AllGood /\ [Next]_(vars) => 
+                  AllGood'
+File "./P4LocalSuccessN.tla", line 127, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  Rows(p) == inventory[p],
+                  ReceiveNew(p, row) ==
+                    IF ~ReceiveEnabled(p, row)
+                      THEN FALSE
+                      ELSE /\ inventory'
+                              = [inventory EXCEPT
+                                   !
+                                   [p] = inventory[p] \cup {row}]
+                           /\ arrivalWindowSeen'
+                              = (IF
+                                   p = PeerD /\ row = RowUE
+                                   /\ ArrivalWindowOpen
+                                   THEN TRUE
+                                   ELSE arrivalWindowSeen)
+                           /\ UNCHANGED <<claim, validationTrace,
+                                   AttemptVars, seen>>,
+                  NEW CONSTANT p \in Peers,
+                  NEW CONSTANT row \in 
+                  ReceiveRows(p),
+                  LocalInventory ,
+                  ReceiveNew(p, row) ,
+                  SMT 
+           PROVE  \A q \in Peers : q # p => Rows(q)' = Rows(q)
+File "./P4LocalSuccessN.tla", line 123, characters 21-22:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT Peers,
+                  NEW CONSTANT Slots,
+                  NEW CONSTANT StartsD,
+                  NEW CONSTANT DeliveryPeer,
+                  NEW CONSTANT SlotOwner,
+                  NEW CONSTANT SlotIndex,
+                  NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE inventory,
+                  NEW VARIABLE attempts,
+                  NEW VARIABLE seals,
+                  NEW VARIABLE seen,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE arrivalWindowSeen,
+                  ReceiveNew(p, row) ==
+                    IF ~ReceiveEnabled(p, row)
+                      THEN FALSE
+                      ELSE /\ inventory'
+                              = [inventory EXCEPT
+                                   !
+                                   [p] = inventory[p] \cup {row}]
+                           /\ arrivalWindowSeen'
+                              = (IF
+                                   p = PeerD /\ row = RowUE
+                                   /\ ArrivalWindowOpen
+                                   THEN TRUE
+                                   ELSE arrivalWindowSeen)
+                           /\ UNCHANGED <<claim, validationTrace,
+                                   AttemptVars, seen>>,
+                  InventoryMap == DOMAIN inventory = Peers,
+                  NEW CONSTANT p \in Peers,
+                  NEW CONSTANT row \in 
+                  ReceiveRows(p),
+                  LocalInventory ,
+                  ReceiveNew(p, row) ,
+                  SMT 
+           PROVE  InventoryMap'
+File "./P4LocalSuccessN.tla", line 1, character 1 to line 329, character 80:
+[ERROR]: 3/241 obligations failed.
+There were backend errors processing module `"P4LocalSuccessN"`.

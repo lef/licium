@@ -1,0 +1,1 @@
+set -eu; sha256sum -c SHA256SUMS >/dev/null; cd successor; sha256sum -c SHA256SUMS >/dev/null; TLAPM=/out/proof-reader/proof-tools/tlaps/bin/tlapm sh tlaps/run.sh /out/operator-proof-serial successor; cat /out/operator-proof-serial/results.tsv

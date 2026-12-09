@@ -1,0 +1,8 @@
+=== RUN   TestLocalDemoEntryCompletesWithAlternateProjection
+--- PASS: TestLocalDemoEntryCompletesWithAlternateProjection (0.41s)
+=== RUN   TestSelectionPageEscapesAttributePunctuation
+--- PASS: TestSelectionPageEscapesAttributePunctuation (0.30s)
+=== RUN   TestRunRefusesTracePathCollisionsWithoutWriting
+--- PASS: TestRunRefusesTracePathCollisionsWithoutWriting (0.00s)
+PASS
+ok  	licium.local/toy/idp/cmd	0.732s

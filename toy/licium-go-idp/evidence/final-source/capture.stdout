@@ -1,0 +1,4 @@
+=== RUN   TestOIDCTwoStores
+--- PASS: TestOIDCTwoStores (1.20s)
+PASS
+ok  	licium.local/toy/idp/cmd	1.203s

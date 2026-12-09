@@ -1,0 +1,1 @@
+observer interruption after two reads below the 2500 MiB MemAvailable floor; not a compiler result

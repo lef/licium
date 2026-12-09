@@ -1,0 +1,78 @@
+File "./P4LocalSuccess.tla", line 64, characters 3-4:
+[ERROR]: Could not prove or check:
+           ASSUME NEW CONSTANT CommaTokens
+                  (_, _),
+                  NEW CONSTANT AsciiLess
+                  (_, _),
+                  NEW CONSTANT SerializeConflictRows
+                  (_),
+                  NEW CONSTANT Case,
+                  NEW CONSTANT Mode,
+                  NEW CONSTANT FaultPeer,
+                  NEW CONSTANT TargetSlot,
+                  NEW CONSTANT DuplicatePeer,
+                  NEW CONSTANT NoRecord,
+                  NEW VARIABLE availableRowsD,
+                  NEW VARIABLE availableRowsE,
+                  NEW VARIABLE claim,
+                  NEW VARIABLE validationTrace,
+                  NEW VARIABLE dFirstAttempt,
+                  NEW VARIABLE dSecondAttempt,
+                  NEW VARIABLE eFirstAttempt,
+                  NEW VARIABLE eSecondAttempt,
+                  NEW VARIABLE dFirstSeal,
+                  NEW VARIABLE dSecondSeal,
+                  NEW VARIABLE eFirstSeal,
+                  NEW VARIABLE eSecondSeal,
+                  NEW VARIABLE duplicateRootSeenD,
+                  NEW VARIABLE duplicateRootSeenE,
+                  NEW VARIABLE arrivalWindowSeen,
+                  ScanLocal(rows, order) ==
+                    LET rd == CheckedRoot(rows, order[1])
+                        re ==
+                          IF rd = NoRecord
+                            THEN NoRecord
+                            ELSE CheckedRoot(rows, order[2])
+                        md ==
+                          IF rd = NoRecord
+                            THEN NoRecord
+                            ELSE ParseMembers(rd)
+                        me ==
+                          IF re = NoRecord
+                            THEN NoRecord
+                            ELSE ParseMembers(re)
+                        absentRoot ==
+                          IF rd = NoRecord
+                            THEN order[1]
+                            ELSE IF re = NoRecord THEN order[2] ELSE NoRecord
+                    IN  [rootOrder |-> IF rd = NoRecord
+                                   THEN <<>>
+                                   ELSE 
+                                   IF re = NoRecord
+                                   THEN <<order[1]>>
+                                   ELSE order,
+                         rootRows |-> [rootD |-> rd, rootE |-> re],
+                         rootMembers |-> [rootD |-> md, rootE |-> me],
+                         missingRoot |-> absentRoot,
+                         resolvedRootRows |-> IF absentRoot = NoRecord
+                                   THEN {rd, re}
+                                   ELSE NoRecord,
+                         resolvedMembers |-> IF absentRoot = NoRecord
+                                   THEN [rootD |-> md, rootE |-> me]
+                                   ELSE NoRecord,
+                         memberIds |-> IF absentRoot = NoRecord
+                                   THEN md \cup me
+                                   ELSE NoRecord],
+                  NEW CONSTANT l,
+                  NEW CONSTANT o,
+                  o[1] # NoRecord ,
+                  o[2] # NoRecord ,
+                  sc == ScanLocal(l, o),
+                  r1 == CheckedRoot(l, o[1]),
+                  r2 == CheckedRoot(l, o[2]),
+                  SMT 
+           PROVE  sc.missingRoot = NoRecord /\ r1 # NoRecord /\ r2 # NoRecord
+                  => sc.resolvedRootRows = {r1, r2}
+File "./P4LocalSuccess.tla", line 1, character 1 to line 308, character 80:
+[ERROR]: 1/217 obligations failed.
+There were backend errors processing module `"P4LocalSuccess"`.

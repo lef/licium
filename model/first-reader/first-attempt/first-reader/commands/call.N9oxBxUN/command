@@ -1,0 +1,1 @@
+for d in /out/tmp.SsaRD43YIj/tlc /out/tmp.WTxYJ5MyAG/tlc; do echo ==== "$d"; cat "$d/results.tsv"; done

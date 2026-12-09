@@ -1,0 +1,2 @@
+# Live TLC state queue only. Receipts, raw streams and failure reports stay visible.
+/.states.*/states/

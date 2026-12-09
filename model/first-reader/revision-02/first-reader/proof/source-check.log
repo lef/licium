@@ -1,0 +1,8 @@
+proofs/P4Candidate.tla: OK
+proofs/P4Inputs.tla: OK
+proofs/P4LocalSuccess.tla: OK
+proofs/P4Agreement.tla: OK
+proofs/P4IndependentHistories.tla: OK
+proofs/P4EffectiveCut.tla: OK
+lineage/P4Inputs.original: OK
+lineage/three-spans.diff: OK

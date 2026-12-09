@@ -1,0 +1,12 @@
+Final-source trace comparison
+
+Source checkpoint: 301eefaf (post-safety final source)
+Capture command: GOMAXPROCS=1 GOFLAGS='-p=1 -mod=readonly' CGO_ENABLED=0 go test -count=1 -run TestOIDCTwoStores -v ./cmd -args -trace-output=../evidence/final-source/trace.jsonl
+Capture result: exit 0; TestOIDCTwoStores passed; 16 JSONL rows.
+
+The captured trace was byte-identical to tracecheck/runs/actual-006/intact/trace.jsonl.
+Both SHA-256 values: 81a0d32db75a9f32474e099f52c876a6eabf1108c83243cbd8d461f45dd86b30
+
+Therefore actual-006's retained TLC run applies to the final-source integration trace.
+TLC was not rerun. The earlier evidence/trace.jsonl remains the preserved pre-demo capture;
+this directory is a separate final-source recapture.

@@ -1,0 +1,2 @@
+GOMAXPROCS=1 GOFLAGS='-p=1 -mod=readonly' GOTOOLCHAIN=local GOOS=darwin GOARCH=arm64 CGO_ENABLED=0 go build -trimpath -buildvcs=false -o "$OUT/idp" ./cmd
+The controller interrupted this attempt; no artifact was retained.

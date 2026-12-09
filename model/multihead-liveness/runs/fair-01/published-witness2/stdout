@@ -1,0 +1,67 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Warning: Please run the Java VM which executes TLC with a throughput optimized garbage collector by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 0 and seed 1 with 1 worker on 1 cores with 371MB heap and 64MB offheap memory [pid: 3] (Linux 6.18.58.1-microsoft-standard-WSL2 aarch64, Eclipse Adoptium 17.0.20.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /model/Delivery.tla
+Parsing file /model/MultiHead.tla
+Parsing file /work/Naturals.tla
+Parsing file /work/FiniteSets.tla
+Parsing file /work/Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module MultiHead
+Semantic processing of module Delivery
+Starting... (2026-12-05 05:21:00)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-05 05:21:00.
+Error: Invariant NoPluralFinish is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ result = << [heads |-> {0}, basis |-> {0}, rows |-> {<<0, 0>>}, diagnostic |-> "none"],
+   [heads |-> {0}, basis |-> {0}, rows |-> {<<0, 0>>}, diagnostic |-> "none"] >>
+/\ inbox = <<{}, {}>>
+/\ firstBranch = <<0, 0>>
+/\ replay = FALSE
+
+State 2: <Deliver line 10, col 17 to line 11, col 27 of module Delivery>
+/\ result = << [heads |-> {1}, basis |-> {1}, rows |-> {<<1, 1>>}, diagnostic |-> "none"],
+   [heads |-> {0}, basis |-> {0}, rows |-> {<<0, 0>>}, diagnostic |-> "none"] >>
+/\ inbox = <<{<<"bundle", 1>>}, {}>>
+/\ firstBranch = <<1, 0>>
+/\ replay = FALSE
+
+State 3: <Deliver line 10, col 17 to line 11, col 27 of module Delivery>
+/\ result = << [heads |-> {1}, basis |-> {1}, rows |-> {<<1, 1>>}, diagnostic |-> "none"],
+   [heads |-> {1}, basis |-> {1}, rows |-> {<<1, 1>>}, diagnostic |-> "none"] >>
+/\ inbox = <<{<<"bundle", 1>>}, {<<"bundle", 1>>}>>
+/\ firstBranch = <<1, 1>>
+/\ replay = FALSE
+
+State 4: <Deliver line 10, col 17 to line 11, col 27 of module Delivery>
+/\ result = << [ heads |-> {1, 2},
+     basis |-> {1, 2},
+     rows |-> {<<1, 1>>, <<2, 2>>},
+     diagnostic |-> "concurrent-heads" ],
+   [heads |-> {1}, basis |-> {1}, rows |-> {<<1, 1>>}, diagnostic |-> "none"] >>
+/\ inbox = <<{<<"bundle", 1>>, <<"bundle", 2>>}, {<<"bundle", 1>>}>>
+/\ firstBranch = <<1, 1>>
+/\ replay = FALSE
+
+State 5: <Deliver line 10, col 17 to line 11, col 27 of module Delivery>
+/\ result = << [ heads |-> {1, 2},
+     basis |-> {1, 2},
+     rows |-> {<<1, 1>>, <<2, 2>>},
+     diagnostic |-> "concurrent-heads" ],
+   [ heads |-> {1, 2},
+     basis |-> {1, 2},
+     rows |-> {<<1, 1>>, <<2, 2>>},
+     diagnostic |-> "concurrent-heads" ] >>
+/\ inbox = <<{<<"bundle", 1>>, <<"bundle", 2>>}, {<<"bundle", 1>>, <<"bundle", 2>>}>>
+/\ firstBranch = <<1, 1>>
+/\ replay = FALSE
+
+100 states generated, 35 distinct states found, 15 states left on queue.
+The depth of the complete state graph search is 5.
+The average outdegree of the complete state graph is 2 (minimum is 0, the maximum 4 and the 95th percentile is 4).
+Finished in 02s at (2026-12-05 05:21:01)

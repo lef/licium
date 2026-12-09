@@ -1,0 +1,31 @@
+Go toolchain restoration receipt (2026-12-05)
+
+The post-reboot host had no `go` executable in PATH and no matching Go archive
+in the inspected local tool/cache paths. Existing Go module and build caches
+were retained. No dependency was fetched as part of the build.
+
+Official release metadata was checked at:
+https://go.dev/dl/?mode=json&include=all
+
+The exact metadata entry was:
+- filename: `go1.27.4.linux-arm64.tar.gz`
+- OS/architecture: `linux/arm64`
+- kind: `archive`
+- SHA-256: `3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92`
+
+The archive was requested from `https://go.dev/dl/go1.27.4.linux-arm64.tar.gz`
+over HTTPS. The request returned HTTP 200, redirected to
+`https://dl.google.com/go/go1.27.4.linux-arm64.tar.gz`, and transferred
+67,129,258 bytes. The downloaded archive's SHA-256 exactly matched the
+official metadata before extraction. Extraction used a fresh private cache;
+the absolute cache path is intentionally omitted.
+
+Restored executable verification:
+- `go version go1.27.4 linux/arm64`
+- executable SHA-256: `59c65090beeda377c09007eb8fae1c6aadf0a7b551e65ee13d461092d29e8005`
+
+The one darwin/arm64 cross-build used the restored toolchain with
+`GOTOOLCHAIN=local`, `GOPROXY=off`, `GOSUMDB=off`, `CGO_ENABLED=0`,
+`GOMAXPROCS=1`, and `GOFLAGS='-p=1 -mod=readonly'`. It completed successfully
+without fetching modules. The output artifact and module metadata are recorded
+separately in `build-darwin-arm64-resume-02/`.

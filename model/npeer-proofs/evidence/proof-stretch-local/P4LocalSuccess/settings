@@ -1,0 +1,2 @@
+wall-limit-seconds=240
+tlapm --strict --threads 1 --nofp --timing --cache-dir .tlacache --stretch 2 P4LocalSuccess.tla

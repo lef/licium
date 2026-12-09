@@ -1,0 +1,1 @@
+mkdir -p /out && tar -xzf /tmp/candidate.tar.gz -C /out && sed -n "1,240p" /out/README.md

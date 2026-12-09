@@ -1,0 +1,10 @@
+File "./P4IndependentAgreementN.tla", line 69, characters 42-50 :
+Ignored unexpandable identifier "Right!Seq" in BY DEF.
+File "./P4IndependentAgreementN.tla", line 69, characters 53-55 :
+Ignored unexpandable identifier "Seq" in BY DEF.
+File "./P4IndependentAgreementN.tla", line 69, characters 58-66 :
+Ignored unexpandable identifier "Right!Len" in BY DEF.
+File "./P4IndependentAgreementN.tla", line 69, characters 69-71 :
+Ignored unexpandable identifier "Len" in BY DEF.
+File "./P4IndependentAgreementN.tla", line 1, character 1 to line 128, character 77:
+[INFO]: All 70 obligations proved.
