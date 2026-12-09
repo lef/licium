@@ -1,0 +1,3 @@
+e22-repository-associations	source.sql	evaluate-repository-associations.sql	expected-repository-associations.tsv
+e22-selected-values	source.sql	evaluate-selected-values.sql	expected-selected-values.tsv
+e22-diagnostics	source.sql	evaluate-diagnostics.sql	expected-diagnostics.tsv

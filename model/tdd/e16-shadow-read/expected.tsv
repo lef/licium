@@ -1,0 +1,3 @@
+reader-before	r0	x	old
+reader-after	r0	x	old
+new-reader	r1	x	new

@@ -1,0 +1,3 @@
+bare	-	alice	locale:ja
+occurrence	occ-status-active	alice	operational-status:active
+occurrence	occ-status-suspended	alice	operational-status:suspended

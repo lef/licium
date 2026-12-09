@@ -1,0 +1,1 @@
+SELECT case_id,'context-unsatisfied',CASE WHEN audience IS NULL THEN 'audience' ELSE 'purpose' END FROM request WHERE (purpose IS NULL OR audience IS NULL) AND case_id<>'unspecified-context' ORDER BY case_id;

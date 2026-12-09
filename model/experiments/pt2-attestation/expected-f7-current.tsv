@@ -1,0 +1,4 @@
+pair	F7	alice	operational-status	text	active	source-a
+pair	F7	alice	operational-status	text	suspended	source-b
+tuple	F7	alice	operational-status	text	active	source-a
+tuple	F7	alice	operational-status	text	suspended	source-b

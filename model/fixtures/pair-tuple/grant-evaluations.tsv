@@ -1,0 +1,6 @@
+case_id	case_order	evaluation_point	requested_scope	redelegation_requested
+before	1	t0	customer-a	no
+during	2	t1	customer-a	no
+scope-mismatch	3	t1	customer-b	no
+redelegation	4	t1	customer-a	yes
+after	5	t2	customer-a	no

@@ -1,0 +1,4 @@
+offline-old	cut-offline	time-05	binding-old	accepted
+synced-overlap-new	cut-synced	time-15	binding-new	accepted
+synced-overlap-old	cut-synced	time-15	binding-old	accepted
+synced-past-old	cut-synced	time-05	binding-old	accepted

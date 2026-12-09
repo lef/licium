@@ -1,0 +1,15 @@
+A	43	6	1	resolved-left
+B	43	6	1	resolved-left
+C	43	6	1	resolved-left
+D	43	6	1	resolved-left
+E	43	6	1	resolved-left
+F	43	6	1	resolved-left
+historical	conflict-grant-retract	def-strict	conflict
+historical	conflict-unique-login	def-unique	conflict
+historical	resolution-conflict	def-resolution	conflict
+restart	A	stable	43
+restart	B	stable	43
+restart	C	stable	43
+restart	D	stable	43
+restart	E	stable	43
+restart	F	stable	43

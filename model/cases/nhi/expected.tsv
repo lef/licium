@@ -1,0 +1,6 @@
+tool-invocation	runtime/run-42	agent-session:session-88
+tool-invocation	runtime/run-42	attestation:verified-build-9
+tool-invocation	runtime/run-42	delegation:tool:deploy-read
+tool-invocation	runtime/run-42	image:sha256:1111
+tool-invocation	runtime/run-42	purpose:deployment-inspection
+tool-invocation	runtime/run-42	runtime-key:ed25519:ephemeral-42

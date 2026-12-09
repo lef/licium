@@ -1,0 +1,1 @@
+SELECT p.object_value,p.subject_id,b.object_value,s.object_value FROM edge p JOIN edge b ON b.graph_id=p.graph_id AND b.subject_id=p.subject_id AND b.predicate='binding-ref' JOIN edge s ON s.graph_id=p.graph_id AND s.subject_id=p.subject_id AND s.predicate='suite-ref' WHERE p.graph_id='attestations' AND p.predicate='publication-ref' ORDER BY p.object_value,p.subject_id;

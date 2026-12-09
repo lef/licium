@@ -1,0 +1,12 @@
+consumer	audience	service-b
+consumer	purpose	account-login
+consumer	relationship	customer
+employment	acting-role	employee
+employment	audience	company-a
+employment	purpose	employment-proof
+father	audience	child-a
+father	purpose	family-care
+father	relationship	parent
+ops	acting-role	security-operator
+ops	audience	security-system-a
+ops	purpose	incident-response

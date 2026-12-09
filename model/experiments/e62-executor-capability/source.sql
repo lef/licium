@@ -1,0 +1,9 @@
+CREATE TABLE edge(graph_id TEXT NOT NULL,subject_id TEXT NOT NULL,predicate TEXT NOT NULL,object_value TEXT NOT NULL,PRIMARY KEY(graph_id,subject_id,predicate,object_value));
+INSERT INTO edge VALUES
+('requirements','definition-supported','requires','select-edge'),('requirements','definition-supported','requires','set-union'),('requirements','definition-supported','semantics:select-edge','semantics-core-v1'),('requirements','definition-supported','semantics:set-union','semantics-core-v1'),
+('requirements','definition-unsupported','requires','select-edge'),('requirements','definition-unsupported','requires','trusted-clock'),('requirements','definition-unsupported','semantics:select-edge','semantics-core-v1'),('requirements','definition-unsupported','semantics:trusted-clock','semantics-clock-v1'),
+('requirements','definition-wrong-semantics','requires','select-edge'),('requirements','definition-wrong-semantics','semantics:select-edge','semantics-core-v2'),
+('capability-descriptions','executor-local','claims','select-edge'),('capability-descriptions','executor-local','claims','set-union'),('capability-descriptions','executor-local','semantics:select-edge','semantics-core-v1'),('capability-descriptions','executor-local','semantics:set-union','semantics-core-v1'),
+('capability-descriptions','executor-peer','claims','select-edge'),('capability-descriptions','executor-peer','claims','set-union'),('capability-descriptions','executor-peer','semantics:select-edge','semantics-core-v1'),('capability-descriptions','executor-peer','semantics:set-union','semantics-core-v1'),
+('claims','claim-fake-handler','described','yes'),('claims','claim-fake-handler','primitive-ref','trusted-clock'),('claims','claim-fake-handler','semantics-ref','semantics-clock-v1'),
+('claims','claim-select-edge','described','yes'),('claims','claim-select-edge','primitive-ref','select-edge'),('claims','claim-select-edge','semantics-ref','semantics-core-v1');

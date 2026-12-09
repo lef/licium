@@ -1,0 +1,6 @@
+definition-chain	definition-relations	1	definition-chain	ok
+definition-chain	primitive-bounded-traversal	2	definition-relations	ok
+definition-cycle	definition-cycle-b	1	definition-cycle	cycle
+definition-diamond	definition-shared	1	definition-left	ok
+definition-diamond	definition-shared	1	definition-right	ok-shared
+definition-missing	definition-absent	1	definition-missing	missing

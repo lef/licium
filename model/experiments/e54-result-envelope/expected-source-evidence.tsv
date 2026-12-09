@@ -1,0 +1,9 @@
+complete	root	r-complete
+concurrent-heads	headset	r-grant,r-retract
+context-unsatisfied	root	r-complete
+definition-invalid	root	r-complete
+forbidden-selection	root	r-complete
+incomplete-source	root	r-incomplete
+no-matching-values	root	r-complete
+rejected-by-trust	root	r-complete
+unavailable-source	root	r-missing

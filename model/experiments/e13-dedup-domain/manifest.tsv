@@ -1,0 +1,4 @@
+e13-global-domain-mapping	source.sql	evaluate-global-domain-mapping.sql	expected-global-domain-mapping.tsv
+e13-tenant-domain-mapping	source.sql	evaluate-tenant-domain-mapping.sql	expected-tenant-domain-mapping.tsv
+e13-shared-object-observation	source.sql	evaluate-shared-object-observation.sql	expected-shared-object-observation.tsv
+e13-claim-boundary	source.sql	evaluate-claim-boundary.sql	expected-claim-boundary.tsv

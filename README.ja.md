@@ -139,7 +139,7 @@ Root が親を指すので、全体は一本の列ではなく graph になり�
 
 **まず、動かして試しました（実験）。**
 
-- 実行可能な実験を、E1 から E197 まで番号を振った batch として重ねました。batch ごとに、受け入れ基準、結果、言えないことを記録しています。この batch ごとの記録は [`model/batches/`](model/batches/) に置きました（計画、受け入れ基準、結果、監査の記録で、158 file）。いちばん試行錯誤が残っているのはここです。試験の script と fixture の大半は、まだ入れていません。
+- 実行可能な実験を、E1 から E197 まで番号を振った batch として重ねました。batch ごとに、受け入れ基準、結果、言えないことを記録しています。この batch ごとの記録は [`model/batches/`](model/batches/) に置きました（計画、受け入れ基準、結果、監査の記録で、158 file）。いちばん試行錯誤が残っているのはここです。E1 から E87 までの試験の script と fixture も入れました。手元の空の写しで入口 125 本を走らせて、125 本とも通りました。動かし方と、まだ入れていない物（E88 以降の script、大きな実行出力）は [`model/EXPERIMENTS.ja.md`](model/EXPERIMENTS.ja.md) に書きました。
 - 6 peer、72 通りの schedule、意地悪な配送順で、分散の実験をしました。
 - 64² 通りと 64³ 通りの graph の組を全部調べて、反例を探しました。
 - SQLite の provider と、それとは独立に作った flat-file/POSIX の provider の、二つを用意しました。
@@ -282,6 +282,8 @@ evidence/        実行した結果の記録
 **model/multihead-tlaps/** は、multi-head の二つの規則の model と証明です。
 
 **model/batches/** は、E1 から E197 までの batch ごとの記録です。
+
+**model/EXPERIMENTS.ja.md** は、E1 から E87 までの実験の動かし方です。script と fixture は `model/` の直下、`model/experiments/`、`model/tdd/`、`model/six-peer-conflict/`、`model/filesystem-sync-contract/` などにあります。
 
 **toy/licium-go-idp/** は、Go と SQLite で作った小さな OIDC の IdP です。検証用で、製品に使う物ではありません。
 

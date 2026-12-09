@@ -1,0 +1,6 @@
+human-d2	person-a	employee-of	company-a	1
+human-d4	person-a	employee-of	company-a	1
+nhi-d3	agent-session-a	deployment	deployment-a	1
+nhi-d3	deployment-a	service	service-a	2
+nhi-d3	service-a	member-of	organization-a	3
+nhi-d4	agent-session-a	delegated-tool	tool-inspect	1

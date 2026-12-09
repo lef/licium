@@ -1,0 +1,1 @@
+SELECT e.object_value,count(*),2,'duplicate-delivery-created-transition' FROM edge e WHERE e.graph_id='effect-deliveries' AND e.predicate='effect-ref' GROUP BY e.object_value HAVING count(*)>1 ORDER BY e.object_value;

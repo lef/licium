@@ -1,0 +1,1 @@
+SELECT k.subject_id,CASE WHEN k.object_value='state-transition' THEN 'persistable' ELSE 'ephemeral-or-persistable' END,CASE WHEN k.object_value='state-transition' THEN 'yes' ELSE 'no' END FROM edge k WHERE k.graph_id='decision-uses' AND k.predicate='kind' ORDER BY k.subject_id;

@@ -1,0 +1,3 @@
+logical-equivalence	comparison-or-cache	no
+request-occurrence	delivery-idempotency	yes
+result-reference	decision-observation	when-observed-effect

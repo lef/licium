@@ -1,0 +1,3 @@
+identity-variant	e86-collision	failed	local-preserved
+logical-conflict	role	2	conflict-derived
+valid-prefix	e86-safe	retained	before-failure

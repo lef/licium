@@ -1,0 +1,14 @@
+branch/start	branch/missing
+branch/start	branch/start
+branch/start	branch/valid
+cycle2/a	cycle2/a
+cycle2/a	cycle2/b
+cycle3/a	cycle3/a
+cycle3/a	cycle3/b
+cycle3/a	cycle3/c
+path/start	missing/node
+path/start	path/middle
+path/start	path/start
+self	self
+spur/start	spur/middle
+spur/start	spur/start

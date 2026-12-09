@@ -1,0 +1,3 @@
+e23-frontier-by-observation	source.sql	evaluate-frontier-by-observation.sql	expected-frontier-by-observation.tsv
+e23-ancestor-reduction	source.sql	evaluate-ancestor-reduction.sql	expected-ancestor-reduction.tsv
+e23-receipt-normalization	source.sql	evaluate-receipt-normalization.sql	expected-receipt-normalization.tsv

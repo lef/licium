@@ -1,0 +1,7 @@
+e2-byte-rule-relation-intent	source-intent-relation.sql	evaluate-byte-rule.sql	expected-byte-rule.tsv
+e2-byte-rule-literal-intent	source-intent-literal.sql	evaluate-byte-rule.sql	expected-byte-rule.tsv
+e2-profile-relation-intent	source-intent-relation.sql	evaluate-profile-rule.sql	expected-profile-relation.tsv
+e2-profile-literal-intent	source-intent-literal.sql	evaluate-profile-rule.sql	expected-profile-literal.tsv
+e2-typed-value-encoding	source-typed-values.sql	evaluate-typed-values.sql	expected-typed-values.tsv
+e2-core-pairs-relation-intent	source-intent-relation.sql	evaluate-core-pairs.sql	expected-core-pairs.tsv
+e2-core-pairs-literal-intent	source-intent-literal.sql	evaluate-core-pairs.sql	expected-core-pairs.tsv

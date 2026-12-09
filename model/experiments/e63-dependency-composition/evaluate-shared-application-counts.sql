@@ -1,0 +1,1 @@
+SELECT p.subject_id,s.object_value,count(DISTINCT s.object_value) FROM edge p JOIN edge s ON s.graph_id=p.graph_id AND s.subject_id=p.object_value AND s.predicate='depends-on' WHERE p.graph_id='definitions' AND p.subject_id='definition-diamond' AND p.predicate='depends-on' GROUP BY p.subject_id,s.object_value ORDER BY p.subject_id,s.object_value;

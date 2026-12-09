@@ -1,0 +1,5 @@
+publication-1	attestation-alt	binding-old	suite-alt
+publication-1	attestation-failed	binding-failed	suite-classic
+publication-1	attestation-new	binding-new	suite-classic
+publication-1	attestation-old	binding-old	suite-classic
+publication-1	attestation-untrusted	binding-untrusted	suite-classic

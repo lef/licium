@@ -1,0 +1,5 @@
+cut-offline	time-05	attestation-old	accepted
+cut-synced	time-15	attestation-new	accepted
+cut-synced	time-15	attestation-old	accepted
+cut-synced	time-25	attestation-new	accepted
+cut-synced	time-25	attestation-old	not-applicable

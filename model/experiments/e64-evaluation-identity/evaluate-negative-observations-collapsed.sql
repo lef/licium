@@ -1,0 +1,1 @@
+SELECT o.subject_id,o.object_value,p.object_value,CASE WHEN p.object_value='payload-pins-a' AND o.subject_id<>'delivery-1' THEN 'duplicate' ELSE 'accepted' END FROM edge o JOIN edge p ON p.graph_id=o.graph_id AND p.subject_id=o.subject_id AND p.predicate='payload-ref' WHERE o.graph_id='deliveries' AND o.predicate='occurrence-ref' ORDER BY o.subject_id;

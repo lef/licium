@@ -1,0 +1,1 @@
+WITH accepted(candidate_id,covered,uncovered,unjustified) AS (VALUES('candidate-four',2,0,0),('candidate-one',1,1,0),('candidate-three',2,0,1),('candidate-two',2,0,0)) SELECT * FROM accepted ORDER BY candidate_id;

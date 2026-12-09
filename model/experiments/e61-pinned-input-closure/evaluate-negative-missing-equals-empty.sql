@@ -1,0 +1,1 @@
+SELECT CASE r.subject_id WHEN 'r-empty' THEN 'explicit-empty' ELSE 'missing' END,'present-empty','complete-empty',0 FROM edge r WHERE r.graph_id='requests' AND r.predicate='binding-ref' AND r.subject_id IN ('r-empty','r-missing') ORDER BY 1;

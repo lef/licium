@@ -1,0 +1,4 @@
+delegation-expired	expired
+delegation-missing-evidence	missing-attestation
+delegation-retracted	retracted
+delegation-wrong-audience	audience-mismatch

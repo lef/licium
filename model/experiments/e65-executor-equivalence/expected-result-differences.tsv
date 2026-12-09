@@ -1,0 +1,4 @@
+cache-valid	full-a	0
+local-a	peer-a	0
+stale-cut	full-a	1
+stale-dependency	full-a	1

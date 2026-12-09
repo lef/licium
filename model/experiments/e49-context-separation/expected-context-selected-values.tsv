@@ -1,0 +1,5 @@
+consumer	person-a	email	alice@example.test
+employment	person-a	department	engineering
+employment	person-a	employee-number	emp-001
+father	person-a	display-name	alice
+ops	person-a	operator-role	soc-analyst

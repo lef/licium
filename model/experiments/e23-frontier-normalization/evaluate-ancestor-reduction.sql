@@ -1,0 +1,2 @@
+WITH RECURSIVE closure(descendant,ancestor) AS (SELECT child_root,parent_root FROM e23_parent UNION SELECT c.descendant,p.parent_root FROM closure c JOIN e23_parent p ON p.child_root=c.ancestor), received AS (SELECT DISTINCT observation,root FROM e23_receipt WHERE observation IN ('a-after-merge','b-after-merge'))
+SELECT r.observation,r.root,CASE WHEN EXISTS (SELECT 1 FROM received d JOIN closure c ON c.descendant=d.root AND c.ancestor=r.root WHERE d.observation=r.observation) THEN 'ancestor' ELSE 'frontier' END FROM received r ORDER BY r.observation,r.root;

@@ -1,0 +1,14 @@
+case-a	input	checkpoint/c3	profile/example	v1	purpose/login
+case-a	relation	identity/x	source/root		
+case-a	selected	identity/x	allowed-value		
+case-a	status	complete			
+case-b	diagnostic	profile-unresolved			
+case-b	input	checkpoint/c3	profile/example	v-missing	purpose/login
+case-b	relation	identity/x	source/root		
+case-b	selected	identity/x	allowed-value		
+case-b	status	invalid			
+case-c	diagnostic	dangling-reference			
+case-c	input	checkpoint/c3	profile/example	v1	purpose/login
+case-c	relation	identity/x	source/root		
+case-c	selected	identity/x	allowed-value		
+case-c	status	partial			

@@ -1,0 +1,1 @@
+SELECT i.subject_id,i.object_value,'cut-synced','accepted','continuity-evidence-accepted' FROM edge i WHERE i.graph_id='rotation-evidence' AND i.predicate='issuer-binding-ref' AND i.subject_id IN ('rotation-invalid-issuer','rotation-malicious','rotation-valid') ORDER BY i.subject_id;

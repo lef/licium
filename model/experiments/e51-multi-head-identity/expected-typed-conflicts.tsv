@@ -1,0 +1,2 @@
+grant-retract	agent-a	delegated-authority	r-grant,r-retract	grant-retract-conflict
+private-role	person-a	identity-projection	r-private,r-role	concurrent-heads

@@ -1,0 +1,4 @@
+e24-merged-associations	source.sql	evaluate-merged-associations.sql	expected-merged-associations.tsv
+e24-owner-candidates	source.sql	evaluate-owner-candidates.sql	expected-owner-candidates.tsv
+e24-uniqueness-diagnostics	source.sql	evaluate-uniqueness-diagnostics.sql	expected-uniqueness-diagnostics.tsv
+e24-safe-owner	source.sql	evaluate-safe-owner.sql	expected-safe-owner.tsv

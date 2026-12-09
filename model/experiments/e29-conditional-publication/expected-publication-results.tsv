@@ -1,0 +1,8 @@
+a-first	1	a	e29-ra	published	e29-ra
+a-first	2	b	e29-rb	stale-expected	e29-ra
+a-first	3	a	e29-ra	stale-expected	e29-ra
+a-first	4	b	e29-rb	stale-expected	e29-ra
+b-first	1	b	e29-rb	published	e29-rb
+b-first	2	a	e29-ra	stale-expected	e29-rb
+b-first	3	b	e29-rb	stale-expected	e29-rb
+b-first	4	a	e29-ra	stale-expected	e29-rb

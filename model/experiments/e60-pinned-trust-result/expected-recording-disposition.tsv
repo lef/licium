@@ -1,0 +1,4 @@
+head-acceptance	persistable	yes
+ordinary-read	ephemeral-or-persistable	no
+publication-rejection	persistable	yes
+rotation-continuity-acceptance	persistable	yes

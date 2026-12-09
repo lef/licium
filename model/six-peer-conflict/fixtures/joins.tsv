@@ -1,0 +1,6 @@
+join-a	resolution	conflict-grant-retract	choice	left	A	-	res-a,res-b,res-c,res-d,res-e,res-f	-	join
+join-b	resolution	conflict-grant-retract	choice	left	B	-	res-a,res-b,res-c,res-d,res-e,res-f	-	join
+join-c	resolution	conflict-grant-retract	choice	left	C	-	res-a,res-b,res-c,res-d,res-e,res-f	-	join
+join-d	resolution	conflict-grant-retract	choice	left	D	-	res-a,res-b,res-c,res-d,res-e,res-f	-	join
+join-e	resolution	conflict-grant-retract	choice	left	E	-	res-a,res-b,res-c,res-d,res-e,res-f	-	join
+join-f	resolution	conflict-grant-retract	choice	right	F	-	res-a,res-b,res-c,res-d,res-e,res-f	-	join

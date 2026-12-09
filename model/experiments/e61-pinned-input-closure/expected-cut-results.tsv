@@ -1,0 +1,4 @@
+r-complete-cut-a	cut-a	department:engineering	complete
+r-complete-cut-b	cut-b	department:security	complete
+r-empty	cut-a	-	complete-empty
+r-missing	cut-a	-	unavailable

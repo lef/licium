@@ -1,0 +1,12 @@
+obj-eta	r-audit	p-current-only	policy-excludes-witness	audit_hold
+obj-zeta	r-audit	p-current-only	policy-excludes-witness	audit_hold
+obj-epsilon	r-backup	p-current-only	policy-excludes-witness	backup_hold
+obj-zeta	r-backup	p-current-only	policy-excludes-witness	backup_hold
+obj-alpha	r-lost	p-current-only	no-live-witness	-
+obj-kappa	r-lost	p-current-only	no-live-witness	-
+obj-lambda	r-lost2	p-current-only	no-live-witness	-
+obj-delta	r-read	p-current-only	policy-excludes-witness	read_grace
+obj-gamma	r-read	p-current-only	policy-excludes-witness	read_grace
+obj-alpha	r-lost	p-full	no-live-witness	-
+obj-kappa	r-lost	p-full	no-live-witness	-
+obj-lambda	r-lost2	p-full	no-live-witness	-

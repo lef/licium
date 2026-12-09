@@ -1,0 +1,7 @@
+pt1-pair-encoding	evaluate-pair-encoding.sql	expected-pair-encoding.tsv
+pt1-tuple-encoding	evaluate-tuple-encoding.sql	expected-tuple-encoding.tsv
+pt1-pair-projection	evaluate-pair-projection.sql	expected-logical-projection.tsv
+pt1-tuple-projection	evaluate-tuple-projection.sql	expected-logical-projection.tsv
+pt1-pair-relations	evaluate-pair-relations.sql	expected-relations.tsv
+pt1-tuple-relations	evaluate-tuple-relations.sql	expected-relations.tsv
+pt1-field-matrix	evaluate-field-matrix.sql	expected-field-matrix.tsv

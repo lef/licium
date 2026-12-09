@@ -1,0 +1,3 @@
+raw-bridge	rejected	bridge-not-evaluated
+unrelated-authority	rejected	issuer-authority-mismatch
+writer-only	rejected	writer-is-not-identity-authority

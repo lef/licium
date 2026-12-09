@@ -1,0 +1,4 @@
+e28-put-results	source.sql	evaluate-put-results.sql	expected-put-results.tsv
+e28-accepted-objects	source.sql	evaluate-accepted-objects.sql	expected-accepted-objects.tsv
+e28-semantic-comparison	source.sql	evaluate-semantic-comparison.sql	expected-semantic-comparison.tsv
+e28-collision-diagnostics	source.sql	evaluate-collision-diagnostics.sql	expected-collision-diagnostics.tsv

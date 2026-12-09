@@ -1,0 +1,1 @@
+SELECT 'definition-chain','complete','-' UNION ALL SELECT 'definition-cycle','complete','-' UNION ALL SELECT 'definition-diamond','complete','-' UNION ALL SELECT 'definition-limit','incomplete','semantic-limit-exhausted' UNION ALL SELECT 'definition-missing','invalid','missing-dependency' ORDER BY 1;

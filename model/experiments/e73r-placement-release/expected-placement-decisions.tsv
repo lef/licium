@@ -1,0 +1,7 @@
+after	r-audit	retain	audit_hold
+after	r-conflict	retain	unresolved-conflict
+after	r-forgotten	release-eligible	-
+after	r-inflight	retain	pending-publication
+after	r-unverified	retain	archive-unverified
+before	r-forgotten	retain	policy-window
+boundary	r-forgotten	retain	policy-window

@@ -1,0 +1,6 @@
+pair	company	alice	employed-by	company-a	hr-a
+pair	family	alice	parent-of	child-b	civil-registry
+pair	student	alice	enrolled-in	university-c	university-c
+tuple	company	alice	employed-by	company-a	hr-a
+tuple	family	alice	parent-of	child-b	civil-registry
+tuple	student	alice	enrolled-in	university-c	university-c

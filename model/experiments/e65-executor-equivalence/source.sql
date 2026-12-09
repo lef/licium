@@ -1,0 +1,15 @@
+CREATE TABLE edge(graph_id TEXT NOT NULL,subject_id TEXT NOT NULL,predicate TEXT NOT NULL,object_value TEXT NOT NULL,PRIMARY KEY(graph_id,subject_id,predicate,object_value));
+INSERT INTO edge VALUES
+('executions','cache-valid','closure-ref','closure-a'),('executions','cache-valid','cut-ref','cut-a'),('executions','cache-valid','mode','cache'),('executions','cache-valid','request-ref','request-a'),
+('executions','full-a','closure-ref','closure-a'),('executions','full-a','cut-ref','cut-a'),('executions','full-a','mode','full'),('executions','full-a','request-ref','request-a'),
+('executions','local-a','closure-ref','closure-a'),('executions','local-a','cut-ref','cut-a'),('executions','local-a','mode','peer-full'),('executions','local-a','request-ref','request-a'),
+('executions','peer-a','closure-ref','closure-a'),('executions','peer-a','cut-ref','cut-a'),('executions','peer-a','mode','peer-full'),('executions','peer-a','request-ref','request-a'),
+('executions','stale-cut','closure-ref','closure-a'),('executions','stale-cut','cut-ref','cut-b'),('executions','stale-cut','mode','cache'),('executions','stale-cut','request-ref','request-a'),
+('executions','stale-dependency','closure-ref','closure-b'),('executions','stale-dependency','cut-ref','cut-a'),('executions','stale-dependency','mode','cache'),('executions','stale-dependency','request-ref','request-a'),
+('cache-records','cache-valid','stored-closure-ref','closure-a'),('cache-records','cache-valid','stored-cut-ref','cut-a'),('cache-records','cache-valid','stored-request-ref','request-a'),
+('cache-records','stale-cut','stored-closure-ref','closure-a'),('cache-records','stale-cut','stored-cut-ref','cut-a'),('cache-records','stale-cut','stored-request-ref','request-a'),
+('cache-records','stale-dependency','stored-closure-ref','closure-a'),('cache-records','stale-dependency','stored-cut-ref','cut-a'),('cache-records','stale-dependency','stored-request-ref','request-a'),
+('semantic-results','cache-valid','selected-value','department:engineering'),('semantic-results','full-a','selected-value','department:engineering'),('semantic-results','local-a','selected-value','department:engineering'),('semantic-results','peer-a','selected-value','department:engineering'),('semantic-results','stale-cut','selected-value','department:security'),('semantic-results','stale-dependency','selected-value','department:operations'),
+('cache-private','cache-valid','value','must-not-leak-cached-private'),('secrets','cached-private-value','value','must-not-leak-cached-private'),
+('result-projection','cache-valid','selected-value','department:engineering'),
+('result-comparisons','pair-cache-full','left','cache-valid'),('result-comparisons','pair-cache-full','right','full-a'),('result-comparisons','pair-local-peer','left','local-a'),('result-comparisons','pair-local-peer','right','peer-a'),('result-comparisons','pair-stale-cut','left','stale-cut'),('result-comparisons','pair-stale-cut','right','full-a'),('result-comparisons','pair-stale-dependency','left','stale-dependency'),('result-comparisons','pair-stale-dependency','right','full-a');

@@ -1,0 +1,1 @@
+-- Declared-scope annotations need no source facts.

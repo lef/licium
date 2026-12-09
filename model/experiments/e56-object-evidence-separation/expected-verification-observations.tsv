@@ -1,0 +1,5 @@
+attestation-alt	cut-verify	verified
+attestation-failed	cut-verify	failed
+attestation-new	cut-verify	verified
+attestation-old	cut-verify	verified
+attestation-untrusted	cut-verify	verified

@@ -1,0 +1,3 @@
+cache-valid	hit	full-key-match
+stale-cut	miss	knowledge-cut-differs
+stale-dependency	miss	dependency-closure-differs

@@ -1,0 +1,5 @@
+human-d1	person-a	display-name	alice
+human-d4	person-a	department	engineering
+human-d4	person-a	employee-number	emp-001
+nhi-d3	agent-session-a	runtime-key	key-agent-a
+nhi-d4	agent-session-a	invocation-purpose	inspect-alert

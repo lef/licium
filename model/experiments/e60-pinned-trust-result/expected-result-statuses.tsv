@@ -1,0 +1,7 @@
+accepted-case	verified	applicable	accepted	complete
+binding-inapplicable	verified	not-applicable	rejected	complete
+complete-no-attestation	unobserved	none	no-applicable-attestation	complete
+definition-unavailable	unknown	unknown	unavailable	incomplete
+indeterminate-time	verified	unknown	indeterminate	incomplete
+revoked-case	verified	not-applicable	rejected	complete
+verification-failed	failed	applicable	rejected	complete

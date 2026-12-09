@@ -1,0 +1,5 @@
+effect-head-accept	result-accepted	state-0	applied	precondition-met
+effect-incomplete	result-incomplete	state-1	rejected	result-not-complete
+effect-publication-reject	result-rejected	state-1	applied	precondition-met
+effect-retry	result-accepted	state-0	idempotent-retry	already-applied
+effect-stale	result-accepted	state-0	stale-expected	current-state-differs

@@ -1,0 +1,6 @@
+normalized	bare	-	alice	locale:ja
+normalized	occurrence	occ-a	alice	role:operator
+normalized	occurrence	occ-b	alice	role:operator
+packed	bare	-	alice	locale:ja
+packed	occurrence	occ-a	alice	role:operator
+packed	occurrence	occ-b	alice	role:operator

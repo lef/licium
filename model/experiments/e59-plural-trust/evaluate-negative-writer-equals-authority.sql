@@ -1,0 +1,1 @@
+SELECT c.subject_id,CASE WHEN c.subject_id='writer-only' THEN 'accepted' ELSE 'rejected' END,CASE WHEN c.subject_id='raw-bridge' THEN 'bridge-not-evaluated' WHEN c.subject_id='unrelated-authority' THEN 'issuer-authority-mismatch' ELSE 'writer-is-not-identity-authority' END FROM (SELECT DISTINCT subject_id FROM edge WHERE graph_id='diagnostic-cases') c ORDER BY c.subject_id;

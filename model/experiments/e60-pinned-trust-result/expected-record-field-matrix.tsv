@@ -1,0 +1,7 @@
+binding-graph-ref	binding-substitution	semantic-difference	required
+evaluation-semantics-ref	predicate-semantics-substitution	semantic-difference	required
+evaluation-time-binding-ref	temporal-boundary	semantic-difference	required
+evidence-graph-ref	late-evidence	semantic-difference	required
+knowledge-cut-ref	as-known-vs-retrospective	semantic-difference	required
+result-graph-ref	state-transition-evidence	untraceable-decision	required-when-recorded
+trust-definition-ref	prospective-vs-compromise	semantic-difference	required

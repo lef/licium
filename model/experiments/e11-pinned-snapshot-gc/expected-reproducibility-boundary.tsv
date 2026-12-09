@@ -1,0 +1,4 @@
+byte	available	exact-object-and-encoding-pinned
+byte	unavailable	exact-object-or-encoding-not-pinned
+history	unavailable	operations-pruned
+semantic	available	pinned-closure-reachable

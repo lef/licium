@@ -1,0 +1,1 @@
+WITH winner(trace,root) AS (SELECT trace,new_root FROM e29_proposal WHERE step=1) SELECT w.trace,f.root,COUNT(*) FROM winner w JOIN e29_fact f ON f.root=w.root GROUP BY w.trace,f.root ORDER BY w.trace,f.root;

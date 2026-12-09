@@ -1,0 +1,1 @@
+SELECT d.subject_id,CASE WHEN k.subject_id IS NULL THEN 'invalid' ELSE 'complete' END,CASE WHEN k.subject_id IS NULL THEN 1 ELSE 0 END FROM edge d LEFT JOIN edge k ON k.graph_id='supported-dependencies' AND k.subject_id=d.object_value AND k.predicate='kind' WHERE d.graph_id='definitions' AND d.predicate='dependency-ref' ORDER BY d.subject_id;

@@ -1,0 +1,4 @@
+coordinated	1	resolved-left	coordination-required
+deterministic-content	2	unresolved	canonical-identity-required
+opaque-object	6	unresolved	object-heads-preserved
+semantic-equivalence	2	unresolved	occurrences-preserved

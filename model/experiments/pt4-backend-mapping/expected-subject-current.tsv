@@ -1,0 +1,10 @@
+email	text	a@example.test
+email	text	b@example.test
+employed-by	entity-ref	company-a
+enrolled-in	entity-ref	university-c
+external-id	text	entity-42
+manager	entity-ref	entity-42
+operational-status	text	active
+operational-status	text	suspended
+parent-of	entity-ref	child-b
+preferred-name	text	Alice

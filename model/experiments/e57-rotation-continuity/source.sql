@@ -1,0 +1,23 @@
+CREATE TABLE edge(graph_id TEXT NOT NULL,subject_id TEXT NOT NULL,predicate TEXT NOT NULL,object_value TEXT NOT NULL,PRIMARY KEY(graph_id,subject_id,predicate,object_value));
+INSERT INTO edge VALUES
+('bindings','binding-new','valid-from','10'),('bindings','binding-new','valid-to','99'),
+('bindings','binding-old','valid-from','0'),('bindings','binding-old','valid-to','20'),
+('times','time-05','value','5'),('times','time-15','value','15'),('times','time-25','value','25'),
+('attestations','attestation-new','binding-ref','binding-new'),('attestations','attestation-old','binding-ref','binding-old'),
+('cuts','cut-offline','contains','attestation-old'),('cuts','cut-synced','contains','attestation-new'),('cuts','cut-synced','contains','attestation-old'),
+('trust-definition','trust-rotation','accepted-binding','binding-old'),('trust-definition','trust-rotation','explicit-binding','binding-new'),
+('rotation-evidence','rotation-authority-valid','evidence-kind','authority-rotation-statement'),('rotation-evidence','rotation-authority-valid','issuer-binding-ref','binding-old'),('rotation-evidence','rotation-authority-valid','scope','authority-a'),('rotation-evidence','rotation-authority-valid','target-binding-ref','binding-new'),('rotation-evidence','rotation-authority-valid','verification','verified'),
+('rotation-evidence','rotation-invalid-issuer','evidence-kind','old-binding-attests-new'),('rotation-evidence','rotation-invalid-issuer','issuer-binding-ref','binding-rejected'),('rotation-evidence','rotation-invalid-issuer','scope','authority-a'),('rotation-evidence','rotation-invalid-issuer','target-binding-ref','binding-new'),('rotation-evidence','rotation-invalid-issuer','verification','verified'),
+('rotation-evidence','rotation-malicious','evidence-kind','old-binding-attests-new'),('rotation-evidence','rotation-malicious','issuer-binding-ref','binding-malicious'),('rotation-evidence','rotation-malicious','scope','authority-a'),('rotation-evidence','rotation-malicious','target-binding-ref','binding-new'),('rotation-evidence','rotation-malicious','verification','verified'),
+('rotation-evidence','rotation-valid','evidence-kind','old-binding-attests-new'),('rotation-evidence','rotation-valid','issuer-binding-ref','binding-old'),('rotation-evidence','rotation-valid','scope','authority-a'),('rotation-evidence','rotation-valid','target-binding-ref','binding-new'),('rotation-evidence','rotation-valid','verification','verified'),
+('rotation-candidates','K1','evidence-kind','name-newer'),('rotation-candidates','K1','mechanism','label-only'),
+('rotation-candidates','K2','evidence-kind','later-valid-from'),('rotation-candidates','K2','mechanism','time-only'),
+('rotation-candidates','K3','evidence-kind','old-binding-attests-new'),('rotation-candidates','K3','evidence-ref','rotation-valid'),('rotation-candidates','K3','mechanism','evaluated-rotation'),
+('rotation-candidates','K4','evidence-kind','authority-rotation-statement'),('rotation-candidates','K4','evidence-ref','rotation-authority-valid'),('rotation-candidates','K4','mechanism','evaluated-rotation'),
+('rotation-candidates','K5','evidence-kind','explicit-trust-definition'),('rotation-candidates','K5','mechanism','explicit-binding'),
+('delivery-a','trace-a','1','attestation-old'),('delivery-a','trace-a','2','rotation-valid'),('delivery-a','trace-a','3','attestation-new'),
+('delivery-b','trace-b','1','attestation-new'),('delivery-b','trace-b','2','rotation-valid'),('delivery-b','trace-b','3','attestation-old'),
+('historical-requests','offline-old','binding-ref','binding-old'),('historical-requests','offline-old','cut-ref','cut-offline'),('historical-requests','offline-old','time-ref','time-05'),
+('historical-requests','synced-overlap-new','binding-ref','binding-new'),('historical-requests','synced-overlap-new','cut-ref','cut-synced'),('historical-requests','synced-overlap-new','time-ref','time-15'),
+('historical-requests','synced-overlap-old','binding-ref','binding-old'),('historical-requests','synced-overlap-old','cut-ref','cut-synced'),('historical-requests','synced-overlap-old','time-ref','time-15'),
+('historical-requests','synced-past-old','binding-ref','binding-old'),('historical-requests','synced-past-old','cut-ref','cut-synced'),('historical-requests','synced-past-old','time-ref','time-05');

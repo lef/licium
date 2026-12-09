@@ -1,0 +1,1 @@
+SELECT r.case_id,CASE WHEN COUNT(p.kind)=COUNT(*) THEN 'complete' ELSE 'unavailable' END,COUNT(*),COUNT(p.kind),COUNT(*)-COUNT(p.kind) FROM e30_required r LEFT JOIN e30_present p ON p.case_id=r.case_id AND p.kind=r.kind AND p.occurrence_id=r.occurrence_id AND p.id=r.id AND p.value=r.value GROUP BY r.case_id ORDER BY r.case_id;

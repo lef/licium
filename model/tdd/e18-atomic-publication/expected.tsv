@@ -1,0 +1,4 @@
+during-build	r0	association	old-value
+during-build	r0	relation	old-target
+after-publish	r1	association	new-value
+after-publish	r1	relation	new-target

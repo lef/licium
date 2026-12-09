@@ -1,0 +1,2 @@
+f-a	fact	alice	email	alice@example.test	line-email	-	-	-	-
+r-a	root	authority	-	-	-	-	r0	def-compatible,def-resolution,def-strict,def-unique,f-a,g0	-

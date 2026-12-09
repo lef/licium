@@ -1,0 +1,5 @@
+claims	A	B	-	-	-	retention-trust-head-unclaimed
+complete	A	B	2	2	0	complete
+partial	A	B	2	1	1	incomplete
+planned	A	B	2	0	2	planned
+restart	A	B	2	2	0	complete

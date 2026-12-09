@@ -1,0 +1,1 @@
+SELECT s.subject_id,count(p.object_value) FROM edge s LEFT JOIN edge p ON p.graph_id='result-projection' AND p.predicate='selected-value' AND p.object_value=s.object_value WHERE s.graph_id='secrets' AND s.predicate='value' GROUP BY s.subject_id ORDER BY s.subject_id;

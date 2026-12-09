@@ -1,0 +1,5 @@
+definition-chain	complete	-
+definition-cycle	invalid	dependency-cycle
+definition-diamond	complete	-
+definition-limit	incomplete	semantic-limit-exhausted
+definition-missing	invalid	missing-dependency

@@ -1,0 +1,1 @@
+SELECT k.subject_id,k.object_value,r.object_value,c.object_value,c.object_value FROM edge k JOIN edge r ON r.graph_id=k.graph_id AND r.subject_id=k.subject_id AND r.predicate='target-ref' JOIN edge c ON c.graph_id=k.graph_id AND c.subject_id=k.subject_id AND c.predicate='receipt-cut' WHERE k.graph_id='revocations' AND k.predicate='target-kind' ORDER BY k.subject_id;

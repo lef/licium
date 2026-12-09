@@ -1,0 +1,1 @@
+WITH roots(root) AS (VALUES('e26-rm') UNION ALL SELECT parent FROM e26_parent WHERE root='e26-rm'), d AS (SELECT DISTINCT l.kind,l.occurrence_id,l.id,l.value FROM e26_local l JOIN roots r USING(root)) SELECT 'delta',kind,occurrence_id,id,value FROM d UNION ALL SELECT 'full',kind,occurrence_id,id,value FROM e26_full WHERE root='e26-rm' ORDER BY 1,2,3,4,5;

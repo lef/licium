@@ -1,0 +1,3 @@
+--shell yash
+--default-path tests/shellspec
+--fail-no-examples

@@ -1,0 +1,4 @@
+r-audit	verified	yes	retain
+r-backup	verified	yes	retain
+r-forgotten	verified	yes	release-eligible
+r-unverified	unverified	no	retain

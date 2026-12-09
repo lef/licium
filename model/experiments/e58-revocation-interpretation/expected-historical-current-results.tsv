@@ -1,0 +1,3 @@
+time-12	as-known-then	cut-before	result-prior	accepted
+time-12	retrospective	cut-after	result-retrospective	rejected
+time-20	current	cut-after	result-current	rejected

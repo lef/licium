@@ -1,0 +1,5 @@
+case-a	selected	identity/x	allowed-value
+case-b	diagnostic	profile-unresolved	
+case-b	selected	identity/x	allowed-value
+case-c	diagnostic	dangling-reference	
+case-c	selected	identity/x	allowed-value

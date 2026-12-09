@@ -1,0 +1,1 @@
+SELECT p.object_value,'root-per-attestation',count(DISTINCT p.subject_id),count(DISTINCT p.subject_id),count(DISTINCT p.object_value) FROM edge p WHERE p.graph_id='attestations' AND p.predicate='publication-ref' GROUP BY p.object_value ORDER BY p.object_value;

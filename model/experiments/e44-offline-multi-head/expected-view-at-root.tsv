@@ -1,0 +1,4 @@
+peer-a	post-sync	e44-r1	identity-default	profile-value-v1	context-default	accepted	x	value-a
+peer-a	post-sync	e44-r2	identity-default	profile-value-v1	context-default	accepted	x	value-b
+peer-b	post-sync	e44-r1	identity-default	profile-value-v1	context-default	accepted	x	value-a
+peer-b	post-sync	e44-r2	identity-default	profile-value-v1	context-default	accepted	x	value-b

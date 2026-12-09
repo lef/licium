@@ -1,0 +1,1 @@
+WITH n AS (SELECT kind,occurrence_id,id,value FROM e30_present WHERE case_id='normalized'), p AS (SELECT kind,occurrence_id,id,value FROM e30_present WHERE case_id='packed'), x AS (SELECT * FROM n EXCEPT SELECT * FROM p), y AS (SELECT * FROM p EXCEPT SELECT * FROM n) SELECT 'normalized-vs-packed',(SELECT COUNT(*) FROM x)+(SELECT COUNT(*) FROM y) ORDER BY 1;

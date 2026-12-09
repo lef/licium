@@ -1,0 +1,1 @@
+SELECT h.case_id,f.root_id,f.subject_id,f.predicate,f.object_value,f.effect FROM accepted_head h JOIN root_fact f ON f.root_id=h.root_id ORDER BY h.case_id,f.root_id,f.subject_id,f.predicate,f.object_value,f.effect;

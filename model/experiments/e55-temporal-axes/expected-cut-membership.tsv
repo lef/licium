@@ -1,0 +1,8 @@
+cut-after	attestation-old
+cut-after	binding-old
+cut-after	publication-1
+cut-after	receipt-revocation-1
+cut-after	revocation-1
+cut-before	attestation-old
+cut-before	binding-old
+cut-before	publication-1

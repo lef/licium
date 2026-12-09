@@ -1,0 +1,7 @@
+r-audit	audit_hold	witness	w-audit
+r-backup	backup_hold	witness	w-backup
+r-conflict	unresolved-conflict	conflict	conflict-1
+r-current	current	witness	w-current
+r-inflight	pending-publication	publication	publication-1
+r-pin	pinned	witness	w-pin
+r-read	read_grace	witness	w-read

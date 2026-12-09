@@ -1,0 +1,1 @@
+delegation-1	rev:action=investigate|actor=agent-42|interval=[t1,t2)|principal=alice|redelegation=forbidden|resource=incident-7|scope=customer-a	agent-42	alice	investigate	incident-7	customer-a	forbidden	[t1,t2)

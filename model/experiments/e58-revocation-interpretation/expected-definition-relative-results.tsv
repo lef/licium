@@ -1,0 +1,5 @@
+as-known-then	trust-compromise	time-12	cut-before	accepted
+compromise-retrospective	trust-compromise	time-12	cut-after	rejected
+prospective-after	trust-prospective	time-20	cut-after	rejected
+prospective-before	trust-prospective	time-12	cut-after	accepted
+untrusted-effective-time	trust-prospective	time-20	cut-after	indeterminate

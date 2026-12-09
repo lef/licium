@@ -1,0 +1,1 @@
+SELECT r.subject_id,r.object_value,s.object_value FROM edge r JOIN edge s ON s.graph_id=r.graph_id AND s.subject_id=r.subject_id AND s.predicate='semantics:'||r.object_value WHERE r.graph_id='requirements' AND r.predicate='requires' ORDER BY r.subject_id,r.object_value;

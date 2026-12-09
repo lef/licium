@@ -1,0 +1,4 @@
+F3	alice	employed-by	company-a
+F3	alice	parent-of	child-b
+F4	alice	external-id	entity-42
+F4	alice	manager	entity-42

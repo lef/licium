@@ -1,0 +1,3 @@
+agent-case-18	delegation-agent	scope-mismatch	case-17
+father-company-ops	delegation-company	acting-role-mismatch	security-operator
+ops-consumer-recovery	delegation-consumer	acting-role-mismatch	consumer

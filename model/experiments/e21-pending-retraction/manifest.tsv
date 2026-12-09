@@ -1,0 +1,4 @@
+e21-retained-occurrences	source.sql	evaluate-retained-occurrences.sql	expected-retained-occurrences.tsv
+e21-retraction-normalization	source.sql	evaluate-retraction-normalization.sql	expected-retraction-normalization.tsv
+e21-active-occurrences	source.sql	evaluate-active-occurrences.sql	expected-active-occurrences.tsv
+e21-order-equivalence	source.sql	evaluate-order-equivalence.sql	expected-order-equivalence.tsv

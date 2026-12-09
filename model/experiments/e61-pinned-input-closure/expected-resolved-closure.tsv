@@ -1,0 +1,5 @@
+r-complete-cut-a	constraint-department	constraint
+r-complete-cut-a	predicate-select-edge	primitive
+r-complete-cut-b	constraint-department-v2	constraint
+r-complete-cut-b	predicate-select-edge	primitive
+r-empty	predicate-select-edge	primitive

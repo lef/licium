@@ -1,0 +1,2 @@
+g-c	fact	alice	role	admin	line-role	-	-	-	-
+r-c	root	authority	-	-	-	-	r0	def-compatible,def-resolution,def-strict,def-unique,g-c,g0	-

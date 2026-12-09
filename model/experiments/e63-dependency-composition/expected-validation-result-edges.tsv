@@ -1,0 +1,6 @@
+result-definition-cycle	validation:definition-cycle	finding	dependency-cycle
+result-definition-cycle	validation:definition-cycle	result-kind	definition-validation
+result-definition-cycle	validation:definition-cycle	status	invalid
+result-definition-missing	validation:definition-missing	finding	missing-dependency:definition-absent
+result-definition-missing	validation:definition-missing	result-kind	definition-validation
+result-definition-missing	validation:definition-missing	status	invalid

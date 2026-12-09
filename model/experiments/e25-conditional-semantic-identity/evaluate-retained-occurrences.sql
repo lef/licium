@@ -1,0 +1,1 @@
+SELECT o.occurrence_id,o.id,o.value,CASE WHEN r.target_occurrence_id IS NULL THEN 'active' ELSE 'inactive' END FROM e25_occurrence o LEFT JOIN e25_retract r ON r.target_occurrence_id=o.occurrence_id ORDER BY o.occurrence_id;

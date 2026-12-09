@@ -1,0 +1,6 @@
+e11-root-completeness	source-roots.sql	evaluate-root-completeness.sql	expected-root-completeness.tsv
+e11-retained-objects	source-pruned.sql	evaluate-retained-objects.sql	expected-retained-objects.tsv
+e11-checkpoint-state	source-pruned.sql	evaluate-checkpoint-state.sql	expected-checkpoint-state.tsv
+e11-lost-history	source-pruned.sql	evaluate-lost-history.sql	expected-lost-history.tsv
+e11-provenance-boundary	source-pruned.sql	evaluate-provenance-boundary.sql	expected-provenance-boundary.tsv
+e11-reproducibility-boundary	source-pruned.sql	evaluate-reproducibility-boundary.sql	expected-reproducibility-boundary.tsv

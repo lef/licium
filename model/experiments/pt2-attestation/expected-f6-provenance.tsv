@@ -1,0 +1,4 @@
+pair	F6	alice	employed-by	company-a	source-a	inactive	1	1
+pair	F6	alice	employed-by	company-a	source-b	active	1	0
+tuple	F6	alice	employed-by	company-a	source-a	inactive	1	1
+tuple	F6	alice	employed-by	company-a	source-b	active	1	0

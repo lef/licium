@@ -1,0 +1,1 @@
+SELECT a.object_id,(SELECT p.representation FROM e28_attempt p WHERE p.object_id=a.object_id AND p.step<a.step ORDER BY p.step LIMIT 1),a.representation,'id-representation-mismatch' FROM e28_attempt a WHERE EXISTS (SELECT 1 FROM e28_attempt p WHERE p.object_id=a.object_id AND p.step<a.step AND p.representation<>a.representation) ORDER BY a.object_id;

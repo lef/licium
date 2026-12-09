@@ -1,0 +1,3 @@
+bridge-raw	binding-enterprise	binding-personal	unobserved	not-accepted
+bridge-unrelated	binding-unrelated	binding-personal	verified	rejected
+bridge-valid	binding-enterprise	binding-personal	verified	accepted

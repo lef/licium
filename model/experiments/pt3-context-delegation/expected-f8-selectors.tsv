@@ -1,0 +1,6 @@
+pair	company	selector-company	rev:anchor=alice|relation=employed-by	alice	employed-by	profile-company	required
+pair	family	selector-family	rev:anchor=alice|relation=parent-of	alice	parent-of	profile-family	required
+pair	student	selector-student	rev:anchor=alice|relation=enrolled-in	alice	enrolled-in	profile-student	required
+tuple	company	selector-company	rev:anchor=alice|relation=employed-by	alice	employed-by	profile-company	required
+tuple	family	selector-family	rev:anchor=alice|relation=parent-of	alice	parent-of	profile-family	required
+tuple	student	selector-student	rev:anchor=alice|relation=enrolled-in	alice	enrolled-in	profile-student	required

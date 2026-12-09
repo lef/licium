@@ -1,0 +1,1 @@
+SELECT b.subject_id,count(DISTINCT a.object_value) FROM edge b JOIN edge a ON a.graph_id=b.graph_id AND a.subject_id=b.subject_id AND a.predicate='alternative' WHERE b.graph_id='replay-axes' AND b.predicate='base' AND a.object_value<>b.object_value GROUP BY b.subject_id ORDER BY b.subject_id;

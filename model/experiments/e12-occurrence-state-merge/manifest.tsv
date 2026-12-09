@@ -1,0 +1,6 @@
+e12-merged-occurrences	source.sql	evaluate-merged-occurrences.sql	expected-merged-occurrences.tsv
+e12-merged-multiplicity	source.sql	evaluate-merged-multiplicity.sql	expected-merged-multiplicity.tsv
+e12-history-absence	source.sql	evaluate-history-absence.sql	expected-history-absence.tsv
+e12-targeted-remove	source.sql	evaluate-targeted-remove.sql	expected-targeted-remove.tsv
+e12-tag-precondition	source.sql	evaluate-tag-precondition.sql	expected-tag-precondition.tsv
+e12-tombstone-boundary	source.sql	evaluate-tombstone-boundary.sql	expected-tombstone-boundary.tsv

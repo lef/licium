@@ -1,0 +1,2 @@
+duplicate	occ-a	idempotent	same-payload
+payload-collision	occ-a	rejected	different-pins

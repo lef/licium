@@ -1,0 +1,6 @@
+res-a	resolution	conflict-grant-retract	choice	left	A	-	r-a,r-d	g0,x-b	initial
+res-b	resolution	conflict-grant-retract	choice	right	B	-	r-b,r-e	g0,x-b	initial
+res-c	resolution	conflict-grant-retract	choice	left	C	-	r-c,r-f	g0,x-b	initial
+res-d	resolution	conflict-grant-retract	choice	left	D	-	r-a,r-d	g0,x-b	initial
+res-e	resolution	conflict-grant-retract	choice	right	E	-	r-b,r-e	g0,x-b	initial
+res-f	resolution	conflict-grant-retract	choice	left	F	-	r-c,r-f	g0,x-b	initial

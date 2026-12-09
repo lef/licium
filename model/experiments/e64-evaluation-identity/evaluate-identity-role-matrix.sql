@@ -1,0 +1,1 @@
+SELECT r.subject_id,r.object_value,p.object_value FROM edge r JOIN edge p ON p.graph_id=r.graph_id AND p.subject_id=r.subject_id AND p.predicate='persistence' WHERE r.graph_id='role-operations' AND r.predicate='operation' ORDER BY r.subject_id;

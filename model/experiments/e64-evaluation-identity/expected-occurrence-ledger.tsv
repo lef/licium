@@ -1,0 +1,4 @@
+delivery-1	occ-a	payload-pins-a	accepted
+delivery-2	occ-b	payload-pins-a	accepted
+delivery-3	occ-a	payload-pins-a	duplicate
+delivery-4	occ-a	payload-pins-b	collision

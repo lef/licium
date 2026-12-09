@@ -1,0 +1,4 @@
+e19-delivery-normalization	source.sql	evaluate-delivery-normalization.sql	expected-delivery-normalization.tsv
+e19-occurrences	source.sql	evaluate-occurrences.sql	expected-occurrences.tsv
+e19-semantic-set	source.sql	evaluate-semantic-set.sql	expected-semantic-set.tsv
+e19-collision-diagnostics	source.sql	evaluate-collision-diagnostics.sql	expected-collision-diagnostics.tsv

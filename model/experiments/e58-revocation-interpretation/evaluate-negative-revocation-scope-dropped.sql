@@ -1,0 +1,1 @@
+SELECT a.subject_id,v.object_value,'not-applicable','rejected' FROM edge a JOIN edge v ON v.graph_id=a.graph_id AND v.subject_id=a.subject_id AND v.predicate='verification' WHERE a.graph_id='attestations' AND a.predicate='binding-ref' ORDER BY a.subject_id;

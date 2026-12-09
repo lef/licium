@@ -1,0 +1,6 @@
+def-compatible-heads	constraint	constraint-no-conflict
+def-compatible-heads	result-template	concurrent-identity-result
+def-definition-reference-check	constraint	constraint-known-reference
+def-definition-reference-check	result-template	definition-validation
+def-grant-retract-conflict	constraint	constraint-grant-retract-same-lineage
+def-grant-retract-conflict	result-template	conflict-observation

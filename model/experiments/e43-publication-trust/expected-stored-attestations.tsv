@@ -1,0 +1,4 @@
+attestation-first	e43-a-untrusted	e43-p-untrusted	binding-unknown
+attestation-first	e43-a-valid	e43-p-valid	binding-valid
+publication-first	e43-a-untrusted	e43-p-untrusted	binding-unknown
+publication-first	e43-a-valid	e43-p-valid	binding-valid

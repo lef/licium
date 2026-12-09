@@ -1,0 +1,3 @@
+cut-1	A	B	2	e81-a1,e81-ra1
+cut-2	A	B	2	e81-a2,e81-ra2
+post-cut	A	B	e81-a2	excluded

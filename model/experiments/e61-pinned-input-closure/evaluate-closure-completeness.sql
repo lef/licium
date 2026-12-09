@@ -1,0 +1,1 @@
+SELECT r.subject_id,CASE WHEN g.subject_id IS NULL THEN 'unavailable' ELSE 'complete' END,CASE WHEN g.subject_id IS NULL THEN 1 ELSE 0 END FROM edge r LEFT JOIN edge g ON g.graph_id='graphs' AND g.subject_id=r.object_value AND g.predicate='kind' WHERE r.graph_id='requests' AND r.predicate='binding-ref' ORDER BY r.subject_id;

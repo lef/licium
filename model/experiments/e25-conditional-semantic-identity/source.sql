@@ -1,0 +1,12 @@
+CREATE TABLE e25_bare_storage(storage_id TEXT,id TEXT,value TEXT);
+INSERT INTO e25_bare_storage VALUES ('storage-locale-a','alice','locale:ja'),('storage-locale-b','alice','locale:ja');
+CREATE TABLE e25_occurrence(occurrence_id TEXT,id TEXT,value TEXT);
+INSERT INTO e25_occurrence VALUES ('occ-a','alice','role:operator'),('occ-b','alice','role:operator');
+CREATE TABLE e25_retract(target_occurrence_id TEXT);
+INSERT INTO e25_retract VALUES ('occ-a');
+CREATE TABLE e25_root_bare(root TEXT,id TEXT,value TEXT);
+INSERT INTO e25_root_bare VALUES ('e25-r1','alice','locale:ja');
+CREATE TABLE e25_root_occurrence(root TEXT,occurrence_id TEXT);
+INSERT INTO e25_root_occurrence VALUES ('e25-r1','occ-a'),('e25-r1','occ-b');
+CREATE TABLE e25_root_retraction(root TEXT,target_occurrence_id TEXT);
+INSERT INTO e25_root_retraction VALUES ('e25-r1','occ-a');

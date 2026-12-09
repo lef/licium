@@ -1,0 +1,5 @@
+as-known-then	accepted	no-revocation-in-cut
+prospective-after	rejected	after-effective-time
+prospective-before	accepted	before-effective-time
+retrospective	rejected	compromise-retroactive
+untrusted-time	indeterminate	untrusted-evaluation-time

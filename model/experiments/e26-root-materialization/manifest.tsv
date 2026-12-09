@@ -1,0 +1,5 @@
+e26-resolved-facts	source.sql	evaluate-resolved-facts.sql	expected-resolved-facts.tsv
+e26-layout-difference	source.sql	evaluate-layout-difference.sql	expected-layout-difference.tsv
+e26-merge-parents	source.sql	evaluate-merge-parents.sql	expected-merge-parents.tsv
+e26-active-view	source.sql	evaluate-active-view.sql	expected-active-view.tsv
+e26-resolution-counts	source.sql	evaluate-resolution-counts.sql	expected-resolution-counts.tsv

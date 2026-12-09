@@ -1,0 +1,1 @@
+SELECT c.subject_id,CASE WHEN c.subject_id='unknown-effective-time' THEN 'rejected' ELSE 'indeterminate' END,CASE c.subject_id WHEN 'scope-mismatch' THEN 'target-scope-mismatch' WHEN 'unknown-effective-time' THEN 'untrusted-time-authority' ELSE 'unresolved-target' END FROM (SELECT DISTINCT subject_id FROM edge WHERE graph_id='diagnostic-cases') c ORDER BY c.subject_id;

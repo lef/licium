@@ -1,0 +1,3 @@
+agent-case-17	agent-a	acts-for	operator-a	inspect-alert	case-17
+consumer-recovery	person-a	acts-for	account-a	account-recovery	service-b
+ops-company	person-a	acts-for	company-a	incident-response	security-system-a

@@ -1,0 +1,6 @@
+A	sqlite	r-a,r-d
+B	sqlite	r-b,r-e
+C	sqlite	r-c,r-f
+D	flatfile	r-a,r-d
+E	flatfile	r-b,r-e
+F	flatfile	r-c,r-f

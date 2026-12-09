@@ -1,0 +1,3 @@
+revocation-binding-old	binding	binding-old	time-15	cut-after
+revocation-publication-other	publication	publication-other	time-15	cut-after
+revocation-untrusted-time	binding	binding-new	time-18-untrusted	cut-after

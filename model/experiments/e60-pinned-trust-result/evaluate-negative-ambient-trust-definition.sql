@@ -1,0 +1,1 @@
+SELECT b.subject_id,CASE WHEN b.subject_id='trust-definition-ref' THEN 0 ELSE count(DISTINCT a.object_value) END FROM edge b JOIN edge a ON a.graph_id=b.graph_id AND a.subject_id=b.subject_id AND a.predicate='alternative' WHERE b.graph_id='replay-axes' AND b.predicate='base' AND a.object_value<>b.object_value GROUP BY b.subject_id ORDER BY b.subject_id;

@@ -1,0 +1,4 @@
+request-double	already-retracted
+request-duplicate	already-retracted
+request-missing	target-not-found
+request-pair-only	target-required

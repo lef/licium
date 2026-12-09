@@ -1,0 +1,6 @@
+result-accepted	attestation	attestation-old
+result-accepted	binding	binding-old
+result-accepted	knowledge-cut	cut-before
+result-rejected	attestation	attestation-old
+result-rejected	knowledge-cut	cut-after
+result-rejected	revocation	revocation-binding-old

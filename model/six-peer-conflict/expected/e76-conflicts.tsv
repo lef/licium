@@ -1,0 +1,3 @@
+compatible	def-compatible	0	compatible
+conflict-grant-retract	def-strict	g0,x-b	conflict
+conflict-unique-login	def-unique	u-d,u-e	conflict

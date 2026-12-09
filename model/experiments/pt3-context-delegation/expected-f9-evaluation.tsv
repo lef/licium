@@ -1,0 +1,10 @@
+pair	before	delegation-1	unavailable	not-yet-effective
+pair	during	delegation-1	candidate	-
+pair	scope-mismatch	delegation-1	unavailable	scope-mismatch
+pair	redelegation	delegation-1	unavailable	redelegation-forbidden
+pair	after	delegation-1	unavailable	expired
+tuple	before	delegation-1	unavailable	not-yet-effective
+tuple	during	delegation-1	candidate	-
+tuple	scope-mismatch	delegation-1	unavailable	scope-mismatch
+tuple	redelegation	delegation-1	unavailable	redelegation-forbidden
+tuple	after	delegation-1	unavailable	expired

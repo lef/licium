@@ -1,0 +1,3 @@
+add	occ-a	x	y
+add	occ-b	x	y
+retract	occ-a	x	y

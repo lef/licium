@@ -1,0 +1,2 @@
+peer-a	post-sync	authority-main	trust-v1	identity-default	profile-require-single-head-v1	context-default	concurrent-heads	2
+peer-b	post-sync	authority-main	trust-v1	identity-default	profile-require-single-head-v1	context-default	concurrent-heads	2

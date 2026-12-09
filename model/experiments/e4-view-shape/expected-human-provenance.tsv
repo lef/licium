@@ -1,0 +1,3 @@
+human/alice	employee:E-1007	source:hr
+human/alice	shared-value	source:shared-registry
+human/bob	shared-value	source:shared-registry

@@ -139,7 +139,7 @@ One person could do this much because AI agents (mainly Codex) burned a very lar
 
 **First, by running things (experiments).**
 
-- Executable experiments were stacked up as batches numbered E1 through E197. Each batch records its acceptance criteria, its results and what it does not establish. These per-batch records are now in [`model/batches/`](model/batches/) (plans, acceptance criteria, results and audits, 158 files). This is where most of the trial and error is visible. Most of the test scripts and fixtures are not included yet.
+- Executable experiments were stacked up as batches numbered E1 through E197. Each batch records its acceptance criteria, its results and what it does not establish. These per-batch records are now in [`model/batches/`](model/batches/) (plans, acceptance criteria, results and audits, 158 files). This is where most of the trial and error is visible. The test scripts and fixtures of E1 through E87 are now included as well. I ran all 125 entry points in an empty copy and all 125 passed. How to run them, and what is still not included (the scripts of E88 onward, and the large run outputs), is in [`model/EXPERIMENTS.md`](model/EXPERIMENTS.md).
 - Distribution was exercised with 6 peers, 72 schedules and adversarial delivery orders.
 - Every pair and triple over 64 graphs (64² and 64³ cases) was searched for counterexamples.
 - Two providers were built: one on SQLite, and an independent one on flat-file/POSIX.
@@ -282,6 +282,8 @@ Behind them is the support.
 **model/multihead-tlaps/** holds the models and proofs for the two multi-head rules.
 
 **model/batches/** holds the per-batch records from E1 through E197.
+
+**model/EXPERIMENTS.md** explains how to run the experiments of E1 through E87. The scripts and fixtures are directly under `model/` and in `model/experiments/`, `model/tdd/`, `model/six-peer-conflict/`, `model/filesystem-sync-contract/` and a few smaller directories.
 
 **toy/licium-go-idp/** is the small OIDC IdP built with Go and SQLite. It is a verification toy, not something to use in production.
 

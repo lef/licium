@@ -1,0 +1,5 @@
+e73-live-objects	source.sql	evaluate-live-objects.sql	expected-live-objects.tsv
+e73-prune-candidates	source.sql	evaluate-prune-candidates.sql	expected-prune-candidates.tsv
+e73-reclaim-denials	source.sql	evaluate-reclaim-denials.sql	expected-reclaim-denials.tsv
+e73-conflict-protection	source.sql	evaluate-conflict-protection.sql	expected-conflict-protection.tsv
+e73-availability-by-policy	source.sql	evaluate-availability-by-policy.sql	expected-availability-by-policy.tsv

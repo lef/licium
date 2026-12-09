@@ -1,0 +1,6 @@
+r0-unpinned-source	missing-source-root-or-headset
+r1-root-only	missing-definition-object
+r3-explicit-definition	missing-context-bindings
+r4-context-pinned	missing-trust-revision
+r5-trust-pinned	missing-evaluation-time
+r6-data-inputs-pinned	missing-evaluation-profile-revision

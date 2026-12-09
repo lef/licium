@@ -1,0 +1,3 @@
+rotation-invalid-issuer	binding-rejected	cut-synced	rejected	issuer-binding-rejected
+rotation-malicious	binding-malicious	cut-synced	rejected	untrusted-issuer
+rotation-valid	binding-old	cut-synced	accepted	continuity-evidence-accepted

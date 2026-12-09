@@ -1,0 +1,8 @@
+workload-chain	deployment/deploy-7	region:asia-northeast1
+workload-chain	deployment/deploy-7	service/billing
+workload-chain	organization/acme	organization-name:Acme
+workload-chain	organization/acme	workload/run-42
+workload-chain	service/billing	organization/acme
+workload-chain	service/billing	service-name:billing
+workload-chain	workload/run-42	deployment/deploy-7
+workload-chain	workload/run-42	image:sha256:1111

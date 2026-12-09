@@ -1,0 +1,5 @@
+e1-bag-output	source.sql	evaluate-bag.sql	expected-bag.tsv
+e1-set-output	source.sql	evaluate-set.sql	expected-set.tsv
+e1-multiplicity-output	source.sql	evaluate-multiplicity.sql	expected-multiplicity.tsv
+e1-delete-pair-output	source.sql	evaluate-delete-pair.sql	expected-delete-pair.tsv
+e1-semantic-columns	source.sql	evaluate-semantic-columns.sql	expected-semantic-columns.tsv

@@ -1,0 +1,6 @@
+employment	human/alice	department:engineering
+employment	human/alice	employee:E-1007
+employment	human/alice	position:developer
+login	human/alice	assurance:mfa
+login	human/alice	key:ed25519:alice
+login	human/alice	login:alice@example.test

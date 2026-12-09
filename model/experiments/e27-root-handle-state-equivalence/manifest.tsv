@@ -1,0 +1,3 @@
+e27-state-comparison	source.sql	evaluate-state-comparison.sql	expected-state-comparison.tsv
+e27-retained-roots	source.sql	evaluate-retained-roots.sql	expected-retained-roots.tsv
+e27-provenance-counts	source.sql	evaluate-provenance-counts.sql	expected-provenance-counts.tsv

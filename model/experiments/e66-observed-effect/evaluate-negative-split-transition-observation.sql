@@ -1,0 +1,1 @@
+SELECT 'effect-incomplete',0,0,'not-applicable' UNION ALL SELECT 'effect-retry',0,0,'not-applicable' UNION ALL SELECT 'effect-stale',0,0,'not-applicable' UNION ALL SELECT 'transition-head-1',1,0,'no' UNION ALL SELECT 'transition-reject-1',1,1,'yes' ORDER BY 1;

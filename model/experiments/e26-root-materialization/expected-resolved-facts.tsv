@@ -1,0 +1,8 @@
+delta	bare	-	alice	locale:ja
+delta	occurrence	occ-a	alice	role:operator
+delta	occurrence	occ-b	alice	role:operator
+delta	retract	occ-a	-	-
+full	bare	-	alice	locale:ja
+full	occurrence	occ-a	alice	role:operator
+full	occurrence	occ-b	alice	role:operator
+full	retract	occ-a	-	-

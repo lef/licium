@@ -1,0 +1,4 @@
+e25-r1	bare	-	alice	locale:ja
+e25-r1	occurrence	occ-a	alice	role:operator
+e25-r1	occurrence	occ-b	alice	role:operator
+e25-r1	retract	occ-a	-	-

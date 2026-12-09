@@ -1,0 +1,4 @@
+1	seal	epoch-1	r-cut
+2	archive-receipt	epoch-1	verified
+3	continuation	epoch-1	epoch-2
+4	replica-release	epoch-1	verified

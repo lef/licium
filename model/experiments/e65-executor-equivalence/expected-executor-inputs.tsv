@@ -1,0 +1,6 @@
+cache-valid	cache	request-a	closure-a	cut-a
+full-a	full	request-a	closure-a	cut-a
+local-a	peer-full	request-a	closure-a	cut-a
+peer-a	peer-full	request-a	closure-a	cut-a
+stale-cut	cache	request-a	closure-a	cut-b
+stale-dependency	cache	request-a	closure-b	cut-a

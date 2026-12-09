@@ -1,0 +1,6 @@
+local	concurrent	authority-main	concurrent-heads	2	e46-r1
+local	concurrent	authority-main	concurrent-heads	2	e46-r2
+local	final	authority-main	single-head	1	e46-r3
+peer	concurrent	authority-main	concurrent-heads	2	e46-r1
+peer	concurrent	authority-main	concurrent-heads	2	e46-r2
+peer	final	authority-main	single-head	1	e46-r3

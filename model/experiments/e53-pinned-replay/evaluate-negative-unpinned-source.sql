@@ -1,0 +1,1 @@
+SELECT candidate,source_pinned,definition_pinned,context_pinned,trust_pinned,time_pinned,profile_pinned,CASE WHEN candidate='r0-unpinned-source' THEN 1 ELSE sufficient END FROM replay_candidate ORDER BY candidate;

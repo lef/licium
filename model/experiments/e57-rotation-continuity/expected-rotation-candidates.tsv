@@ -1,0 +1,5 @@
+K1	name-newer	insufficient	label-is-not-continuity
+K2	later-valid-from	insufficient	time-is-not-authority
+K3	old-binding-attests-new	accepted	accepted-issuer-and-scope
+K4	authority-rotation-statement	accepted	accepted-issuer-and-scope
+K5	explicit-trust-definition	accepted	explicit-binding-set

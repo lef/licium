@@ -1,0 +1,6 @@
+case-a	selected	identity/x	allowed-value
+case-a	status	complete	
+case-b	selected	identity/x	allowed-value
+case-b	status	invalid	
+case-c	selected	identity/x	allowed-value
+case-c	status	partial	

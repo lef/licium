@@ -1,0 +1,4 @@
+after-accepted	authority-main	trust-v1	e45-r1	accepted-ancestor
+after-accepted	authority-main	trust-v1	e45-r2	accepted-ancestor
+after-accepted	authority-main	trust-v1	e45-r3	head
+after-accepted	authority-other	trust-v1	e45-rother	head

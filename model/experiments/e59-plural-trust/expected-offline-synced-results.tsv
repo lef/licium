@@ -1,0 +1,3 @@
+enterprise-site	cut-bridged	trust-enterprise	accepted
+personal-site	cut-offline	trust-enterprise	rejected
+personal-site	cut-offline	trust-personal	accepted

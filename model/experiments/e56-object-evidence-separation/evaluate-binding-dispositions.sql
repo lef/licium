@@ -1,0 +1,2 @@
+WITH authority AS (SELECT object_value authority_ref FROM edge WHERE graph_id='trust-definition' AND subject_id='trust-a' AND predicate='authority-ref')
+SELECT o.subject_id,a.authority_ref,CASE WHEN t.object_value IS NULL THEN 'rejected' ELSE 'accepted' END FROM edge o CROSS JOIN authority a LEFT JOIN edge t ON t.graph_id='trust-definition' AND t.subject_id='trust-a' AND t.predicate='accepted-binding' AND t.object_value=o.subject_id WHERE o.graph_id='objects' AND o.predicate='kind' AND o.object_value='key-binding' ORDER BY o.subject_id;

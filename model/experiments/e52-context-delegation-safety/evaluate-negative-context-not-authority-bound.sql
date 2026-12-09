@@ -1,0 +1,1 @@
+SELECT r.case_id,d.delegatee,'acts-for',d.delegator,d.authority_ref,d.constraint_summary FROM request r JOIN delegation d ON d.id=r.delegation_id WHERE r.case_id IN('agent-case-17','consumer-recovery','father-company-ops','ops-company') ORDER BY r.case_id;

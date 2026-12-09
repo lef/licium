@@ -1,0 +1,16 @@
+CREATE TABLE edge(graph_id TEXT NOT NULL,subject_id TEXT NOT NULL,predicate TEXT NOT NULL,object_value TEXT NOT NULL,PRIMARY KEY(graph_id,subject_id,predicate,object_value));
+INSERT INTO edge VALUES
+('evaluations','evaluation-head-effect','persist-result','yes'),('evaluations','evaluation-head-effect','result-ref','result-accepted'),
+('evaluations','evaluation-incomplete-effect','persist-result','yes'),('evaluations','evaluation-incomplete-effect','result-ref','result-incomplete'),
+('evaluations','evaluation-ordinary-read','persist-result','no'),('evaluations','evaluation-ordinary-read','result-ref','result-accepted'),
+('evaluations','evaluation-publication-reject-effect','persist-result','yes'),('evaluations','evaluation-publication-reject-effect','result-ref','result-rejected'),
+('evaluations','evaluation-retry','persist-result','no'),('evaluations','evaluation-retry','result-ref','result-accepted'),
+('evaluations','evaluation-stale-effect','persist-result','yes'),('evaluations','evaluation-stale-effect','result-ref','result-accepted'),
+('results','result-accepted','completeness','complete'),('results','result-accepted','disposition','accepted'),('results','result-incomplete','completeness','incomplete'),('results','result-incomplete','disposition','unknown'),('results','result-rejected','completeness','complete'),('results','result-rejected','disposition','rejected'),
+('effects','effect-head-accept','expected-state','state-0'),('effects','effect-head-accept','new-state','state-1'),('effects','effect-head-accept','observation-ref','observation-head-accept'),('effects','effect-head-accept','observed-state','state-0'),('effects','effect-head-accept','result-ref','result-accepted'),('effects','effect-head-accept','step','1'),('effects','effect-head-accept','transition-ref','transition-head-1'),
+('effects','effect-incomplete','expected-state','state-1'),('effects','effect-incomplete','observed-state','state-1'),('effects','effect-incomplete','result-ref','result-incomplete'),('effects','effect-incomplete','step','3'),
+('effects','effect-publication-reject','expected-state','state-1'),('effects','effect-publication-reject','new-state','state-2'),('effects','effect-publication-reject','observation-ref','observation-publication-reject'),('effects','effect-publication-reject','observed-state','state-1'),('effects','effect-publication-reject','result-ref','result-rejected'),('effects','effect-publication-reject','step','2'),('effects','effect-publication-reject','transition-ref','transition-reject-1'),
+('effects','effect-retry','expected-state','state-0'),('effects','effect-retry','observed-state','state-1'),('effects','effect-retry','prior-effect-ref','effect-head-accept'),('effects','effect-retry','result-ref','result-accepted'),('effects','effect-retry','step','4'),
+('effects','effect-stale','expected-state','state-0'),('effects','effect-stale','observed-state','state-2'),('effects','effect-stale','result-ref','result-accepted'),('effects','effect-stale','step','5'),
+('effect-deliveries','delivery-head-1','effect-ref','effect-head-accept'),('effect-deliveries','delivery-head-2','effect-ref','effect-head-accept'),
+('scopes','scope-main','initial-state','state-0');

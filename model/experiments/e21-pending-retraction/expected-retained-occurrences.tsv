@@ -1,0 +1,6 @@
+add-first	occ-new	x	y	active
+add-first	occ-old	x	y	inactive
+duplicate-retract	occ-new	x	y	active
+duplicate-retract	occ-old	x	y	inactive
+retract-first	occ-new	x	y	active
+retract-first	occ-old	x	y	inactive

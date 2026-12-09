@@ -1,0 +1,6 @@
+peer-a	offline	authority-main	trust-v1	e44-r1
+peer-a	post-sync	authority-main	trust-v1	e44-r1
+peer-a	post-sync	authority-main	trust-v1	e44-r2
+peer-b	offline	authority-main	trust-v1	e44-r2
+peer-b	post-sync	authority-main	trust-v1	e44-r1
+peer-b	post-sync	authority-main	trust-v1	e44-r2

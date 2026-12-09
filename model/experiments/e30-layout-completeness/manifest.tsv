@@ -1,0 +1,4 @@
+e30-resolution-results	source.sql	evaluate-resolution-results.sql	expected-resolution-results.tsv
+e30-resolved-facts	source.sql	evaluate-resolved-facts.sql	expected-resolved-facts.tsv
+e30-layout-difference	source.sql	evaluate-layout-difference.sql	expected-layout-difference.tsv
+e30-diagnostics	source.sql	evaluate-diagnostics.sql	expected-diagnostics.tsv

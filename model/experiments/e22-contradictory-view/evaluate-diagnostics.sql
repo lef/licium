@@ -1,0 +1,1 @@
+SELECT p.profile,a.id,'ambiguous',COUNT(*) FROM e22_profile_authority p JOIN e22_association a ON a.authority=p.authority WHERE p.profile='profile-require-single' GROUP BY p.profile,a.id HAVING COUNT(*)>1 ORDER BY p.profile,a.id;

@@ -1,0 +1,6 @@
+epoch-1	r-cut-1	bare	-	alice	locale:ja
+epoch-2	r-cut-2	bare	-	alice	locale:ja
+epoch-2	r-cut-2	occurrence	occ-email	alice	email:alice@example.test
+epoch-3	r-cut-3	bare	-	alice	locale:ja
+epoch-3	r-cut-3	occurrence	occ-email	alice	email:alice@example.test
+epoch-3	r-cut-3	occurrence	occ-role	alice	role:operator

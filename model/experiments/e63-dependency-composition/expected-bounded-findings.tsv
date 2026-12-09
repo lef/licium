@@ -1,0 +1,3 @@
+definition-cycle	dependency-cycle	definition-cycle-b
+definition-limit	semantic-limit-exhausted	limit-2
+definition-missing	missing-dependency	definition-absent

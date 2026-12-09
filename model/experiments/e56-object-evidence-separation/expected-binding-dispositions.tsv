@@ -1,0 +1,4 @@
+binding-failed	authority-a	accepted
+binding-new	authority-a	accepted
+binding-old	authority-a	accepted
+binding-untrusted	authority-a	rejected

@@ -1,0 +1,4 @@
+bare	-	alice	locale:ja
+occurrence	occ-dept	alice	department:security
+occurrence	occ-email	alice	email:alice@example.test
+occurrence	occ-role	alice	role:operator

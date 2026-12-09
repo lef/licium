@@ -1,0 +1,11 @@
+attestation-alt	publication-attestation	publication-1
+attestation-failed	publication-attestation	publication-1
+attestation-new	publication-attestation	publication-1
+attestation-old	publication-attestation	publication-1
+attestation-untrusted	publication-attestation	publication-1
+binding-failed	key-binding	authority-a
+binding-new	key-binding	authority-a
+binding-old	key-binding	authority-a
+binding-untrusted	key-binding	authority-unknown
+publication-1	publication	root-1
+root-1	state-root	-

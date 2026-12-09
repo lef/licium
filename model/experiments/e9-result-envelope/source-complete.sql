@@ -1,0 +1,10 @@
+CREATE TABLE result_candidates (id TEXT NOT NULL, value TEXT NOT NULL, selected INTEGER NOT NULL);
+INSERT INTO result_candidates VALUES ('identity/x', 'allowed-value', 1), ('identity/x', 'sentinel:unselected', 0);
+CREATE TABLE traversal_signals (dangling INTEGER NOT NULL, cutoff INTEGER NOT NULL);
+INSERT INTO traversal_signals VALUES (0, 0);
+CREATE TABLE profile_signals (resolved INTEGER NOT NULL, conflict INTEGER NOT NULL);
+INSERT INTO profile_signals VALUES (1, 0);
+CREATE TABLE result_relations (from_id TEXT NOT NULL, to_id TEXT NOT NULL);
+INSERT INTO result_relations VALUES ('identity/x', 'source/root');
+CREATE TABLE result_inputs (snapshot_ref TEXT NOT NULL, profile_id TEXT NOT NULL, version TEXT NOT NULL, parameter_ref TEXT NOT NULL);
+INSERT INTO result_inputs VALUES ('checkpoint/c3', 'profile/example', 'v1', 'purpose/login');

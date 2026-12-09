@@ -1,0 +1,3 @@
+backend	primary_record_count	derived_index_record_count	semantic_id_count	storage_only_id_count	canonical_object_write_count	derived_index_write_count	logical_operation_count	database_file_bytes	page_size	page_count	checkpoint_export_bytes
+pair	32	41	16	14	32	41	25	69632	4096	17	1341
+tuple	22	57	4	4	22	57	25	69632	4096	17	1341

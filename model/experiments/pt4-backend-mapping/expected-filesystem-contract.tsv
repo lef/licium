@@ -1,0 +1,10 @@
+cas-publish	published	R1
+cas-retry	already-current	R1
+cas-stale	stale-current	R1
+get-existing	found	bytes-a
+get-missing	missing	-
+put-collision	collision	bytes-a
+put-new	inserted	bytes-a
+put-replay	existing-same	bytes-a
+restart-get	found	bytes-a
+scan-prefix	found	2

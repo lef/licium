@@ -1,0 +1,10 @@
+WITH requests AS (SELECT DISTINCT subject_id request_id FROM edge WHERE graph_id='requests'), input AS (
+ SELECT r.request_id,d.object_value definition_ref,t.object_value time_ref,c.object_value cut_ref,b.object_value binding_ref,m.object_value mode,CAST(tv.object_value AS INTEGER) evaluation_time
+ FROM requests r JOIN edge d ON d.graph_id='requests' AND d.subject_id=r.request_id AND d.predicate='definition-ref' JOIN edge t ON t.graph_id='requests' AND t.subject_id=r.request_id AND t.predicate='time-ref' JOIN edge c ON c.graph_id='requests' AND c.subject_id=r.request_id AND c.predicate='cut-ref' JOIN edge b ON b.graph_id='requests' AND b.subject_id=r.request_id AND b.predicate='binding-ref' JOIN edge m ON m.graph_id='definitions' AND m.subject_id=d.object_value AND m.predicate='mode' JOIN edge tv ON tv.graph_id='times' AND tv.subject_id=t.object_value AND tv.predicate='value'
+), matched_rev AS (
+ SELECT i.request_id,rv.subject_id revocation_ref,CAST(et.object_value AS INTEGER) effective_time,ad.object_value time_disposition
+ FROM input i JOIN edge cm ON cm.graph_id='cuts' AND cm.subject_id=i.cut_ref AND cm.predicate='contains' JOIN edge rv ON rv.graph_id='revocations' AND rv.subject_id=cm.object_value AND rv.predicate='target-ref' AND rv.object_value=i.binding_ref JOIN edge e ON e.graph_id='revocations' AND e.subject_id=rv.subject_id AND e.predicate='claimed-effective-time' JOIN edge et ON et.graph_id='times' AND et.subject_id=e.object_value AND et.predicate='value' JOIN edge ta ON ta.graph_id='revocations' AND ta.subject_id=rv.subject_id AND ta.predicate='time-authority' JOIN edge ad ON ad.graph_id='time-authorities' AND ad.subject_id=ta.object_value AND ad.predicate='disposition'
+), rev AS (
+ SELECT i.*,m.revocation_ref,m.effective_time,m.time_disposition FROM input i LEFT JOIN matched_rev m ON m.request_id=i.request_id
+)
+SELECT request_id,definition_ref,time_ref,cut_ref,CASE WHEN revocation_ref IS NULL THEN 'accepted' WHEN time_disposition<>'trusted' THEN 'indeterminate' WHEN mode='compromise' THEN 'rejected' WHEN evaluation_time>=effective_time THEN 'rejected' ELSE 'accepted' END FROM rev ORDER BY request_id;

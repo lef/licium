@@ -1,0 +1,4 @@
+grant-retract	authority-a	r-grant
+grant-retract	authority-a	r-retract
+private-role	authority-a	r-private
+private-role	authority-a	r-role

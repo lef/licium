@@ -1,0 +1,1 @@
+SELECT d.subject_id,d.object_value,c.object_value,t.object_value FROM edge d JOIN edge c ON c.graph_id=d.graph_id AND c.subject_id=d.subject_id AND c.predicate='cut-ref' JOIN edge t ON t.graph_id=d.graph_id AND t.subject_id=d.subject_id AND t.predicate='time-ref' WHERE d.graph_id='requests' AND d.predicate='definition-ref' ORDER BY d.subject_id;

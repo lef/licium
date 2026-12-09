@@ -1,0 +1,4 @@
+grant-retract	r-grant	agent-a	delegated-authority	inspect-alert	grant
+grant-retract	r-retract	agent-a	delegated-authority	inspect-alert	retract
+private-role	r-private	person-a	recovery-secret	recovery-secret-a	present
+private-role	r-role	person-a	operator-role	soc-analyst	present

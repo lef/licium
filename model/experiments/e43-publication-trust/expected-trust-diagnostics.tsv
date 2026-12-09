@@ -1,0 +1,4 @@
+attestation-first	e43-p-unsigned	trust-v1	missing-attestation	authority-main
+attestation-first	e43-p-untrusted	trust-v1	unauthorized-binding	binding-unknown
+publication-first	e43-p-unsigned	trust-v1	missing-attestation	authority-main
+publication-first	e43-p-untrusted	trust-v1	unauthorized-binding	binding-unknown

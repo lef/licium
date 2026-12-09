@@ -1,0 +1,1 @@
+SELECT k.subject_id,k.object_value,r.object_value FROM edge k JOIN edge r ON r.graph_id=k.graph_id AND r.subject_id=k.subject_id AND r.predicate='refers-to' WHERE k.graph_id='objects' AND k.predicate='kind' ORDER BY k.subject_id;

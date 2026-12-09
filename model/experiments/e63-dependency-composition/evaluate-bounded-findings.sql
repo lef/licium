@@ -1,0 +1,4 @@
+SELECT 'definition-cycle','dependency-cycle',d.object_value FROM edge d JOIN edge b ON b.graph_id=d.graph_id AND b.subject_id=d.object_value AND b.object_value=d.subject_id WHERE d.graph_id='definitions' AND d.subject_id='definition-cycle' AND d.predicate='depends-on'
+UNION ALL SELECT l.subject_id,'semantic-limit-exhausted',l.object_value FROM edge l JOIN edge m ON m.graph_id=l.graph_id AND m.subject_id=l.subject_id AND m.predicate='max-depth' JOIN edge r ON r.graph_id=l.graph_id AND r.subject_id=l.subject_id AND r.predicate='required-depth' WHERE l.graph_id='semantic-limits' AND l.predicate='limit-ref' AND CAST(r.object_value AS INTEGER)>CAST(m.object_value AS INTEGER)
+UNION ALL SELECT d.subject_id,'missing-dependency',d.object_value FROM edge d LEFT JOIN edge k ON k.graph_id='known-definitions' AND k.subject_id=d.object_value WHERE d.graph_id='definitions' AND d.subject_id='definition-missing' AND d.predicate='depends-on' AND k.subject_id IS NULL
+ORDER BY 1;

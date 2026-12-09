@@ -1,0 +1,1 @@
+SELECT p.case_id,'missing-member',p.kind,p.occurrence_id,p.id,p.value FROM e30_present p LEFT JOIN e30_required r ON r.case_id=p.case_id AND r.kind=p.kind AND r.occurrence_id=p.occurrence_id AND r.id=p.id AND r.value=p.value WHERE r.case_id IS NULL ORDER BY p.case_id,p.kind,p.occurrence_id,p.id,p.value;

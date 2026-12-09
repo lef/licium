@@ -1,0 +1,6 @@
+a-after-merge	rm
+a-local	ra
+a-replay	rm
+b-after-merge	rm
+b-local	rb
+b-replay	rm

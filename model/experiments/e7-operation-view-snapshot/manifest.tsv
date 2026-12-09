@@ -1,0 +1,6 @@
+e7-checkpoint-views	source.sql	evaluate-checkpoint-views.sql	expected-checkpoint-views.tsv
+e7-checkpoint-active	source.sql	evaluate-checkpoint-active.sql	expected-checkpoint-active.tsv
+e7-current-state-historical-red	source.sql	evaluate-current-state-historical.sql	expected-current-state-historical.tsv
+e7-set-view-equality	source.sql	evaluate-view-equality.sql	expected-view-equality.tsv
+e7-history-inequality	source.sql	evaluate-history-equality.sql	expected-history-equality.tsv
+e7-snapshot-reference-equality	source.sql	evaluate-snapshot-reference-equality.sql	expected-snapshot-reference-equality.tsv

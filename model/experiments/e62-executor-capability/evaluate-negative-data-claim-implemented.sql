@@ -1,0 +1,1 @@
+SELECT c.subject_id,d.object_value,'yes','available' FROM edge c JOIN edge d ON d.graph_id=c.graph_id AND d.subject_id=c.subject_id AND d.predicate='described' WHERE c.graph_id='claims' AND c.predicate='primitive-ref' ORDER BY c.subject_id;

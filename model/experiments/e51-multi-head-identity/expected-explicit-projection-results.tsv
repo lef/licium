@@ -1,0 +1,2 @@
+grant-retract	profile-require-single-head	conflict	grant-retract-conflict
+private-role	profile-public-ops	complete	operator-role:soc-analyst

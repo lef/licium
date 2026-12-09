@@ -1,0 +1,6 @@
+pair	family	alice	employed-by	company-a
+pair	family	alice	enrolled-in	university-c
+pair	family	alice	parent-of	child-b
+tuple	family	alice	employed-by	company-a
+tuple	family	alice	enrolled-in	university-c
+tuple	family	alice	parent-of	child-b

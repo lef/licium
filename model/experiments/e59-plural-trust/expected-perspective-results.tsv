@@ -1,0 +1,4 @@
+enterprise-after	enterprise	accepted	bridge-evaluated
+enterprise-before	enterprise	rejected	no-accepted-bridge
+personal-offline	personal	accepted	self-binding-explicitly-accepted
+unrelated-after	enterprise	rejected	unrelated-authority

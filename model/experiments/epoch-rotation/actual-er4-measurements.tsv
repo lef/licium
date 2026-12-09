@@ -1,0 +1,4 @@
+epoch_id	active_bytes	archive_bytes	checkpoint_bytes	unique_content_bytes	duplicated_bytes	restore_command_count
+epoch-1	0	23	23	23	23	1
+epoch-2	0	75	23	75	23	1
+epoch-3	115	115	75	115	75	1

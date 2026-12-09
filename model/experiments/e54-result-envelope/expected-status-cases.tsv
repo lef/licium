@@ -1,0 +1,9 @@
+complete	complete
+concurrent-heads	conflict
+context-unsatisfied	context-unsatisfied
+definition-invalid	definition-invalid
+forbidden-selection	forbidden
+incomplete-source	incomplete
+no-matching-values	complete-empty
+rejected-by-trust	rejected-by-trust
+unavailable-source	unavailable

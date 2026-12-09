@@ -1,0 +1,6 @@
+agent-case-17	inspect-alert	case-17	agent-investigator	2026-07-17T15:00:00+09:00	included
+agent-case-18	inspect-alert	case-18	agent-investigator	2026-07-17T15:00:00+09:00	rejected
+consumer-recovery	account-recovery	service-b	consumer	2026-07-17T15:00:00+09:00	included
+father-company-ops	incident-response	security-system-a	parent	2026-07-17T15:00:00+09:00	rejected
+ops-company	incident-response	security-system-a	security-operator	2026-07-17T15:00:00+09:00	included
+ops-consumer-recovery	account-recovery	service-b	security-operator	2026-07-17T15:00:00+09:00	rejected

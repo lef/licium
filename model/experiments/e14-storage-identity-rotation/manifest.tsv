@@ -1,0 +1,5 @@
+e14-rotation-mapping	source.sql	evaluate-rotation-mapping.sql	expected-rotation-mapping.tsv
+e14-storage-only-replay	source.sql	evaluate-storage-only-replay.sql	expected-storage-only-replay.tsv
+e14-logical-reference-replay	source.sql	evaluate-logical-reference-replay.sql	expected-logical-reference-replay.tsv
+e14-byte-replay-boundary	source.sql	evaluate-byte-replay-boundary.sql	expected-byte-replay-boundary.tsv
+e14-constructibility-boundary	source.sql	evaluate-constructibility-boundary.sql	expected-constructibility-boundary.tsv

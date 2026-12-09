@@ -1,0 +1,5 @@
+attestation-alt	verified	accepted	accepted
+attestation-failed	failed	accepted	rejected
+attestation-new	verified	accepted	accepted
+attestation-old	verified	accepted	accepted
+attestation-untrusted	verified	rejected	rejected

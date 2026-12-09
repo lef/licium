@@ -1,0 +1,4 @@
+executor-local	select-edge	semantics-core-v1	implemented
+executor-local	set-union	semantics-core-v1	implemented
+executor-peer	select-edge	semantics-core-v1	implemented
+executor-peer	set-union	semantics-core-v1	implemented

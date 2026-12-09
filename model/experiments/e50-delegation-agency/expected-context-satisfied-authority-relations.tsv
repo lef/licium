@@ -1,0 +1,4 @@
+accountant-valid	accountant-a	acts-for	company-a	tax-filing	fiscal-2026
+agent-valid	agent-a	acts-for	operator-a	inspect-alert	case-17
+guardian-valid	guardian-a	acts-for	child-a	healthcare	daytime
+workload-valid	workload-a	acts-for	service-a	read-secret	deployment-9

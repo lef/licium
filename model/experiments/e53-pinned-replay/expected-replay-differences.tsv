@@ -1,0 +1,7 @@
+r0-unpinned-source	source-state-substitution	1
+r1-root-only	definition-substitution	1
+r3-explicit-definition	context-substitution	1
+r4-context-pinned	trust-substitution	1
+r5-trust-pinned	evaluation-time-substitution	1
+r6-data-inputs-pinned	evaluation-semantics-substitution	1
+r7-semantics-pinned	no-substitution	0

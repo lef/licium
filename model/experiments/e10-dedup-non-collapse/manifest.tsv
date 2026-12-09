@@ -1,0 +1,5 @@
+e10-content-objects	source.sql	evaluate-content-objects.sql	expected-content-objects.tsv
+e10-semantic-associations	source.sql	evaluate-semantic-associations.sql	expected-semantic-associations.tsv
+e10-conditional-metadata	source.sql	evaluate-conditional-metadata.sql	expected-conditional-metadata.tsv
+e10-profile-interpretation	source.sql	evaluate-profile-interpretation.sql	expected-profile-interpretation.tsv
+e10-collapse-loss	source.sql	evaluate-collapse-loss.sql	expected-collapse-loss.tsv

@@ -1,0 +1,5 @@
+as-known-then	trust-compromise	time-12-trusted	cut-before	as-known-then
+prospective-after	trust-prospective	time-20-trusted	cut-after	retrospective
+prospective-before	trust-prospective	time-12-trusted	cut-after	retrospective
+retrospective	trust-compromise	time-12-trusted	cut-after	retrospective
+untrusted-time	trust-prospective	time-20-untrusted	cut-after	retrospective

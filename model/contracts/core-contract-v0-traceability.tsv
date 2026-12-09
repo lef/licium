@@ -1,0 +1,72 @@
+CC01	supported	boundary	docs/core-contract-v0.en.md#cc01	docs/core-contract-v0.en.md#cc01
+CC01	supported	falsifier	model/reference-slice/self-test-negative.sh::E67_DELIVERY_DUPLICATES	docs/core-contract-v0.en.md#cc01
+CC01	supported	falsifier	model/reference-slice/self-test-negative.sh::E67_OCCURRENCE_COLLAPSE	docs/core-contract-v0.en.md#cc01
+CC01	supported	positive	model/RESULTS-E67-E72.md::### E67	docs/core-contract-v0.en.md#cc01
+CC02	supported	boundary	docs/core-contract-v0.en.md#cc02	docs/core-contract-v0.en.md#cc02
+CC02	supported	falsifier	model/reference-slice/self-test-negative.sh::E67_PARTIAL_ROOT	docs/core-contract-v0.en.md#cc02
+CC02	supported	falsifier	model/self-test-e30-layout-completeness.sh::e30-negative-missing-as-empty	docs/core-contract-v0.en.md#cc02
+CC02	supported	falsifier	model/self-test-e30-layout-completeness.sh::e30-negative-partial-as-complete	docs/core-contract-v0.en.md#cc02
+CC02	supported	positive	model/RESULTS-E25-E30.md::## Observations	docs/core-contract-v0.en.md#cc02
+CC02	supported	positive	model/RESULTS-E67-E72.md::### E67	docs/core-contract-v0.en.md#cc02
+CC03	supported	boundary	docs/core-contract-v0.en.md#cc03	docs/core-contract-v0.en.md#cc03
+CC03	supported	falsifier	model/reference-slice/self-test-negative.sh::E68_REJECTED_IS_HEAD	docs/core-contract-v0.en.md#cc03
+CC03	supported	falsifier	model/reference-slice/self-test-negative.sh::E68_STORED_IS_HEAD	docs/core-contract-v0.en.md#cc03
+CC03	supported	positive	model/RESULTS-E67-E72.md::### E68	docs/core-contract-v0.en.md#cc03
+CC04	supported	boundary	docs/core-contract-v0.en.md#cc04	docs/core-contract-v0.en.md#cc04
+CC04	supported	falsifier	model/reference-slice/self-test-negative.sh::E68_AMBIENT_INPUT	docs/core-contract-v0.en.md#cc04
+CC04	supported	falsifier	model/tdd/e68-published-evaluation/expected-exact-published.tsv	docs/core-contract-v0.en.md#cc04
+CC04	supported	positive	model/RESULTS-E67-E72.md::### E68	docs/core-contract-v0.en.md#cc04
+CC05	supported	boundary	docs/core-contract-v0.en.md#cc05	docs/core-contract-v0.en.md#cc05
+CC05	supported	falsifier	model/reference-slice/self-test-negative.sh::E67_PARTIAL_ROOT	docs/core-contract-v0.en.md#cc05
+CC05	supported	falsifier	model/reference-slice/self-test-negative.sh::E68_AMBIENT_INPUT	docs/core-contract-v0.en.md#cc05
+CC05	supported	falsifier	model/reference-slice/self-test-negative.sh::E71_OMISSION_COMPLETE	docs/core-contract-v0.en.md#cc05
+CC05	supported	positive	model/RESULTS-E67-E72.md::### E68	docs/core-contract-v0.en.md#cc05
+CC06	supported	boundary	docs/core-contract-v0.en.md#cc06	docs/core-contract-v0.en.md#cc06
+CC06	supported	falsifier	model/reference-slice/self-test-negative.sh::E69_READ_WRITES_RESULT	docs/core-contract-v0.en.md#cc06
+CC06	supported	positive	model/RESULTS-E67-E72.md::### E69	docs/core-contract-v0.en.md#cc06
+CC07	supported	boundary	docs/core-contract-v0.en.md#cc07	docs/core-contract-v0.en.md#cc07
+CC07	supported	falsifier	model/experiments/e66-observed-effect/expected-evaluation-side-effects.tsv	docs/core-contract-v0.en.md#cc07
+CC07	supported	falsifier	model/self-test-e66-observed-effect.sh::E66_READ_WRITES_RESULT	docs/core-contract-v0.en.md#cc07
+CC07	supported	positive	model/RESULTS-E61-E66.md::### Computation、recording、state effect	docs/core-contract-v0.en.md#cc07
+CC07	supported	positive	model/RESULTS-E67-E72.md::### E69	docs/core-contract-v0.en.md#cc07
+CC08	supported	boundary	docs/core-contract-v0.en.md#cc08	docs/core-contract-v0.en.md#cc08
+CC08	supported	falsifier	model/reference-slice/self-test-negative.sh::E70_FAILED_ATTEMPT_WRITE	docs/core-contract-v0.en.md#cc08
+CC08	supported	falsifier	model/reference-slice/self-test-negative.sh::E70_INCOMPLETE_APPLIED	docs/core-contract-v0.en.md#cc08
+CC08	supported	falsifier	model/reference-slice/self-test-negative.sh::E70_SPLIT_OBSERVATION	docs/core-contract-v0.en.md#cc08
+CC08	supported	falsifier	model/reference-slice/self-test-negative.sh::E70_STALE_APPLIED	docs/core-contract-v0.en.md#cc08
+CC08	supported	positive	model/RESULTS-E67-E72.md::### E70	docs/core-contract-v0.en.md#cc08
+CC09	supported	boundary	docs/core-contract-v0.en.md#cc09	docs/core-contract-v0.en.md#cc09
+CC09	supported	falsifier	model/reference-slice/self-test-negative.sh::E70_FAILED_ATTEMPT_WRITE	docs/core-contract-v0.en.md#cc09
+CC09	supported	falsifier	model/reference-slice/self-test-negative.sh::E70_INCOMPLETE_APPLIED	docs/core-contract-v0.en.md#cc09
+CC09	supported	falsifier	model/reference-slice/self-test-negative.sh::E70_RETRY_DUPLICATES	docs/core-contract-v0.en.md#cc09
+CC09	supported	falsifier	model/reference-slice/self-test-negative.sh::E70_STALE_APPLIED	docs/core-contract-v0.en.md#cc09
+CC09	supported	positive	model/RESULTS-E67-E72.md::### E70	docs/core-contract-v0.en.md#cc09
+CC10	supported	boundary	docs/core-contract-v0.en.md#cc10	docs/core-contract-v0.en.md#cc10
+CC10	supported	falsifier	model/reference-slice/self-test-negative.sh::E68_SECRET_LEAK	docs/core-contract-v0.en.md#cc10
+CC10	supported	falsifier	model/reference-slice/self-test-negative.sh::E69_VIEW_PROVENANCE_LOSS	docs/core-contract-v0.en.md#cc10
+CC10	supported	falsifier	model/reference-slice/self-test-negative.sh::E69_VIEW_SECRET_LEAK	docs/core-contract-v0.en.md#cc10
+CC10	supported	falsifier	model/reference-slice/self-test-negative.sh::E71_EXECUTOR_METADATA	docs/core-contract-v0.en.md#cc10
+CC10	supported	falsifier	model/reference-slice/self-test-negative.sh::E72_EXPLANATION_SECRET	docs/core-contract-v0.en.md#cc10
+CC10	supported	positive	model/RESULTS-E67-E72.md::### E68	docs/core-contract-v0.en.md#cc10
+CC10	supported	positive	model/RESULTS-E67-E72.md::### E69	docs/core-contract-v0.en.md#cc10
+CC10	supported	positive	model/RESULTS-E67-E72.md::### E71	docs/core-contract-v0.en.md#cc10
+CC10	supported	positive	model/RESULTS-E67-E72.md::### E72	docs/core-contract-v0.en.md#cc10
+CC11	supported	boundary	docs/core-contract-v0.en.md#cc11	docs/core-contract-v0.en.md#cc11
+CC11	supported	falsifier	model/reference-slice/self-test-negative.sh::E71_CURRENT_DEFINITION_SUBSTITUTION	docs/core-contract-v0.en.md#cc11
+CC11	supported	falsifier	model/reference-slice/self-test-negative.sh::E71_CURRENT_ROOT_SUBSTITUTION	docs/core-contract-v0.en.md#cc11
+CC11	supported	falsifier	model/reference-slice/self-test-negative.sh::E71_EXECUTOR_METADATA	docs/core-contract-v0.en.md#cc11
+CC11	supported	falsifier	model/reference-slice/self-test-negative.sh::E71_OMISSION_COMPLETE	docs/core-contract-v0.en.md#cc11
+CC11	supported	falsifier	model/reference-slice/self-test-negative.sh::E72_CROSS_LINK_REPAIR	docs/core-contract-v0.en.md#cc11
+CC11	supported	falsifier	model/reference-slice/self-test-negative.sh::E72_DANGLING_SILENT	docs/core-contract-v0.en.md#cc11
+CC11	supported	falsifier	model/reference-slice/self-test-negative.sh::E72_PARTIAL_COMPLETE	docs/core-contract-v0.en.md#cc11
+CC11	supported	positive	model/RESULTS-E67-E72.md::### E71	docs/core-contract-v0.en.md#cc11
+CC11	supported	positive	model/RESULTS-E67-E72.md::### E72	docs/core-contract-v0.en.md#cc11
+CC12	supported	boundary	docs/core-contract-v0.en.md#cc12	docs/core-contract-v0.en.md#cc12
+CC12	supported	falsifier	model/self-test-e73r-placement-release.sh::E73R_CONFLICT_NOT_PROTECTED	docs/core-contract-v0.en.md#cc12
+CC12	supported	falsifier	model/self-test-e73r-placement-release.sh::E73R_FORGET_EVENT_IGNORED	docs/core-contract-v0.en.md#cc12
+CC12	supported	falsifier	model/self-test-e73r-placement-release.sh::E73R_FORGET_IS_DELETE	docs/core-contract-v0.en.md#cc12
+CC12	supported	falsifier	model/self-test-e73r-placement-release.sh::E73R_INFLIGHT_NOT_PROTECTED	docs/core-contract-v0.en.md#cc12
+CC12	supported	falsifier	model/self-test-e73r-placement-release.sh::E73R_POLICY_WINDOW_IGNORED	docs/core-contract-v0.en.md#cc12
+CC12	supported	falsifier	model/self-test-e73r-placement-release.sh::E73R_UNVERIFIED_ARCHIVE_RELEASE	docs/core-contract-v0.en.md#cc12
+CC12	supported	falsifier	model/self-test-e73r-placement-release.sh::E73R_WITNESS_BYPASS	docs/core-contract-v0.en.md#cc12
+CC12	supported	positive	model/RESULTS-E73R.md::## Supported Boundary	docs/core-contract-v0.en.md#cc12

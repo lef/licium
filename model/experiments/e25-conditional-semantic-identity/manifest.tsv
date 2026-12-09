@@ -1,0 +1,4 @@
+e25-normalized-bare	source.sql	evaluate-normalized-bare.sql	expected-normalized-bare.tsv
+e25-retained-occurrences	source.sql	evaluate-retained-occurrences.sql	expected-retained-occurrences.tsv
+e25-root-inventory	source.sql	evaluate-root-inventory.sql	expected-root-inventory.tsv
+e25-preservation-counts	source.sql	evaluate-preservation-counts.sql	expected-preservation-counts.tsv

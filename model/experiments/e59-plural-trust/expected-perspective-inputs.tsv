@@ -1,0 +1,4 @@
+enterprise-after	trust-enterprise	cut-bridged	time-20
+enterprise-before	trust-enterprise	cut-offline	time-20
+personal-offline	trust-personal	cut-offline	time-20
+unrelated-after	trust-enterprise	cut-unrelated	time-20

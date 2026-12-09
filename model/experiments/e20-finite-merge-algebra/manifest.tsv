@@ -1,0 +1,4 @@
+e20-path-mismatches	source.sql	evaluate-path-mismatches.sql	expected-path-mismatches.tsv
+e20-normalized-state	source.sql	evaluate-normalized-state.sql	expected-normalized-state.tsv
+e20-active-occurrences	source.sql	evaluate-active-occurrences.sql	expected-active-occurrences.tsv
+e20-preservation-counts	source.sql	evaluate-preservation-counts.sql	expected-preservation-counts.tsv

@@ -1,0 +1,3 @@
+eval-compatible	sem-graph-transform-v1	def-compatible-heads	heads-grant-retract	binding-empty	result:eval-compatible
+eval-conflict	sem-graph-transform-v1	def-grant-retract-conflict	heads-grant-retract	binding-empty	result:eval-conflict
+eval-validate-definition	sem-graph-transform-v1	def-definition-reference-check	definitions-e51r	binding-empty	result:eval-validate-definition

@@ -1,0 +1,5 @@
+definition-supported	select-edge	semantics-core-v1
+definition-supported	set-union	semantics-core-v1
+definition-unsupported	select-edge	semantics-core-v1
+definition-unsupported	trusted-clock	semantics-clock-v1
+definition-wrong-semantics	select-edge	semantics-core-v2

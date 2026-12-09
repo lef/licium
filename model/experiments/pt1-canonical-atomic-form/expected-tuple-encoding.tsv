@@ -1,0 +1,7 @@
+F1	alice	preferred-name	S	text	416C696365
+F2	alice	email	S	text	61406578616D706C652E74657374
+F2	alice	email	S	text	62406578616D706C652E74657374
+F3	alice	employed-by	R	entity-ref	636F6D70616E792D61
+F3	alice	parent-of	R	entity-ref	6368696C642D62
+F4	alice	external-id	S	text	656E746974792D3432
+F4	alice	manager	R	entity-ref	656E746974792D3432

@@ -1,0 +1,4 @@
+peer-a	post-sync	concurrent-heads	e44-r1
+peer-a	post-sync	concurrent-heads	e44-r2
+peer-b	post-sync	concurrent-heads	e44-r1
+peer-b	post-sync	concurrent-heads	e44-r2

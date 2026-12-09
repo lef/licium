@@ -1,0 +1,6 @@
+observation-head-accept	effect-ref	effect-head-accept
+observation-head-accept	result-ref	result-accepted
+observation-head-accept	transition-ref	transition-head-1
+observation-publication-reject	effect-ref	effect-publication-reject
+observation-publication-reject	result-ref	result-rejected
+observation-publication-reject	transition-ref	transition-reject-1

@@ -1,0 +1,5 @@
+definition-supported	select-edge	resolved	handler-present
+definition-supported	set-union	resolved	handler-present
+definition-unsupported	select-edge	resolved	handler-present
+definition-unsupported	trusted-clock	unsupported	handler-absent
+definition-wrong-semantics	select-edge	unsupported	semantics-mismatch

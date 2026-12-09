@@ -1,0 +1,4 @@
+local	concurrent	trust-v1	profile-require-single-head-v1
+local	final	trust-v1	profile-require-single-head-v1
+peer	concurrent	trust-v1	profile-require-single-head-v1
+peer	final	trust-v1	profile-require-single-head-v1

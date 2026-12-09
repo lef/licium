@@ -1,0 +1,1 @@
+SELECT root,kind,occurrence_id,id,value FROM (SELECT root,'bare' kind,'-' occurrence_id,id,value FROM e25_root_bare UNION ALL SELECT ro.root,'occurrence',ro.occurrence_id,o.id,o.value FROM e25_root_occurrence ro JOIN e25_occurrence o USING(occurrence_id) UNION ALL SELECT root,'retract',target_occurrence_id,'-','-' FROM e25_root_retraction) ORDER BY kind,occurrence_id,id,value;

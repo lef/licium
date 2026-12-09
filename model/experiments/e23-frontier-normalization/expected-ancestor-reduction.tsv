@@ -1,0 +1,8 @@
+a-after-merge	r0	ancestor
+a-after-merge	ra	ancestor
+a-after-merge	rb	ancestor
+a-after-merge	rm	frontier
+b-after-merge	r0	ancestor
+b-after-merge	ra	ancestor
+b-after-merge	rb	ancestor
+b-after-merge	rm	frontier

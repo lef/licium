@@ -1,0 +1,20 @@
+CREATE TABLE edge(graph_id TEXT NOT NULL,subject_id TEXT NOT NULL,predicate TEXT NOT NULL,object_value TEXT NOT NULL,PRIMARY KEY(graph_id,subject_id,predicate,object_value));
+INSERT INTO edge VALUES
+('deliveries','delivery-1','occurrence-ref','occ-a'),('deliveries','delivery-1','payload-ref','payload-pins-a'),('deliveries','delivery-1','step','1'),
+('deliveries','delivery-2','occurrence-ref','occ-b'),('deliveries','delivery-2','payload-ref','payload-pins-a'),('deliveries','delivery-2','step','2'),
+('deliveries','delivery-3','occurrence-ref','occ-a'),('deliveries','delivery-3','payload-ref','payload-pins-a'),('deliveries','delivery-3','step','3'),
+('deliveries','delivery-4','occurrence-ref','occ-a'),('deliveries','delivery-4','payload-ref','payload-pins-b'),('deliveries','delivery-4','step','4'),
+('request-pins','request-a','pin','cut-a'),('request-pins','request-a','pin','definition-a'),('request-pins','request-a','pin','source-a'),
+('request-pins','request-b','pin','cut-a'),('request-pins','request-b','pin','definition-a'),('request-pins','request-b','pin','source-a'),
+('request-pins','request-c','pin','cut-b'),('request-pins','request-c','pin','definition-a'),('request-pins','request-c','pin','source-a'),
+('comparison-cases','request-a:request-b','left','request-a'),('comparison-cases','request-a:request-b','right','request-b'),('comparison-cases','request-a:request-c','left','request-a'),('comparison-cases','request-a:request-c','right','request-c'),
+('persistence-cases','ephemeral-vs-persisted','left-mode','ephemeral'),('persistence-cases','ephemeral-vs-persisted','right-mode','persisted'),('persistence-cases','ephemeral-vs-persisted','same-logical-result','yes'),
+('persistence-cases','two-ephemeral','left-mode','ephemeral'),('persistence-cases','two-ephemeral','right-mode','ephemeral'),('persistence-cases','two-ephemeral','same-logical-result','yes'),
+('role-operations','logical-equivalence','operation','comparison-or-cache'),('role-operations','logical-equivalence','persistence','no'),('role-operations','request-occurrence','operation','delivery-idempotency'),('role-operations','request-occurrence','persistence','yes'),('role-operations','result-reference','operation','decision-observation'),('role-operations','result-reference','persistence','when-observed-effect'),
+('required-operations','delivery-idempotency','requires-role','request-occurrence'),('required-operations','decision-observation','requires-role','result-reference'),
+('candidates','candidate-one','has-role','request-occurrence'),
+('candidates','candidate-two','has-role','request-occurrence'),('candidates','candidate-two','has-role','result-reference'),
+('candidates','candidate-three','has-role','logical-equivalence'),('candidates','candidate-three','has-role','request-occurrence'),('candidates','candidate-three','has-role','result-reference'),
+('candidates','candidate-four','has-role','continuation-identity'),('candidates','candidate-four','has-role','logical-equivalence'),('candidates','candidate-four','has-role','request-occurrence'),('candidates','candidate-four','has-role','result-reference'),
+('executor-observations','observation-a','duration','12ms'),('executor-observations','observation-a','instance','executor-local'),('executor-observations','observation-a','request-ref','request-a'),('executor-observations','observation-b','duration','19ms'),('executor-observations','observation-b','instance','executor-peer'),('executor-observations','observation-b','request-ref','request-b'),
+('diagnostic-cases','duplicate','delivery-ref','delivery-3'),('diagnostic-cases','payload-collision','delivery-ref','delivery-4');

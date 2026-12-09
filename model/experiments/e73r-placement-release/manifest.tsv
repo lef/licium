@@ -1,0 +1,5 @@
+e73r-derived-protections	source.sql	evaluate-derived-protections.sql	expected-derived-protections.tsv
+e73r-placement-decisions	source.sql	evaluate-placement-decisions.sql	expected-placement-decisions.tsv
+e73r-forget-consequences	source.sql	evaluate-forget-consequences.sql	expected-forget-consequences.tsv
+e73r-archive-reconstruction	source.sql	evaluate-archive-reconstruction.sql	expected-archive-reconstruction.tsv
+e73r-canonical-inventory	source.sql	evaluate-canonical-inventory.sql	expected-canonical-inventory.tsv

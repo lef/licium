@@ -1,0 +1,6 @@
+attestation-first	e43-p-unsigned	authority-main	e43-r2
+attestation-first	e43-p-untrusted	authority-main	e43-r3
+attestation-first	e43-p-valid	authority-main	e43-r1
+publication-first	e43-p-unsigned	authority-main	e43-r2
+publication-first	e43-p-untrusted	authority-main	e43-r3
+publication-first	e43-p-valid	authority-main	e43-r1

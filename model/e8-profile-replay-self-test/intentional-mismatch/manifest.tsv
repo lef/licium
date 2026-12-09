@@ -1,0 +1,1 @@
+e8-negative-silent-fallback	../../experiments/e8-profile-version-replay/source.sql	evaluate-silent-fallback.sql	expected-explicit-diagnostic.tsv

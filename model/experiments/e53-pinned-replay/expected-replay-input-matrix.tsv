@@ -1,0 +1,8 @@
+r0-unpinned-source	0	0	0	0	0	0	0
+r1-root-only	1	0	0	0	0	0	0
+r2-root-latest-definition	1	0	0	0	0	0	0
+r3-explicit-definition	1	1	0	0	0	0	0
+r4-context-pinned	1	1	1	0	0	0	0
+r5-trust-pinned	1	1	1	1	0	0	0
+r6-data-inputs-pinned	1	1	1	1	1	0	0
+r7-semantics-pinned	1	1	1	1	1	1	1

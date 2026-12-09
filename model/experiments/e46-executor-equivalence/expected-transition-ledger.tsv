@@ -1,0 +1,14 @@
+local	1	apply-root-publication-attestation	e46-r1	accepted
+local	2	apply-root-publication-attestation	e46-r2	accepted
+local	3	store-untrusted-root-publication	e46-rx	unaccepted
+local	4	derive-headset	-	concurrent-heads
+local	5	apply-root-publication-attestation	e46-r3	accepted
+local	6	derive-headset	-	e46-r3
+peer	1	peer-a-complete	e46-r1	local-only
+peer	2	peer-b-complete	e46-r2	local-only
+peer	3	exchange-branches	-	synchronized
+peer	4	store-untrusted-root-publication	e46-rx	unaccepted
+peer	5	derive-headset	-	concurrent-heads
+peer	6	peer-a-complete	e46-r3	local-only
+peer	7	exchange-merge	e46-r3	synchronized
+peer	8	derive-headset	-	e46-r3

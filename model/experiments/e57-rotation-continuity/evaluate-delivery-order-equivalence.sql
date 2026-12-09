@@ -1,0 +1,2 @@
+WITH a AS (SELECT object_value FROM edge WHERE graph_id='delivery-a'), b AS (SELECT object_value FROM edge WHERE graph_id='delivery-b'), diff AS (SELECT object_value FROM a EXCEPT SELECT object_value FROM b UNION ALL SELECT object_value FROM b EXCEPT SELECT object_value FROM a), n AS (SELECT count(*) c FROM diff)
+SELECT 'applicable-bindings',c FROM n UNION ALL SELECT 'rotation-results',c FROM n UNION ALL SELECT 'trust-results',c FROM n ORDER BY 1;

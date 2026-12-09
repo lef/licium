@@ -1,0 +1,1 @@
+SELECT r.subject_id,r.object_value,CASE WHEN h.handler_ref IS NOT NULL THEN 'resolved' ELSE 'unsupported' END,CASE WHEN h.handler_ref IS NOT NULL THEN 'handler-present' ELSE 'handler-absent' END FROM edge r LEFT JOIN implemented_handler h ON h.primitive_ref=r.object_value WHERE r.graph_id='requirements' AND r.predicate='requires' ORDER BY r.subject_id,r.object_value;

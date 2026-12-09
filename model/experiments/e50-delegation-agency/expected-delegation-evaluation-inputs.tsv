@@ -1,0 +1,4 @@
+accountant-valid	accountant-a	fiscal-2026	tax-filing	2026-07-17T15:00:00+09:00
+agent-valid	agent-a	case-17	inspect-alert	2026-07-17T15:00:00+09:00
+guardian-valid	guardian-a	child-a	healthcare	2026-07-17T15:00:00+09:00
+workload-valid	workload-a	deployment-9	read-secret	2026-07-17T15:00:00+09:00
